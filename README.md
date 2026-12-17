@@ -19,7 +19,7 @@ Study content is drawn only from *The Comprehensive Clinician's Guide to Cogniti
 - High-yield page, glossary, search (press `/`), back and forward buttons, light/dark theme, text size, What's new, backup (export, import, undo) and an offline copy.
 - No build step, no accounts, no tracking. Progress is saved in the browser on each device.
 
-Planned for the next release: interactive worksheets, Socratic question bank, case write-up coach, model compare, coping card deck, safety plan walkthrough, Tagalog question set.
+Added in 1.1.0: interactive worksheets (thought register, pie chart, continuum, activity schedule, fear hierarchy), case write-up coach, Socratic question bank, model compare, coping card deck, safety plan walkthrough, and a draft Tagalog question set (original wording, pending review).
 
 ## Files to upload
 
@@ -42,6 +42,7 @@ data/quiz.js            Quiz questions
 data/glossary.js        Glossary
 data/models.js          Model maps and tool library
 data/drills.js          Practice drills, cases, session structure, CTRS item names
+data/extras.js          Worksheet examples, Socratic questions, coping cards, safety plan, write-up format, Tagalog drafts
 js/skins.js, js/offline.js   Shared colour themes and Offline copy panel
 offline-files.json      File list for the Offline copy panel (regenerate on every publish)
 icons/                  icon-192.png, icon-512.png, icon-maskable-512.png (required),

@@ -1,8 +1,8 @@
 /* Offline support: network first, cached copy when offline. Bump VERSION on every publish.
    Cache names MUST start with this app's PREFIX: all isaymotion apps share one origin and one cache storage. */
 const PREFIX = 'cbt-';
-const VERSION = PREFIX + '1.0.0';
-const CORE = ['./', './index.html', './js/offline.js', './offline-files.json', './css/app.css', './js/app.js', './data/app-meta.js', './data/changelog.js', './data/hospital.js', './data/strings.js', './data/chapters.js', './data/cards.js', './data/quiz.js', './data/glossary.js', './data/models.js', './data/drills.js', './js/skins.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
+const VERSION = PREFIX + '1.1.0';
+const CORE = ['./', './index.html', './js/offline.js', './offline-files.json', './css/app.css', './js/app.js', './data/app-meta.js', './data/changelog.js', './data/hospital.js', './data/strings.js', './data/chapters.js', './data/cards.js', './data/quiz.js', './data/glossary.js', './data/models.js', './data/drills.js', './data/extras.js', './js/skins.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
 self.addEventListener('install', (event) => {
   // add() one by one so a not-yet-uploaded icon cannot make the whole install fail
   event.waitUntil(caches.open(VERSION).then((c) => Promise.all(CORE.map((u) => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));

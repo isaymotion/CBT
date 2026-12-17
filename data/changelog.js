@@ -4,6 +4,19 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.1.0',
+    date: '2026-12-18',
+    title: 'Worksheets, question bank and write-up coach',
+    items: [
+      { type: 'feature', text: 'Interactive worksheets: thought register, responsibility pie chart, continuum analysis, activity schedule and fear hierarchy, with the book\u2019s worked examples.', href: '#/worksheets' },
+      { type: 'feature', text: 'Case write-up coach in the Chapter 4 format, with a word count for each section.', href: '#/writeup' },
+      { type: 'feature', text: 'Socratic question bank, grouped by what each question is for.', href: '#/socratic' },
+      { type: 'feature', text: 'Compare two cognitive models side by side.', href: '#/compare' },
+      { type: 'content', text: 'Coping card deck and a step-by-step safety plan walkthrough.', href: '#/coping' },
+      { type: 'content', text: 'Sa Tagalog: key CBT questions in Filipino. Draft wording, pending review.', href: '#/tagalog' }
+    ]
+  },
+  {
     version: '1.0.0',
     date: '2026-12-17',
     title: 'First release',
