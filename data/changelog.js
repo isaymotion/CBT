@@ -1,0 +1,21 @@
+/* What's new. Newest entry FIRST. version = semver string (also the key for the unseen badge),
+   date = ISO YYYY-MM-DD. Item type: feature | update | correction | content.
+   Optional per item: href (an in-app '#/...' link) shown as "Open". Add an entry for every release,
+   then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
+window.APP_CHANGELOG = [
+  {
+    version: '1.0.0',
+    date: '2026-12-17',
+    title: 'First release',
+    items: [
+      { type: 'content', text: 'All 10 chapters of The Comprehensive Clinician\u2019s Guide to Cognitive Behavioral Therapy as paraphrased study notes with book page numbers, high-yield points and a tap-to-define glossary.', href: '#/chapters' },
+      { type: 'feature', text: 'Flashcards with spaced repetition and a quiz for every chapter.', href: '#/review' },
+      { type: 'feature', text: 'Doubt conceptualization builder: work a case through values, history, doubt label, assumptions and compensatory actions, then compare with the model answer.', href: '#/concept' },
+      { type: 'feature', text: 'Downward arrow trainer: choose the next question until you reach the doubt label.', href: '#/arrow' },
+      { type: 'feature', text: 'Three quick drills: cognitive model sorter, Which tool?, and the anxiety error spotter.', href: '#/practice' },
+      { type: 'feature', text: 'Session structure sequencer, with a "What is missing?" round.', href: '#/session' },
+      { type: 'feature', text: 'CTRS self-rater to track your own session ratings over time.', href: '#/ctrs' },
+      { type: 'feature', text: 'Model maps for every cognitive model in the book, with a rebuild-from-memory mode, and a tool library of every technique.', href: '#/models' }
+    ]
+  }
+];
