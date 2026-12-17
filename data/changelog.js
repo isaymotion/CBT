@@ -4,6 +4,16 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.3.0',
+    date: '2026-12-18',
+    title: 'Goals, personality disorder beliefs and CT-R',
+    items: [
+      { type: 'feature', text: 'Problem list and goals: the book\u2019s method, plus eight vague goals to rewrite and compare.', href: '#/goals' },
+      { type: 'feature', text: 'Personality disorder belief table with a "Which personality disorder?" drill.', href: '#/pd-beliefs' },
+      { type: 'content', text: 'Recovery-oriented cognitive therapy (CT-R) notes for psychosis.', href: '#/ctr' }
+    ]
+  },
+  {
     version: '1.2.0',
     date: '2026-12-18',
     title: 'Deeper chapters',

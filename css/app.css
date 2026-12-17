@@ -535,3 +535,5 @@ select.field{appearance:auto}
 .skill__t{font:500 1rem/1.45 var(--sans)}
 .skill__go{font-weight:700;white-space:nowrap}
 .vign{margin-bottom:14px}
+.gd{margin-bottom:10px}
+.gd__v{font:400 1.1rem/1.5 var(--serif);margin:0 0 10px}

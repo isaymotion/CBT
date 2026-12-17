@@ -21,6 +21,7 @@ Study content is drawn only from *The Comprehensive Clinician's Guide to Cogniti
 
 Added in 1.1.0: interactive worksheets (thought register, pie chart, continuum, activity schedule, fear hierarchy), case write-up coach, Socratic question bank, model compare, coping card deck, safety plan walkthrough, and a draft Tagalog question set (original wording, pending review).
 Added in 1.2.0: in-depth sub-chapters for Chapters 5, 6 and 9, "How the book does it" case walkthroughs and a "Can you do this?" skill checklist for every chapter, plus more flashcards and quiz questions.
+Added in 1.3.0: problem list and goals with a rewrite drill, personality disorder belief table with a drill, and CT-R notes for psychosis.
 
 ## Files to upload
 
