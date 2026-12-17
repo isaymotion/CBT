@@ -20,6 +20,7 @@ Study content is drawn only from *The Comprehensive Clinician's Guide to Cogniti
 - No build step, no accounts, no tracking. Progress is saved in the browser on each device.
 
 Added in 1.1.0: interactive worksheets (thought register, pie chart, continuum, activity schedule, fear hierarchy), case write-up coach, Socratic question bank, model compare, coping card deck, safety plan walkthrough, and a draft Tagalog question set (original wording, pending review).
+Added in 1.2.0: in-depth sub-chapters for Chapters 5, 6 and 9, "How the book does it" case walkthroughs and a "Can you do this?" skill checklist for every chapter, plus more flashcards and quiz questions.
 
 ## Files to upload
 
@@ -42,6 +43,7 @@ data/quiz.js            Quiz questions
 data/glossary.js        Glossary
 data/models.js          Model maps and tool library
 data/drills.js          Practice drills, cases, session structure, CTRS item names
+data/deep.js            Sub-chapters (Chapters 5, 6, 9), case walkthroughs, skill checklists
 data/extras.js          Worksheet examples, Socratic questions, coping cards, safety plan, write-up format, Tagalog drafts
 js/skins.js, js/offline.js   Shared colour themes and Offline copy panel
 offline-files.json      File list for the Offline copy panel (regenerate on every publish)

@@ -4,6 +4,17 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.2.0',
+    date: '2026-12-18',
+    title: 'Deeper chapters',
+    items: [
+      { type: 'content', text: 'Chapters 5, 6 and 9 now have in-depth parts: one page per anxiety disorder, separate pages for behavioral activation and cognitive restructuring, and for personality disorders, self-harm and suicidality. Each lists the interventions step by step.', href: '#/chapter/6' },
+      { type: 'feature', text: 'How the book does it: step through the book\u2019s own cases one move at a time, predicting what comes next.', href: '#/chapters' },
+      { type: 'feature', text: 'Can you do this? A skill checklist at the end of every chapter, linked to the matching drill.', href: '#/chapters' },
+      { type: 'content', text: 'More flashcards and quiz questions on the new material.', href: '#/review' }
+    ]
+  },
+  {
     version: '1.1.0',
     date: '2026-12-18',
     title: 'Worksheets, question bank and write-up coach',

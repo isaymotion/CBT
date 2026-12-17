@@ -521,3 +521,17 @@ select.field{appearance:auto}
 .tl2__tl{font:600 1.12rem/1.5 var(--serif);margin:0 0 6px}
 .tl2__en{margin:0 0 4px;color:var(--ink-2)}
 .tl2__u{margin:0;font-size:.86rem}
+
+/* ===== Third release: sub-chapters, walkthroughs, skill checklists ===== */
+.iv{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md);padding:4px 16px;margin:0 0 8px}
+.iv summary{cursor:pointer;font:700 1rem/1.4 var(--sans);padding:10px 0;min-height:44px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.iv .steps{padding-bottom:10px;font:400 1rem/1.6 var(--serif)}
+.chain__n--do{border-left:5px solid var(--accent)}
+.skills{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+.skill{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md);padding:8px 12px}
+.skill__b{width:44px;height:44px;border-radius:12px;border:2px solid var(--rule);background:var(--paper);color:transparent;display:grid;place-items:center;cursor:pointer;padding:0}
+.skill__b[aria-pressed="true"]{background:var(--good);border-color:var(--good);color:#fff}
+.skill__ico{width:22px;height:22px}
+.skill__t{font:500 1rem/1.45 var(--sans)}
+.skill__go{font-weight:700;white-space:nowrap}
+.vign{margin-bottom:14px}
