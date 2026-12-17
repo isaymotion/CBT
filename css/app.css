@@ -537,3 +537,36 @@ select.field{appearance:auto}
 .vign{margin-bottom:14px}
 .gd{margin-bottom:10px}
 .gd__v{font:400 1.1rem/1.5 var(--serif);margin:0 0 10px}
+
+/* ---------- Section list beside the text / Jump to a section (chapter notes and in-depth parts) ---------- */
+.jump{position:sticky;top:var(--top);z-index:20;margin:0 calc(-1*clamp(16px,4vw,32px)) 18px;padding:8px clamp(16px,4vw,32px);background:var(--paper);border-bottom:1px solid var(--rule)}
+.jump details{background:var(--surface);border:1px solid var(--rule);border-radius:var(--r-md)}
+.jump summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:0 14px;cursor:pointer;font:700 .92rem/1.2 var(--sans);list-style:none}
+.jump summary::-webkit-details-marker{display:none}
+.jump__l::before{content:"";display:inline-block;width:0;height:0;border:5px solid transparent;border-left-color:currentColor;margin-right:6px;transition:transform .15s}
+.jump details[open] .jump__l::before{transform:rotate(90deg) translate(2px,-2px)}
+.jump__cur{font:600 .8rem/1 var(--sans);color:var(--ink-3);font-variant-numeric:tabular-nums}
+.jump .jumpnav{max-height:55vh;overflow:auto;padding:0 6px 8px;border-top:1px solid var(--rule)}
+.jumpnav ol{list-style:none;margin:0;padding:6px 0 0}
+.jumpnav a{display:grid;grid-template-columns:1.8em minmax(0,1fr);gap:6px;align-items:start;padding:8px 8px 8px 10px;border-radius:8px;border-left:3px solid transparent;text-decoration:none;color:var(--ink-2);font:500 .9rem/1.3 var(--sans)}
+.jumpnav a:hover{background:color-mix(in srgb,var(--accent) 10%,var(--surface));color:var(--ink)}
+.jumpnav a.is-current{border-left-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--surface));color:var(--ink);font-weight:700}
+.jumpnav__n{color:var(--ink-3);font-variant-numeric:tabular-nums}
+.jumpnav--side{display:none}
+.readcol{min-width:0}
+.readcol>:first-child{margin-top:0}
+.page .note{scroll-margin-top:62px}
+.page #n-depth{scroll-margin-top:62px}
+@media (min-width:1000px) and (orientation:landscape),(min-width:1280px){
+ html:not([data-secnav="bar"]) .jump{display:none}
+ html:not([data-secnav="bar"]) .readgrid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start}
+ html:not([data-secnav="bar"]) .jumpnav--side{display:block;position:sticky;top:calc(var(--top) + 16px);max-height:calc(100vh - var(--top) - 36px);overflow:auto;padding-right:4px;padding-top:6px}
+ html:not([data-secnav="bar"]) .jumpnav--side ol{padding-top:0}
+ html:not([data-secnav="bar"]) .page .note,html:not([data-secnav="bar"]) .page #n-depth{scroll-margin-top:0}
+}
+@media (min-width:1280px){html:not([data-secnav="bar"]) .readgrid{grid-template-columns:232px minmax(0,1fr);gap:36px}}
+/* The drop-down bar hides on scroll down and returns on scroll up (same body class as the phone tab bar), unless open or focused. */
+.jump{transition:transform .22s ease}
+body.tabbar-hidden .jump:not(:focus-within):not(:has(details[open])){transform:translateY(-115%);pointer-events:none}
+@media (prefers-reduced-motion:reduce){.jump{transition:none}}
+@media print{.jump,.jumpnav--side{display:none !important}.readgrid{display:block}.jump{transform:none}}

@@ -4,6 +4,16 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.4.0',
+    date: '2026-12-18',
+    title: 'Jump to a section',
+    items: [
+      { type: 'feature', text: 'Chapter pages and their in-depth parts now have a list of sections: beside the text on tablets held sideways and computers, where it follows you as you read, and as a Jump to a section bar on phones and upright tablets.' },
+      { type: 'feature', text: 'New choice under Aa: Section list. Choose Beside the text or Drop-down bar (the Jump to a section bar) on tablets held sideways and computers.' },
+      { type: 'feature', text: 'On phones and upright tablets, the Jump to a section bar stays under the top bar, slides away while you read down and comes back when you scroll up a little.' }
+    ]
+  },
+  {
     version: '1.3.0',
     date: '2026-12-18',
     title: 'Goals, personality disorder beliefs and CT-R',

@@ -182,6 +182,10 @@
   setTopVar();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(setTopVar);
 
+  /* ===== Section list placement (Aa panel): 'side' (default) or 'bar' ===== */
+  function applySecNav() { if (store.get('secNav', 'side') === 'bar') document.documentElement.setAttribute('data-secnav', 'bar'); else document.documentElement.removeAttribute('data-secnav'); }
+  applySecNav();
+
   /* ===== Text size (Aa panel) ===== */
   var TEXT_SIZES = [['90', 'textsize.smaller'], ['100', 'textsize.default'], ['112.5', 'textsize.larger'], ['125', 'textsize.largest']];   // [value, strings key]
   function syncSizeRadios(v) {   // the text-size segment on the About page
@@ -210,7 +214,15 @@
       }).join('') + '</div>' +
         '<p class="text-size-panel__title">' + esc(t('theme.title')) + '</p><div class="seg">' + ['auto', 'light', 'dark'].map(function (m) {
         return '<label><input type="radio" name="panelTheme" value="' + m + '"' + (th === m ? ' checked' : '') + '><span>' + esc(t('theme.' + m)) + '</span></label>';
-      }).join('') + '</div>' + (window.Skins ? Skins.pickerHTML(t('skin.title')) : '');
+      }).join('') + '</div>' + secNavSeg() + (window.Skins ? Skins.pickerHTML(t('skin.title')) : '');
+    }
+    /* Section list (chapter notes): beside the text on wide landscape screens, or the drop-down bar. Offered only where the choice applies. */
+    function secNavSeg() {
+      if (!window.matchMedia || !window.matchMedia('(min-width:1000px) and (orientation:landscape),(min-width:1280px)').matches) return '';
+      var sn = store.get('secNav', 'side') === 'bar' ? 'bar' : 'side';
+      return '<p class="text-size-panel__title">' + esc(t('secnav.title')) + '</p><div class="seg">' + ['side', 'bar'].map(function (m) {
+        return '<label><input type="radio" name="secNav" value="' + m + '"' + (sn === m ? ' checked' : '') + '><span>' + esc(t('secnav.' + m)) + '</span></label>';
+      }).join('') + '</div>';
     }
     function open() { build(); panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); var f = panel.querySelector('input:checked'); if (f) f.focus(); }
     function close() { if (panel.hidden) return; panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
@@ -220,6 +232,7 @@
     panel.addEventListener('change', function (e) {
       if (e.target.name === 'skin' && window.Skins) Skins.set(e.target.value);
       if (e.target.name === 'panelTheme') setTheme(e.target.value);
+      if (e.target.name === 'secNav') { if (e.target.value === 'bar') store.set('secNav', 'bar'); else store.del('secNav'); applySecNav(); route({ keepScroll: true }); }
       if (e.target.name === 'textSize') { store.set('textSize', e.target.value); applyTextSize(e.target.value); syncSizeRadios(e.target.value); }
     });
     document.addEventListener('click', function (e) { if (!panel.hidden && !panel.contains(e.target) && e.target !== btn && !btn.contains(e.target)) close(); });
@@ -761,15 +774,71 @@
     return page(head('Chapter ' + c.n + ': ' + c.title, 'Book pages ' + c.pages, ['#/chapters', 'Chapters']) +
       '<p class="actions"><a class="btn btn--solid" href="#/review/' + c.n + '">Flashcards (' + k.total + ')</a> <a class="btn" href="#/quiz/' + c.n + '">Quiz (' + qn + ')</a> <button type="button" class="btn" data-read="' + c.n + '" aria-pressed="' + (!!read[c.n]) + '">' + (read[c.n] ? 'Marked as read' : 'Mark as read') + '</button></p>' +
       '<div class="callout"><p class="callout__title">High-yield</p><ul class="tight">' + c.hy.map(function (h) { return '<li>' + defined(h) + '</li>'; }).join('') + '</ul></div>' +
-      deepSubsHTML(c) +
-      c.notes.map(function (s) { return '<section class="note"><h2>' + esc(s.h) + pg(s.p) + '</h2><ul class="prose">' + s.points.map(function (p) { return '<li>' + defined(p) + '</li>'; }).join('') + '</ul></section>'; }).join('') +
+      secBlock(c.notes.map(function (s, i) { return { id: 'n-' + (i + 1), h: s.h }; }).reduce(function (a, x) { a.push(x); return a; }, subsOf(c.n).length ? [{ id: 'n-depth', h: 'In depth: ' + plural(subsOf(c.n).length, 'part') }] : []),
+        deepSubsHTML(c) + notesHTML(c.notes, 'n-')) +
       deepWalksHTML(c) + deepChecksHTML(c) +
       (ms.length ? '<h2>Model maps in this chapter</h2><div class="chips">' + ms.map(function (m) { return '<a class="chip" href="#/model/' + esc(m.id) + '">' + esc(m.title) + '</a>'; }).join('') + '</div>' : '') +
       (ts.length ? '<h2>Tools in this chapter</h2><div class="chips">' + ts.map(function (x) { return '<a class="chip" href="#/tool/' + encodeURIComponent(x.id) + '">' + esc(x.name) + '</a>'; }).join('') + '</div>' : '') +
       (c.n === 3 ? '<h2>Practise this chapter</h2><div class="chips"><a class="chip" href="#/goals">Problem list and goals</a><a class="chip" href="#/session">Session structure sequencer</a><a class="chip" href="#/ctrs">CTRS self-rater</a></div>' : c.n === 9 ? '<h2>Reference for this chapter</h2><div class="chips"><a class="chip" href="#/pd-beliefs">Personality disorder beliefs</a><a class="chip" href="#/safety-plan">Safety plan walkthrough</a></div>' : c.n === 10 ? '<h2>Reference for this chapter</h2><div class="chips"><a class="chip" href="#/ctr">CT-R for psychosis</a></div>' : '') +
       '<p class="actions">' + (chOf(c.n - 1) ? '<a class="btn" href="#/chapter/' + (c.n - 1) + '">‹ Chapter ' + (c.n - 1) + '</a> ' : '') + (chOf(c.n + 1) ? '<a class="btn" href="#/chapter/' + (c.n + 1) + '">Chapter ' + (c.n + 1) + ' ›</a>' : '') + '</p>');
   };
-  AFTER.chapter = function (n) {
+  /* Section list for the reading notes: a sticky side list on wide landscape screens, a sticky "Jump to a section" drop-down elsewhere. */
+  function notesHTML(list, pre) {
+    return list.map(function (s, i) { return '<section class="note" id="' + pre + (i + 1) + '"><h2>' + esc(s.h) + pg(s.p) + '</h2><ul class="prose">' + s.points.map(function (p) { return '<li>' + defined(p) + '</li>'; }).join('') + '</ul></section>'; }).join('');
+  }
+  function jumpNav(entries, label, cls) {
+    return '<nav class="jumpnav' + (cls ? ' ' + cls : '') + '" aria-label="' + esc(label) + '"><ol>' + entries.map(function (x, i) {
+      return '<li><a href="#" data-jump="' + esc(x.id) + '"><span class="jumpnav__n">' + (i + 1) + '</span><span class="jumpnav__t">' + esc(x.h) + '</span></a></li>';
+    }).join('') + '</ol></nav>';
+  }
+  function secBlock(entries, inner) {
+    if (entries.length < 2) return inner;
+    return '<div class="jump no-print"><details><summary><span class="jump__l">Jump to a section</span><span class="jump__cur" data-jump-cur></span></summary>' + jumpNav(entries, 'Jump to a section') + '</details></div>' +
+      '<div class="readgrid">' + jumpNav(entries, 'Sections on this page', 'jumpnav--side no-print') + '<div class="readcol">' + inner + '</div></div>';
+  }
+  var spyFn = null;
+  function stopSpy() { if (spyFn) { window.removeEventListener('scroll', spyFn); window.removeEventListener('resize', spyFn); spyFn = null; } }
+  function startSpy() {
+    stopSpy();
+    var links = main.querySelectorAll('.jumpnav a[data-jump]'), jb = main.querySelector('.jump'), cur = main.querySelector('[data-jump-cur]'), ids = [], targets = [], i;
+    if (!links.length) return;
+    for (i = 0; i < links.length; i++) { var id = links[i].getAttribute('data-jump'); if (ids.indexOf(id) < 0) { ids.push(id); targets.push(document.getElementById(id)); } }
+    var last = null, ticking = false;
+    function mark(k) {
+      last = k;
+      for (var j = 0; j < links.length; j++) {
+        var on = links[j].getAttribute('data-jump') === ids[k];
+        links[j].classList.toggle('is-current', on);
+        if (on) {
+          links[j].setAttribute('aria-current', 'true');
+          var nav = links[j].closest('.jumpnav');
+          if (nav && nav.classList.contains('jumpnav--side') && nav.scrollHeight > nav.clientHeight) nav.scrollTop = Math.max(0, links[j].offsetTop - nav.clientHeight / 2);
+        } else links[j].removeAttribute('aria-current');
+      }
+      if (cur) cur.textContent = (k + 1) + ' of ' + ids.length;
+    }
+    function run() {
+      ticking = false;
+      if (!targets[0] || !document.body.contains(targets[0])) { stopSpy(); return; }
+      var line = headerH() + (jb && jb.offsetHeight ? jb.offsetHeight : 0) + 24, k = 0;
+      for (var j = 0; j < targets.length; j++) if (targets[j].getBoundingClientRect().top <= line) k = j;
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) k = targets.length - 1;
+      if (k !== last) mark(k);
+    }
+    spyFn = function () { if (!ticking) { ticking = true; window.requestAnimationFrame(run); } };
+    window.addEventListener('scroll', spyFn, { passive: true }); window.addEventListener('resize', spyFn);
+    mark(0); run();
+  }
+  main.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[data-jump]') : null; if (!a) return;
+    e.preventDefault();
+    var el = document.getElementById(a.getAttribute('data-jump')), d = a.closest('details');
+    if (d) d.removeAttribute('open');
+    if (el) el.scrollIntoView({ block: 'start' });
+  });
+  window.addEventListener('hashchange', stopSpy);
+  AFTER.chapter = function (n, sub) {
+    startSpy();
     var b = $('[data-read]'); if (!b) return;
     b.addEventListener('click', function () {
       var r = store.get('read', null) || {}; if (r[n]) delete r[n]; else r[n] = today();
@@ -1539,7 +1608,7 @@
   function deepSubsHTML(c) {
     var subs = subsOf(c.n); if (!subs.length) return '';
     var rd = store.get('subread', null) || {};
-    return '<h2>In depth: ' + plural(subs.length, 'part') + '</h2><div class="stack">' + subs.map(function (s, i) {
+    return '<h2 id="n-depth">In depth: ' + plural(subs.length, 'part') + '</h2><div class="stack">' + subs.map(function (s, i) {
       return '<a class="row row--sm" href="#/chapter/' + c.n + '/' + esc(s.id) + '"><span class="row__n">' + (i + 1) + '</span><span><h3>' + esc(s.title) + '</h3><p>' + esc(s.summary) + '</p><p class="row__meta">pp. ' + esc(s.pages) + '</p></span>' + (rd[c.n + ':' + s.id] ? '<span class="badge badge--ok">Read</span>' : '<span></span>') + '</a>';
     }).join('') + '</div><h2>Chapter overview</h2>';
   }
@@ -1570,7 +1639,7 @@
     return page(head(s.title, 'Chapter ' + c.n + ', part ' + (at + 1) + ' of ' + subs.length + ' · book pages ' + s.pages, ['#/chapter/' + c.n, 'Chapter ' + c.n + ': ' + c.title]) +
       '<p class="lead">' + defined(s.summary) + '</p>' +
       '<p class="actions">' + (m ? '<a class="btn" href="#/model/' + esc(m.id) + '">Model map</a> ' : '') + '<button type="button" class="btn" data-subread="' + esc(k) + '" aria-pressed="' + (!!rd[k]) + '">' + (rd[k] ? 'Marked as read' : 'Mark as read') + '</button></p>' +
-      s.sections.map(function (x) { return '<section class="note"><h2>' + esc(x.h) + pg(x.p) + '</h2><ul class="prose">' + x.points.map(function (p) { return '<li>' + defined(p) + '</li>'; }).join('') + '</ul></section>'; }).join('') +
+      secBlock(s.sections.map(function (x, i) { return { id: 's-' + (i + 1), h: x.h }; }), notesHTML(s.sections, 's-')) +
       ((s.interventions || []).length ? '<h2>Interventions, step by step</h2>' + s.interventions.map(function (x) { return '<details class="iv"><summary>' + esc(x.name) + pg(x.p) + '</summary><ol class="steps">' + x.steps.map(function (st) { return '<li>' + defined(st) + '</li>'; }).join('') + '</ol></details>'; }).join('') : '') +
       ((s.pitfalls || []).length ? '<div class="callout callout--caution"><p class="callout__title">Watch for</p><ul class="tight">' + s.pitfalls.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>' : '') +
       '<p class="actions">' + (at > 0 ? '<a class="btn" href="#/chapter/' + c.n + '/' + esc(subs[at - 1].id) + '">‹ ' + esc(subs[at - 1].title) + '</a> ' : '') + (at < subs.length - 1 ? '<a class="btn btn--solid" href="#/chapter/' + c.n + '/' + esc(subs[at + 1].id) + '">' + esc(subs[at + 1].title) + ' ›</a>' : '<a class="btn btn--solid" href="#/chapter/' + c.n + '">Back to Chapter ' + c.n + '</a>') + '</p>');
