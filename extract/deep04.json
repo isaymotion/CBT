@@ -1,0 +1,225 @@
+{
+  "ch": 4,
+  "subs": [],
+  "walkthroughs": [
+    {
+      "id": "ch4-george-conceptualization",
+      "title": "George: doubt conceptualization and three scenarios",
+      "p": 59,
+      "case": "George is a 28-year-old rookie policeman with panic attacks. The book builds his doubt conceptualization first, because the write-up cannot be completed without it.",
+      "steps": [
+        {
+          "stage": "Shaping experiences",
+          "what": "He grew up with cautious, guarded parents and a highly anxious father who worried all the time, and he was doted on by his family."
+        },
+        {
+          "stage": "Doubt label",
+          "what": "From this he came to believe, I am vulnerable."
+        },
+        {
+          "stage": "Assumptions",
+          "what": "Positive rules say he is okay if he has no physical sensations, is with people who care for him, and avoids anxiety-provoking things. Negative rules say sensations, being alone or stressful situations make him vulnerable."
+        },
+        {
+          "stage": "Scenario: movie",
+          "what": "At a movie with his girlfriend he thinks something is wrong with him, he can't handle it and he will die. He feels anxious with shortness of breath, and he leaves the movie."
+        },
+        {
+          "stage": "Scenario: acid reflux",
+          "what": "With acid reflux he thinks his body is weak and he will have a heart attack. He has chest pain and a fast heart rate, and he checks his pulse."
+        },
+        {
+          "stage": "Scenario: home alone",
+          "what": "Alone watching TV he thinks he might panic, lose control and die and that his parents cannot help. He feels doom and chest pain, and he calls his parents."
+        },
+        {
+          "stage": "Compensatory actions",
+          "what": "Avoidance of work, social situations and self-disclosure, constant pulse checking for reassurance, and staying close to family for protection."
+        }
+      ],
+      "lesson": "The doubt label and its if-then rules explain why different events produce the same pattern of fear and reassurance seeking, which is the basis for the formulation."
+    },
+    {
+      "id": "ch4-george-writeup",
+      "title": "George: from formulation to outcome",
+      "p": 62,
+      "case": "George's write-up moves from the history of his panic attacks through the formulation and treatment plan to a six-session course of treatment.",
+      "steps": [
+        {
+          "stage": "Presentation",
+          "what": "He sought treatment after an incident on the force with a burning throat, a pounding heart, dizziness and the thought that he was having a heart attack. Panic attacks began six months earlier in police academy training and an emergency room visit found him physically healthy."
+        },
+        {
+          "stage": "Precipitant",
+          "what": "His admission to the police academy, a lifelong dream, may have precipitated the panic disorder."
+        },
+        {
+          "stage": "Working hypothesis",
+          "what": "Following his cautious parents he overestimated danger and underestimated his coping. Attention to body sensations made them stronger, and avoidance of feared symptoms damaged his work and social life."
+        },
+        {
+          "stage": "Problems and goals",
+          "what": "Problems include panic attacks, anticipatory anxiety, avoiding colleagues and friends, psychotropic medication, and returning to work. Goals include telling anxiety from panic, extinguishing panic, stopping medication, returning to work and being social."
+        },
+        {
+          "stage": "Plan",
+          "what": "Teach the cognitive model, link his interpretation of benign cues as dangerous to the cognitive model of anxiety and panic, and help him reconnect socially and return to work."
+        },
+        {
+          "stage": "Interventions",
+          "what": "Education on the cognitive model of anxiety and the panic cycle, the risk and resource ratio to evaluate threats and resources, and interoceptive exposure in session to simulate panic."
+        },
+        {
+          "stage": "Obstacle",
+          "what": "He balked at a homework assignment that would raise the chance of a panic attack. They compared advantages and disadvantages, built a rationale from the advantages, and he completed the exposure."
+        },
+        {
+          "stage": "Outcome",
+          "what": "He responded well to six sessions and ended treatment without fear of his bodily sensations and was back in social situations and at work."
+        }
+      ],
+      "lesson": "Each section of the write-up follows from the one before: the conceptualization leads to the working hypothesis, which drives the goals, plan and chosen interventions."
+    }
+  ],
+  "checklist": [
+    {
+      "skill": "I can name the four sections of the case write-up and the content of each.",
+      "p": 53,
+      "link": "#/writeup"
+    },
+    {
+      "skill": "I can write a concise case history that supports the diagnosis throughout, using a fictitious name and only three to five salient mental status features.",
+      "p": 54,
+      "link": "#/writeup"
+    },
+    {
+      "skill": "I can complete a doubt conceptualization before writing the cross-sectional and longitudinal views.",
+      "p": 53,
+      "link": "#/concept"
+    },
+    {
+      "skill": "I can tell a precipitant from an activating situation and a cross-sectional view from a longitudinal view.",
+      "p": 55,
+      "link": "#/writeup"
+    },
+    {
+      "skill": "I can write a working hypothesis that links the conceptualization to the cognitive model for the client's disorder.",
+      "p": 56,
+      "link": "#/writeup"
+    },
+    {
+      "skill": "I can write a problem list, collaborative goals and a plan that weaves together goals, history and the working hypothesis.",
+      "p": 56,
+      "link": "#/writeup"
+    },
+    {
+      "skill": "I can describe three major interventions with a rationale, and one obstacle with my conceptualization of why it arose.",
+      "p": 57,
+      "link": "#/writeup"
+    }
+  ],
+  "cards": [
+    {
+      "q": "What was the problem list in George's treatment plan?",
+      "a": "Panic attacks, anticipatory anxiety, avoidance of colleagues and friends, use of psychotropic medication, and returning to work after a leave of absence.",
+      "p": 65
+    },
+    {
+      "q": "What were George's treatment goals?",
+      "a": "Tell anxiety from panic, strengthen coping with anxiety, extinguish panic attacks, stop psychotropic medication, feel comfortable returning to work, and be social again.",
+      "p": 65
+    },
+    {
+      "q": "What strengths did the write-up list for George?",
+      "a": "He was extremely motivated, collaborated on the agenda, sessions and homework, had above average intelligence, and a good family support system.",
+      "p": 65
+    },
+    {
+      "q": "How did George's panic attacks begin, according to his history of present illness?",
+      "a": "Six months before, during police academy training. An emergency room visit found good physical health and he was told it was a panic attack.",
+      "p": 62
+    },
+    {
+      "q": "What did George's past psychiatric history show about medication and prior therapy?",
+      "a": "His family doctor gave as-needed Ativan and an antidepressant but he disliked taking psychotropics. Brief insight-oriented therapy for panic had not helped.",
+      "p": 63
+    },
+    {
+      "q": "What family history relevant to anxiety and mood was in George's case history?",
+      "a": "His father was a worrier who fretted about his health, and both his grandmothers had been treated for depression.",
+      "p": 63
+    },
+    {
+      "q": "In George's movie scenario, what did he think and do?",
+      "a": "He thought something was wrong with him, he could not handle it and he would die, then made his girlfriend leave the movie.",
+      "p": 64
+    },
+    {
+      "q": "How did the write-up say hiding his panic added to George's distress?",
+      "a": "Trying to hide his difficulties raised his anxiety, and self-criticism and isolation may have added to his low mood.",
+      "p": 64
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In the cross-sectional view, how many current activating situations does the book ask for?",
+      "opts": [
+        "Up to three",
+        "Exactly ten",
+        "Only one",
+        "As many as the client can recall"
+      ],
+      "a": 0,
+      "why": "The instructions ask the therapist to list up to three current activating situations or memories of them, with the typical thoughts, emotions and behaviors.",
+      "p": 55
+    },
+    {
+      "q": "George's stated reason for wanting to stop psychotropic medication was:",
+      "opts": [
+        "It caused daytime drowsiness",
+        "His family physician forbade it",
+        "He did not want to become dependent on medication for his anxiety",
+        "It did not reduce his panic"
+      ],
+      "a": 2,
+      "why": "The problem list notes that George did not want to become dependent on medication for his anxiety.",
+      "p": 65
+    },
+    {
+      "q": "When George was at home alone watching TV, which assumption and behavior did the book pair?",
+      "opts": [
+        "If I am alone, then I won't be okay; he calls his parents",
+        "If I avoid anxiety, then I'll be okay; he checks his pulse",
+        "If I don't have physical sensations, then I'm okay; he leaves",
+        "If I put myself in stressful situations, then I'll be vulnerable; he naps"
+      ],
+      "a": 0,
+      "why": "The home-alone scenario linked the alone assumption to calling his parents. The pulse checking belonged to the acid reflux scenario.",
+      "p": 61
+    },
+    {
+      "q": "How long was George's treatment?",
+      "opts": [
+        "Twelve sessions",
+        "Three sessions",
+        "Six sessions",
+        "Twenty sessions"
+      ],
+      "a": 2,
+      "why": "The outcome section reports that George responded well to six sessions and ended treatment without fear of his bodily sensations.",
+      "p": 66
+    },
+    {
+      "q": "Which statement best describes the working hypothesis in George's write-up?",
+      "opts": [
+        "He lacked motivation for therapy",
+        "He overestimated danger and underestimated coping, and attention to sensations intensified them, leading to avoidance",
+        "His medication caused his panic attacks",
+        "His social life was the only problem"
+      ],
+      "a": 1,
+      "why": "The hypothesis ties his cautious upbringing, overestimation of danger, intensified sensations and avoidance together with the cognitive model of panic.",
+      "p": 65
+    }
+  ]
+}

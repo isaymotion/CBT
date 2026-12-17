@@ -1,0 +1,267 @@
+{
+  "ch": 8,
+  "subs": [],
+  "walkthroughs": [
+    {
+      "id": "ch8-jim-buyin",
+      "title": "Jim: building buy-in with a cost-benefit analysis",
+      "p": 170,
+      "case": "Jim has a history of heavy drinking and believes it is not a problem, even after his wife files for divorce and he is arrested for a DUI.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "Jim drinks more often. His wife files for divorce without warning, and he is arrested for a DUI after hitting a parked car while intoxicated."
+        },
+        {
+          "stage": "Presentation",
+          "what": "He is mandated to treatment, insists he has no problem, makes excuses for the accident such as exhaustion, and blames his wife for quitting on the marriage."
+        },
+        {
+          "stage": "Intervention",
+          "what": "Treatment starts with a list of pros and cons of his substance use rather than with relapse work."
+        },
+        {
+          "stage": "Reframe",
+          "what": "The analysis includes advantages of drinking, each paired with an objective reframe, such as that it helps him relax but cost him his family and an arrest."
+        },
+        {
+          "stage": "Clinician question",
+          "what": "Jim lists disadvantages of drinking and advantages of not drinking, and also names the disadvantages of sobriety, such as tolerating bad feelings, with a reframe that those feelings pass."
+        },
+        {
+          "stage": "Reaction",
+          "what": "The exercise gives him insight into his drinking problem and makes him more receptive to treatment."
+        },
+        {
+          "stage": "New conclusion",
+          "what": "He reaches a conclusion for a coping statement: drinking avoids his situation and shame short term but problems worsen, and facing his mistakes will bring pride."
+        }
+      ],
+      "lesson": "When clients focus on the benefits of using and minimize the costs, an honest cost-benefit analysis that includes a reframe of each pro creates the motivation to engage."
+    },
+    {
+      "id": "ch8-jim-path",
+      "title": "Jim: mapping the path of abuse to a lapse",
+      "p": 178,
+      "case": "The book maps Jim's drinking episode onto the cognitive model of relapse and names an intervention at each point.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "Without warning his wife asks for a divorce, tells him he is no longer welcome on the family vacation and asks him to leave the home."
+        },
+        {
+          "stage": "Drug-related belief",
+          "what": "He believes the only way to cope and forget his situation is to drink. The intervention reframes this: drinking will not make it go away, and staying sober means coping and problem solving."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "He thinks poor me, this is unfair and I don't deserve this. The reframe acknowledges that his wife had enough, that he could have killed someone, and that he now deserves to be part of his family."
+        },
+        {
+          "stage": "Urges and cravings",
+          "what": "He pictures going to a bar and feeling better. The intervention swaps in a negative image of handcuffs, a police car and a jail cell, and uses relaxation or distraction to delay."
+        },
+        {
+          "stage": "Permission-giving belief",
+          "what": "He thinks he deserves a drink after all he has been through. The reframe notes he can cope with the hardship and deserves his family more than a drink."
+        },
+        {
+          "stage": "Instrumental strategy",
+          "what": "He gets in the car and heads to the nearest bar. The alternative is the gym, a meeting or cooking a dinner."
+        },
+        {
+          "stage": "Lapse",
+          "what": "He orders drink after drink, drives home drunk, hits a parked car and gets a DUI."
+        },
+        {
+          "stage": "Intervention",
+          "what": "After the lapse he continues recovery behaviors that affirm sobriety, such as staying in therapy and starting 12-step meetings."
+        }
+      ],
+      "lesson": "Every point on the path is a point of understanding and a point of intervention, and it is never too late to change direction."
+    },
+    {
+      "id": "ch8-sami",
+      "title": "Sami: a lapse after 18 months of sobriety",
+      "p": 182,
+      "case": "Sami had almost 18 months of sobriety from crack cocaine when she decided occasional use might be okay.",
+      "steps": [
+        {
+          "stage": "Automatic thought",
+          "what": "After nearly 18 months sober, Sami decides that occasional crack use might be acceptable."
+        },
+        {
+          "stage": "Instrumental strategy",
+          "what": "She contacts a friend and seeks out crack, using the money from her new job."
+        },
+        {
+          "stage": "Reaction",
+          "what": "She gets high, feels horrible afterward and comes straight into treatment saying she does not want to use."
+        },
+        {
+          "stage": "Intervention",
+          "what": "Treatment frames the lapse as an opportunity for fortification against substance use."
+        },
+        {
+          "stage": "New conclusion",
+          "what": "She learns that her addiction is lifelong and that even one drag is too much because no amount is enough."
+        },
+        {
+          "stage": "Coping statement",
+          "what": "She reminds herself of people who care about her and of her living situation and rent money, and develops the statement that she is no longer weak or helpless."
+        },
+        {
+          "stage": "Identity work",
+          "what": "Feeling like a fake after getting sober, she learns there is no old her and new her, just a lovable, capable woman who struggled with addiction."
+        }
+      ],
+      "lesson": "Vulnerability to relapse continues after long sobriety. Treat a lapse as a learning opportunity, reinforce commitment, and separate the addiction from the person's identity."
+    }
+  ],
+  "checklist": [
+    {
+      "skill": "I can lay out the cognitive model of relapse from trigger through continued use or relapse.",
+      "p": 169,
+      "link": "#/models"
+    },
+    {
+      "skill": "I can build buy-in with a four-part cost-benefit analysis of substance use and an honest reframe of each advantage of using.",
+      "p": 170,
+      "link": "#/tools"
+    },
+    {
+      "skill": "I can separate external from internal triggers and plan to avoid, reduce or tolerate each one.",
+      "p": 172,
+      "link": null
+    },
+    {
+      "skill": "I can test a drug-related belief with guided questions or a behavioral experiment.",
+      "p": 173,
+      "link": "#/socratic"
+    },
+    {
+      "skill": "I can run the interoceptive urge exposure and help the client conclude that cravings pass without use.",
+      "p": 174,
+      "link": null
+    },
+    {
+      "skill": "I can answer permission-giving beliefs and put obstacles in the way of instrumental strategies.",
+      "p": 177,
+      "link": "#/coping"
+    },
+    {
+      "skill": "I can map a client's path of abuse and name an intervention at each of the seven points.",
+      "p": 178,
+      "link": "#/writeup"
+    },
+    {
+      "skill": "I can prepare a client for relapse vulnerabilities and frame a lapse as a chance to learn.",
+      "p": 182,
+      "link": "#/coping"
+    }
+  ],
+  "cards": [
+    {
+      "q": "In the cost-benefit analysis for substance use, what does the worksheet ask clients to look for in each advantage of using?",
+      "a": "The but: for example it feels good, but there is a downside, and sobriety is hard, but there is an answer to that.",
+      "p": 171
+    },
+    {
+      "q": "How did Jim's analysis answer the disadvantage of not drinking, having to tolerate bad feelings?",
+      "a": "He noted that the feelings are temporary and will pass.",
+      "p": 170
+    },
+    {
+      "q": "What does the I Can Stay Sober card say about asking others for help?",
+      "a": "Needing help does not mean being weak; letting others help makes the client smart and strong.",
+      "p": 184
+    },
+    {
+      "q": "In Jim's path of abuse, what image replaced his picture of having a drink at the bar?",
+      "a": "Being handcuffed, dragged into the police car and sitting alone in a jail cell with no one to call.",
+      "p": 178
+    },
+    {
+      "q": "What activities did the book offer Jim instead of heading to the bar?",
+      "a": "Going to the gym, attending a meeting and cooking a great dinner.",
+      "p": 179
+    },
+    {
+      "q": "What behaviors does the book say are likely to lead recovering clients into trouble?",
+      "a": "Skipping 12-step meetings, heading to the old neighborhood, and trying to contact friends who use substances.",
+      "p": 182
+    },
+    {
+      "q": "Why did Sami feel like a fake after getting sober?",
+      "a": "She believed she was a different person from the old her, and therapy showed there was only one her who had always been capable and lovable.",
+      "p": 183
+    },
+    {
+      "q": "On the I Can Resist the Urge card, how long does being high feel good compared with its consequences?",
+      "a": "It feels good for a short time, about 10 to 15 minutes, while the negative outcomes last much longer.",
+      "p": 183
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In Jim's path of abuse, which step does the thought 'Poor me, I should be with my family on vacation' belong to?",
+      "opts": [
+        "Drug-related belief",
+        "Permission-giving belief",
+        "Substance-biased automatic thought",
+        "Instrumental strategy"
+      ],
+      "a": 2,
+      "why": "The book lists poor me and this is so unfair as the substance-biased automatic thoughts at step three of Jim's map.",
+      "p": 178
+    },
+    {
+      "q": "For the trigger in Jim's path of abuse (his wife's request for divorce), which intervention does the book give?",
+      "opts": [
+        "Remove him from the home permanently",
+        "Reinforce his ability to cope with stress and increase social connectedness, such as the gym or visiting his mother",
+        "Start with the cost-benefit analysis again",
+        "Tell him to avoid all contact with his family"
+      ],
+      "a": 1,
+      "why": "At the trigger step the book reinforces coping with stress and suggests social outlets instead of facing the empty home.",
+      "p": 178
+    },
+    {
+      "q": "In the Daily Record of Cravings, how is craving intensity rated?",
+      "opts": [
+        "On a percent scale from 0 to 100",
+        "As yes or no",
+        "As low, medium or high only",
+        "As the number of drinks planned"
+      ],
+      "a": 0,
+      "why": "The worksheet uses a scale from no craving at 0 to extreme craving at 100 percent.",
+      "p": 175
+    },
+    {
+      "q": "What conclusion did Sami reach about her lapse?",
+      "opts": [
+        "Occasional use is manageable for her",
+        "Her addiction proves she is a bad person",
+        "One drag is too much because no amount is enough",
+        "She no longer needs treatment"
+      ],
+      "a": 2,
+      "why": "Treatment helped her see crack addiction as a lifelong problem, so even one drag is too much and no amount is enough.",
+      "p": 182
+    },
+    {
+      "q": "According to the chapter, what should clients keep doing with their cost-benefit analysis once they are sober?",
+      "opts": [
+        "Put it away once sobriety starts",
+        "Delete the advantages of using",
+        "Examine it regularly and add more reasons to abstain",
+        "Share it with friends who still use"
+      ],
+      "a": 2,
+      "why": "The book advises regularly reviewing and updating the list with more reasons to abstain, to solidify commitment to sobriety.",
+      "p": 182
+    }
+  ]
+}

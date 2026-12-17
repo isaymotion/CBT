@@ -1,0 +1,275 @@
+{
+  "ch": 10,
+  "subs": [],
+  "walkthroughs": [
+    {
+      "id": "ch10-demons-walk",
+      "title": "The young man and the demons at the edge of the woods",
+      "p": 237,
+      "case": "A young man out walking with his father sees demons at the edge of the woods, becomes frightened and goes home. His therapist reviews the memory with a functional chain analysis.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "He is walking with his father, who is talking about people at work, and he struggles to follow what is said."
+        },
+        {
+          "stage": "Reaction",
+          "what": "His heart starts racing and he hears muttering, and he links the distress to the muttering and concludes it must be demons."
+        },
+        {
+          "stage": "Safety behavior",
+          "what": "He sees the dark edge of the woods and becomes more anxious, looks down to avoid the demons, forms an image of them and retreats home."
+        },
+        {
+          "stage": "Clinician question",
+          "what": "The therapist has him revisit the memory in great detail to build a chain of the factors that increased the experience."
+        },
+        {
+          "stage": "New conclusion",
+          "what": "He sees that, demons or not, he gets little time with his father and this was lost, and that looking down kept him from checking the situation."
+        },
+        {
+          "stage": "Intervention",
+          "what": "He agrees to another walk near the woods and teaches his father mindfulness skills, which are incompatible with the father talking too fast and himself being overwhelmed."
+        },
+        {
+          "stage": "Cognitive restructuring",
+          "what": "In session he learns he can tolerate the anxiety, that he is helpful to his father, and that his stress comes from false perceptions of threat and emotional reasoning."
+        },
+        {
+          "stage": "Hallucination exposure",
+          "what": "He imagines the last time he saw the demons vividly and then stays quiet for 30 seconds, showing he can make the experience louder or quieter at will."
+        },
+        {
+          "stage": "Outcome",
+          "what": "He concludes the hallucinations are not worth fearing because they are in his control."
+        }
+      ],
+      "lesson": "A functional chain analysis shows what raises and lowers hallucinations. Experiments and exposure change the appraisals of control and power rather than arguing about whether the demons are real."
+    },
+    {
+      "id": "ch10-haters",
+      "title": "The college student and the voices saying everyone hates him",
+      "p": 237,
+      "case": "A college student hears voices saying the police are coming and that everyone hates him. He cannot focus in class and spends time listening for them.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "The voices tell him scary things, such as that police are on their way and that everyone hates him."
+        },
+        {
+          "stage": "Reaction",
+          "what": "He is distracted in class and spends time listening for the voices and preparing for their warnings."
+        },
+        {
+          "stage": "Clinician question",
+          "what": "In session the clinician asks about the people who supposedly hate him and presses him to name at least one person."
+        },
+        {
+          "stage": "Evidence",
+          "what": "He cannot come up with an example, so the clinician asks how he feels and what he does when these people say everyone hates him."
+        },
+        {
+          "stage": "Consequence",
+          "what": "He reports feeling sad and paranoid and responding by isolating."
+        },
+        {
+          "stage": "Socratic reframe",
+          "what": "The clinician notes that these people say terrible things, make him feel awful, and between them they cannot find one hater, and asks what that means about these people."
+        },
+        {
+          "stage": "New conclusion",
+          "what": "The student says they must be stupid, the clinician adds or liars, and they agree that, whatever the voices are, they are not worth his time."
+        },
+        {
+          "stage": "Plan",
+          "what": "They begin developing a plan to stop attending to the voices."
+        }
+      ],
+      "lesson": "A strong Socratic style can show that voices are untrustworthy by checking their claims against the evidence, which lowers their credibility."
+    },
+    {
+      "id": "ch10-hospital-owner",
+      "title": "The client who believes he owns the hospital",
+      "p": 239,
+      "case": "A client maintains the delusion that he owns the hospital where he lives, despite the ridicule it brings him.",
+      "steps": [
+        {
+          "stage": "Function question",
+          "what": "The clinician asks what is good about owning the hospital, which does not endorse the belief because anyone can answer it."
+        },
+        {
+          "stage": "Answer",
+          "what": "The client says that you have a role and get respect."
+        },
+        {
+          "stage": "Formulation",
+          "what": "This shows the need to be met (a role and respect) and suggests underlying core beliefs of being irrelevant and helpless that the delusion compensates for."
+        },
+        {
+          "stage": "Intervention",
+          "what": "The clinician uses the therapeutic relationship, with shared activities and an exchange of ideas, to prime new beliefs about capability and respect."
+        },
+        {
+          "stage": "Reaction",
+          "what": "Because the need is being met, the client's focus on the delusion lessens."
+        },
+        {
+          "stage": "Homework",
+          "what": "These interactions become routines that meet the need and are placed into an activity schedule."
+        },
+        {
+          "stage": "Outcome",
+          "what": "The client can eventually restructure beliefs about capability and respect on the basis of what he experiences in the routines."
+        }
+      ],
+      "lesson": "When a delusion compensates for low self-esteem, find the need it serves and meet that need in a different way, rather than confronting the belief."
+    }
+  ],
+  "checklist": [
+    {
+      "skill": "I can describe the world-threatening, self-defeated and future-same beliefs of the cognitive model of psychosis.",
+      "p": 230,
+      "link": "#/models"
+    },
+    {
+      "skill": "I can explain that CBT for psychosis aims to reduce distress and interference rather than eliminate hallucinations or delusions.",
+      "p": 230,
+      "link": null
+    },
+    {
+      "skill": "I can start work on negative symptoms with experiments such as a walk and then build an activity schedule.",
+      "p": 231,
+      "link": "#/worksheet/activity"
+    },
+    {
+      "skill": "I can identify whether a client's belief about voices concerns control, credibility or power, and avoid targeting externality first.",
+      "p": 232,
+      "link": "#/drill/sorter"
+    },
+    {
+      "skill": "I can set up a structured versus unstructured day comparison to test whether activity reduces hallucinations.",
+      "p": 233,
+      "link": "#/worksheet/activity"
+    },
+    {
+      "skill": "I can run a functional chain analysis of a hallucination episode and use it to design an experiment.",
+      "p": 237,
+      "link": "#/writeup"
+    },
+    {
+      "skill": "I can describe the self-referential, intentionalizing, externalizing and confirmatory biases in a delusion.",
+      "p": 238,
+      "link": "#/drill/errors"
+    },
+    {
+      "skill": "I can explore a delusion in a gentle Socratic way, asking what the belief provides rather than confronting it.",
+      "p": 239,
+      "link": "#/socratic"
+    }
+  ],
+  "cards": [
+    {
+      "q": "In the book's example, why does isolating out of fear of public hallucinations backfire?",
+      "a": "Isolation raises anxiety and perceived threat, which makes hallucinating more likely and reinforces the belief that the voices are in control.",
+      "p": 232
+    },
+    {
+      "q": "What happened to the client who left the house despite the voice's warning and felt leg pain?",
+      "a": "The pain seemed to confirm the voice's power, but the clinician helped him see his interpretation was the problem and that leaving fit his desired life.",
+      "p": 233
+    },
+    {
+      "q": "What should clients record on each day of the structured and unstructured day exercise?",
+      "a": "How they felt, how worthwhile the day was, and the intensity and frequency of auditory or visual experiences.",
+      "p": 234
+    },
+    {
+      "q": "Why did the young man in the demons case look down, and what did that cost him?",
+      "a": "He looked down to avoid the demons, which stopped him from evaluating the situation and left him with his fears.",
+      "p": 237
+    },
+    {
+      "q": "In the student with the demon possession history, which bias does whispering heard in class illustrate?",
+      "a": "Self-referential bias, in which the student gives personal meaning to irrelevant information.",
+      "p": 238
+    },
+    {
+      "q": "What part of the delusion did the clinician target in the student who feared others knew of his demon possession?",
+      "a": "The part that increased isolation, by using Socratic questions about its helpfulness and planning to engage at parties, without challenging the delusion itself.",
+      "p": 239
+    },
+    {
+      "q": "In the college student whose voices insulted his sexuality, how did sitting at the back of the class affect the voices?",
+      "a": "It gave ambiguous social cues and raised anxiety, making the voices more intense.",
+      "p": 238
+    },
+    {
+      "q": "What medication plans might clients choose, according to the chapter?",
+      "a": "Stay on medicine while building up CBT and then work with the psychiatrist to taper, or remain on medicine long term.",
+      "p": 239
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the young man conclude after the hallucination exposure of vividly imagining the demons and then being quiet for 30 seconds?",
+      "opts": [
+        "The demons were real and dangerous",
+        "He could not tolerate the anxiety",
+        "He could make the hallucinations louder or quieter, so they were in his control",
+        "His father was responsible for the demons"
+      ],
+      "a": 2,
+      "why": "The exposure showed he could change the hallucination at his own initiation, reducing the perceived control the voices had over him.",
+      "p": 237
+    },
+    {
+      "q": "In the hospital owner case, what does the answer 'You have a role and get respect' reveal?",
+      "opts": [
+        "The delusion is a good idea to endorse",
+        "The client is lying",
+        "The need served by the delusion and likely core beliefs of irrelevance and helplessness",
+        "That the client needs no further treatment"
+      ],
+      "a": 2,
+      "why": "The answer gives the need to be met and suggests underlying core beliefs about being irrelevant and helpless that the delusion compensates for.",
+      "p": 239
+    },
+    {
+      "q": "What did the clinician do when the voices told the college student that everyone hated him?",
+      "opts": [
+        "Told him the voices were not real",
+        "Asked him to name even one person who hated him and used the lack of examples as evidence",
+        "Switched him to a different medication",
+        "Asked him to ignore the voices without discussion"
+      ],
+      "a": 1,
+      "why": "The clinician pressed for a single name, and when none came, used that to conclude with him that the voices were not worth his time.",
+      "p": 238
+    },
+    {
+      "q": "In the student who lacked self-confidence and heard insulting voices, which intervention did the book describe?",
+      "opts": [
+        "Increase his self-confidence, test his safety behaviors with behavioral experiments and drop them",
+        "Encourage him to sit in the back of the class",
+        "Tell him the voices were external",
+        "Ask him to stay away from small classes"
+      ],
+      "a": 0,
+      "why": "Therapy built self-confidence, normalized social insecurity, evaluated safety behaviors and used experiments that led him to engage with people.",
+      "p": 238
+    },
+    {
+      "q": "According to the chapter, why is aggressive confrontation of a delusion discouraged?",
+      "opts": [
+        "Delusions are always completely false",
+        "It can compromise treatment and make clients defensive, and there may be some truth in the belief",
+        "Delusions never respond to reason",
+        "Medication works faster without discussion"
+      ],
+      "a": 1,
+      "why": "The book says beliefs feel true to the client, there may be some truth in them, and confrontation can cause defensiveness and harm treatment.",
+      "p": 239
+    }
+  ]
+}

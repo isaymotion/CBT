@@ -1,0 +1,1263 @@
+{
+ "ch": 5,
+ "subs": [
+  {
+   "id": "assessment",
+   "title": "The cognitive model of depression and assessment with mood scales",
+   "pages": "69-70",
+   "summary": "Depression is understood through a negatively biased view of self, future and world, and treatment pairs behavioral activation with cognitive restructuring. Mood scales measure severity, show progress, evaluate the session and set the priorities for treatment.",
+   "model": "depression-cognitive-triad",
+   "sections": [
+    {
+     "h": "The cognitive triad",
+     "p": 69,
+     "points": [
+      "Thinking in depression is negatively biased in three spheres: a negative view of the self, of the future, and of the world.",
+      "Examples are seeing oneself as worthless, believing nothing will ever get better, and assuming that no one cares.",
+      "The triad of biases is linked to paralysis of will, depressed mood, suicidal wishes, increased dependency, avoidance and social withdrawal.",
+      "The triad appears whatever the cause of the depression, and it can be treated whatever the cause as well."
+     ]
+    },
+    {
+     "h": "Two key components of treatment",
+     "p": 69,
+     "points": [
+      "Cognitive restructuring means identifying, evaluating and modifying distorted, exaggerated negative automatic thoughts into more realistic and rational beliefs.",
+      "Behavioral activation is the second component, because withdrawal and inactivity feed negative biases and block recovery.",
+      "Getting clients active and socially reconnected is often a necessary first step in depression treatment.",
+      "Activation also supplies the data that cognitive change needs, and it improves mood along the way.",
+      "Assessing how severe the symptoms are lets the clinician structure and prioritize treatment."
+     ]
+    },
+    {
+     "h": "Choosing a mood scale",
+     "p": 69,
+     "points": [
+      "Reliable and valid self-report measures exist, including the Beck Depression Inventory-II and the Burns Brief Mood Survey.",
+      "A simple alternative is to ask the client for a subjective rating on a scale from 0 (not at all severe) to 10 (severe).",
+      "The rating can target whatever the client struggles with: irritability, agitation, frustration, anger, anxiety or hopelessness, not only depressed mood.",
+      "Mood can be rated as a weekly average for a chosen mood, or as a daily log of overall mood from poor to excellent."
+     ]
+    },
+    {
+     "h": "What mood measures are for",
+     "p": 69,
+     "points": [
+      "Depressed clients often fail to notice progress from severe to moderate depression to recovery, so weekly scales give them an objective marker.",
+      "A weekly rating at the start of a session opens a discussion of what improved or worsened the mood during the week.",
+      "Ratings during and at the end of a session show whether the chosen strategy is working.",
+      "Example: a mood of 2 that rises to 4 when talking about a garden suggests scheduling more gardening, since thinking about it helped.",
+      "For high-risk clients, a lower mood at the end of the session signals that immediate intervention is necessary."
+     ]
+    },
+    {
+     "h": "Using mood to set session priorities",
+     "p": 70,
+     "points": [
+      "A low reported mood prompts questions about suicidal or homicidal ideation, sleep, dramatic weight change or problematic eating, and daily functioning such as hygiene or mobility.",
+      "Suicidal or homicidal risk is always the top priority, because clients cannot recover if they are not alive, are hospitalized with medical problems, or are incarcerated.",
+      "Poor eating, poor hygiene and lack of sleep also create risk, for example cardiac problems with anorexia and fatigue, irritability and psychosis with sleep deprivation.",
+      "Many of these problems can be handled with CBT, but more serious ones may need ancillary services such as pharmacotherapy and a consultation."
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "name": "Mood rating on a Likert scale",
+     "p": 70,
+     "steps": [
+      "Choose the mood or moods to track, such as depression, hopelessness, anger or anxiety.",
+      "Ask the client for an average rating for the past week on a 0 to 10 scale, or for a daily overall mood log.",
+      "Review the rating at the start of the session and discuss what improved or worsened it.",
+      "Re-rate during and at the end of the session to see whether the strategy helped.",
+      "Use the rating to set priorities, treating suicidal or homicidal risk first and any drop at session end in a high-risk client as a call for immediate action."
+     ]
+    }
+   ],
+   "pitfalls": [
+    "Clients with depression often miss their own progress, so without a weekly measure the gains can go unnoticed.",
+    "Failing to ask about suicidal or homicidal thinking when mood is low neglects the top priority, since clients cannot recover if they are not alive.",
+    "A mood drop at the end of a session in a high-risk client should not be ignored."
+   ]
+  },
+  {
+   "id": "behavioral-activation",
+   "title": "Behavioral activation: assessment, activity schedule and key concepts",
+   "pages": "70-87",
+   "summary": "Behavioral activation begins with a behavioral assessment using the activity schedule, learns from it, and then teaches seven key concepts that help the client plan and carry out activity despite low energy and hopelessness.",
+   "model": "inactivity-cycle",
+   "sections": [
+    {
+     "h": "The behavioral assessment",
+     "p": 70,
+     "points": [
+      "The first step is to find out how behaviorally active the client is and get a clear picture of daily activities.",
+      "Each activity is assessed for pleasure, mastery and social interaction: is it enjoyable, does it give a sense of accomplishment, does it involve other people.",
+      "These three qualities are essential for well-being and protect against depression.",
+      "When a schedule is unbalanced, with too much time alone or too much attention to jobs and other people, joy is hard to find and depression prevails.",
+      "Because depressed clients remember negatively and misreport, walk through the previous day with them, and writing down the actual day gives a more objective picture."
+     ]
+    },
+    {
+     "h": "The activity schedule",
+     "p": 71,
+     "points": [
+      "The activity schedule is the tool of choice. Clients log what they do each hour and rate their mood at the time on a 0 to 10 scale.",
+      "It gives a baseline of what the client does and shows whether more activity, mastery, pleasure or social contact is needed.",
+      "Introduce it with a clear rationale: it shows how active the client is and whether mood responds to particular activities or people.",
+      "Start it in session, filling in the day so far from waking, so the client sees how doable it is and you can gauge likely follow-through.",
+      "Clients then complete it daily from waking to sleep until the next visit. It can serve as a one-time baseline or as ongoing self-monitoring."
+     ]
+    },
+    {
+     "h": "Learning from the completed schedule",
+     "p": 74,
+     "points": [
+      "Completing the schedule is itself an accomplishment that deserves recognition and credit.",
+      "First ask what the client gained and learned, then guide them to further conclusions, since you will likely need to help.",
+      "In the sample schedule, napping, lying in bed, junk food and TV went with low mood, while talking to a daughter, walking and an exercise class with others raised it.",
+      "Useful follow-up questions ask what goals this suggests and which things clearly are not helping.",
+      "Once the difficulty is clear, such as inactivity, an unbalanced schedule, little social contact or too much time in bed, the schedule becomes a tool to mobilize the client."
+     ]
+    },
+    {
+     "h": "Why a schedule matters and selling it to the client",
+     "p": 75,
+     "points": [
+      "Many depressed clients have withdrawn from life, with job loss, interpersonal detachment and shrinking responsibilities, which sustains inactivity and the negative view of self, world and future.",
+      "With no obligation to leave bed or home, depression continues, so developing a schedule is a crucial part of treatment.",
+      "Brainstorm reasons with the client; the book offers five: an appointment for wellness, a way to defeat hopelessness, doing gives a better day, doing breeds more doing, and it stops things getting worse.",
+      "After the client sees the value of a schedule, the second step is teaching the key concepts behind behavioral activation."
+     ]
+    },
+    {
+     "h": "Concepts 1 and 2: action precedes motivation, success is effort",
+     "p": 75,
+     "points": [
+      "Action precedes motivation is the most important concept. Clients wrongly believe they must feel better or have energy first, but low motivation and energy do not actually block action.",
+      "The client sitting in your office is proof, since they probably lacked the desire and energy to come and still came.",
+      "Action in the face of depression is what produces energy, motivation and a better mood, and a coping card of action-oriented thoughts reinforces this.",
+      "Success lies in the effort, not the outcome, because outcomes depend on outside variables. Calling friends who are all unavailable still counts as success.",
+      "Depression makes small tasks such as getting out of bed or washing dishes take much more effort, so any amount of doing deserves recognition and often brings small mood changes as evidence of improvement."
+     ]
+    },
+    {
+     "h": "Concepts 3 and 4: goal with rationale, plan on the schedule",
+     "p": 77,
+     "points": [
+      "A goal can be vague or very specific. What matters more is that the client believes it is in their best interest, which raises buy-in.",
+      "A goal that makes sense differs from one the client feels they have to or should do, since demands create frustration and anger that block action.",
+      "Asking the client to list at least five advantages of the goal helps them see how life could differ, and a Buy-In coping card supports this.",
+      "The most important part of a plan is putting it on the schedule. Dinner on a named Friday is likely to happen, whereas dinner sometime is not.",
+      "A plan states where, what, when, how much and how long. If an activity is cancelled or disrupted, keep rescheduling until it happens, and scheduling is itself an accomplishment.",
+      "Planned activities are logged with whether they were done and the mood. Pleasure and accomplishment ratings on a 10-point scale can be added, along with social interaction."
+     ]
+    },
+    {
+     "h": "Pleasure in anhedonia and concepts 5 to 7",
+     "p": 79,
+     "points": [
+      "Anhedonic clients have stopped pleasurable activity, so the ingredients for pleasure are missing, and obstacles such as money, transport, child care or health add to this. Start with simple, accessible, cheap activities.",
+      "Give-up thoughts such as I'll do it later, I can't, or it's not going to help are blindly believed and lead to quitting or avoidance. Go-to thoughts are rational, objective and goal directed.",
+      "Hopelessness about the future is the main obstacle, and the best way to defeat it is behavioral data from mobilization, because biases are hard to see without behavioral facts.",
+      "Pay special attention to give-up thoughts tied to hopelessness (why bother) and fear (something bad will happen). Go-to thoughts are built on the principles that success is in the doing and action precedes motivation.",
+      "Take credit: depressed clients minimize by comparing with past functioning or the nondepressed world. Compare with their worst, credit every step toward the goal, and note what the act says about them.",
+      "Reward: external rewards are temporary and may produce one-time behavior without boosting self-esteem. Intrinsic rewards such as satisfaction, accomplishment and growing confidence work better."
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "name": "Behavioral assessment with the activity schedule",
+     "p": 71,
+     "steps": [
+      "Explain why: it shows how active the client is and whether mood responds to certain activities or people.",
+      "Begin in session, filling in the day so far from the time the client woke, starting as day 1.",
+      "Ask the client to record the activity each hour and a 0 to 10 mood rating until the next visit.",
+      "Review it, give credit for completing it, and ask what the client learned.",
+      "Guide the client to patterns, such as which activities lift or lower mood, and to goals that follow."
+     ]
+    },
+    {
+     "name": "Selling the schedule",
+     "p": 75,
+     "steps": [
+      "Identify reasons why following a schedule makes sense, brainstorming with the client for further benefits.",
+      "Cover the book's reasons: wellness appointment, defeating hopelessness, doing makes a better day, doing leads to more doing, prevents getting worse.",
+      "Move on to teaching the key concepts so the client is more likely to succeed."
+     ]
+    },
+    {
+     "name": "Establish a goal with a rationale",
+     "p": 77,
+     "steps": [
+      "Help the client choose a goal, vague or specific, that can chip away at the depression.",
+      "Ask for at least five real or potential advantages of reaching it.",
+      "Reinforce that it makes sense to pursue, rather than being a should or have to, using the Buy-In coping card."
+     ]
+    },
+    {
+     "name": "Plan and schedule the activity",
+     "p": 79,
+     "steps": [
+      "Use the baseline schedule to see which activities help or hurt mood.",
+      "Specify where, what, when, how much and how long.",
+      "Put the plan on the schedule.",
+      "Have the client record whether it was done, along with mood, and optionally pleasure and accomplishment ratings.",
+      "If it is disrupted, reschedule it for as long as it takes."
+     ]
+    },
+    {
+     "name": "Give-up thoughts to go-to thoughts",
+     "p": 80,
+     "steps": [
+      "Help the client list the give-up thoughts that stop action, noting those tied to hopelessness and fear.",
+      "Formulate replacement go-to thoughts guided by success is in the doing and action precedes motivation.",
+      "Hold a guided discussion of the reasons action makes sense to strengthen the go-to thought.",
+      "Ask the client to write down each new give-up thought and replace it with a go-to thought."
+     ]
+    },
+    {
+     "name": "Take credit with the credit list",
+     "p": 83,
+     "steps": [
+      "Compare the client now with when they were at their worst.",
+      "Credit every step toward the goal, not only the finished goal.",
+      "Daily, record an accomplishment, the effort or challenge involved, and what it says about the person, in session and as homework."
+     ]
+    },
+    {
+     "name": "Reward and the Master Plan",
+     "p": 85,
+     "steps": [
+      "Point the client to intrinsic rewards, using the Reward Yourself coping card.",
+      "Use the Master Plan worksheet to combine goal, advantages, plan, scheduling, give-up and go-to thoughts, credit and reminder of reward."
+     ]
+    }
+   ],
+   "pitfalls": [
+    "Relying on the client's summary of the week, since depressed clients misreport activity and mood changes.",
+    "Treating a goal as a demand, which produces frustration and anger and blocks action.",
+    "A plan with no specific time on the schedule, which is unlikely to lead to change.",
+    "Judging success by the outcome, so that effort is dismissed as failure.",
+    "Letting clients minimize small steps by comparing with others or with their former selves.",
+    "Leaning on external rewards, which are temporary and do not build self-esteem."
+   ]
+  },
+  {
+   "id": "eliciting-thoughts",
+   "title": "Eliciting automatic thoughts and the downward arrow",
+   "pages": "88-91",
+   "summary": "Behavioral work supplies energy and data for cognitive restructuring. The clinician then elicits situation-specific automatic thoughts, steers the client's storytelling toward them, and uses the downward arrow to reach the doubt label.",
+   "model": null,
+   "sections": [
+    {
+     "h": "Moving from behavior to cognitive work",
+     "p": 88,
+     "points": [
+      "Behavioral activation typically gives the energy and data needed for more advanced cognitive work.",
+      "Cognitive restructuring is the cornerstone of CBT for depression. Addressing biased thoughts, assumptions and beliefs reduces symptoms and prevents relapse.",
+      "Cognitive work has already begun in behavioral activation when clients reframe give-up thoughts into go-to thoughts.",
+      "Clients with functional impairment and severe symptoms often need extended behavioral work first, while others can do both at once.",
+      "Clients with significant hopelessness need cognitive intervention right away, to lower vulnerability and potential suicide risk."
+     ]
+    },
+    {
+     "h": "What is being elicited",
+     "p": 89,
+     "points": [
+      "Understanding the client's thinking gives a road map to their inner world.",
+      "Eliciting is a multistep process: find situation-specific automatic thoughts, then link them to rules, guiding assumptions and self-imposed doubt beliefs.",
+      "Situation-specific automatic thoughts concern how the client perceives or interprets an event, such as thinking a late boyfriend is blowing them off.",
+      "These thoughts are often easy to access in depression, but not always, and they explain the client's distress."
+     ]
+    },
+    {
+     "h": "Strategies to bring out thoughts",
+     "p": 89,
+     "points": [
+      "When affect shifts in session, such as tearing up, ask what the client is thinking or which thought goes with the feeling.",
+      "Ask the client to think about a recent distressing situation and recall what they were thinking at that time.",
+      "Use imagery to relive a situation in detail as if it were happening now, or role-play a past or possible upsetting situation and ask about thoughts throughout.",
+      "Be paradoxical by offering the opposite of the likely thought, such as asking if they were thinking what a great job they did.",
+      "For clients who always say they are thinking nothing, tell them to think about it, step into the hall for a minute, then return and ask again.",
+      "Not ideal, but you can offer examples of what the client might be thinking to prime the pump."
+     ]
+    },
+    {
+     "h": "Handling the client's story",
+     "p": 89,
+     "points": [
+      "Even with elicitation techniques, clients tend to tell the story of the situation rather than discuss thoughts and feelings.",
+      "Use this by guiding the story. In the book's example, a wife begins recounting her husband's return from a trip.",
+      "Option 1 is to listen patiently for half the session. Option 2 is to interrupt with probing questions about feelings, thoughts and actions at each point.",
+      "The goal is to reduce distress and improve function, so option 1 is a non-goal-directed conversation that delays this.",
+      "Option 2 allows immediate goal-directed work, so interrupt the story and elicit the associated thoughts and behaviors."
+     ]
+    },
+    {
+     "h": "The downward arrow",
+     "p": 90,
+     "points": [
+      "The first automatic thought is often not the most important. It sits at the surface while doubt labels, rules and assumptions drive it, so elicit all the distressing thoughts tied to the event.",
+      "Example: the thought I did a poor job on that sales call may rest on the assumption that performing badly means failing at work, and the doubt label I am a failure.",
+      "The downward arrow uses probing questions to reach the root of the automatic thought, such as what that means, what is so bad about it, or what it means about you.",
+      "In Amy's dialogue the questions moved from he thinks I am not trying hard enough through giving in, not caring, lazy, damaged and never succeeding to I am a failure."
+     ]
+    },
+    {
+     "h": "Finding the doubt label through themes",
+     "p": 91,
+     "points": [
+      "Alongside the arrow, work with the client to find the main theme of their thoughts: concern about capability, desirability, or both.",
+      "Amy's thoughts, such as I'm lazy and I'll never succeed, pointed to capability concerns.",
+      "Achievement concerns go with beliefs of incompetence or helplessness. Social concerns go with beliefs of undesirability and unlovability.",
+      "Knowing the main theme tells you which doubt labels to look for, and this helps especially with psychologically naive clients or those out of touch with self-doubt.",
+      "The personalized doubt label is at the root of the client's vulnerability to distress, so identifying it is critical."
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "name": "Eliciting situation-specific automatic thoughts",
+     "p": 89,
+     "steps": [
+      "Notice an affect shift and ask what the client is thinking or which thought goes with the feeling.",
+      "If no shift, have the client recall a recent distressing situation and what they were thinking.",
+      "Try imagery to relive it or role-play it, asking about thoughts throughout.",
+      "Try the paradoxical opposite statement if the client cannot say.",
+      "For clients who say they have no thoughts, send them out of the room to think for a minute and ask again on return.",
+      "As a last resort, offer sample thoughts to prime the pump."
+     ]
+    },
+    {
+     "name": "Redirecting the client's story",
+     "p": 89,
+     "steps": [
+      "Notice the client starting a detailed narrative of the event.",
+      "Interrupt with probing questions about what they felt, thought and did at each point.",
+      "Use the answers to start goal-directed work on the distress."
+     ]
+    },
+    {
+     "name": "Downward arrow",
+     "p": 90,
+     "steps": [
+      "Take the initial automatic thought.",
+      "Ask a probing question such as what does that mean, what is so bad about it, or what does it mean about you.",
+      "Repeat the question on each answer, going down through the thoughts.",
+      "Stop when you reach the personalized doubt label, for example I am a failure.",
+      "Check the theme of capability versus desirability to confirm the label fits."
+     ]
+    }
+   ],
+   "pitfalls": [
+    "Assuming the first automatic thought is the key one, when the doubt labels and assumptions behind it matter more.",
+    "Fearing that repeated questions will annoy the client. Undivided attention usually makes clients feel listened to, so err toward asking more.",
+    "Taking I don't know what that means at face value only. It may be true, in which case try another arrow question, stop and return later, or offer a capability or desirability probe.",
+    "If the client avoids answering because it is distressing, validate how hard the process is and show that working through the distress leads to recovery.",
+    "Letting the client narrate at length, which makes the session non-goal-directed."
+   ]
+  },
+  {
+   "id": "evaluating-thoughts",
+   "title": "Evaluating thoughts: thinking errors, guided discovery, the thought register and alternatives",
+   "pages": "91-106",
+   "summary": "Automatic thoughts are evaluated for validity and utility through guided discovery rather than challenged. Thinking errors, the thought register and alternatives such as the pie chart, collages, cost-benefit analysis, continuum analysis and the triple A's help clients reach new conclusions.",
+   "model": "thought-register-flow",
+   "sections": [
+    {
+     "h": "Guided discovery with Socratic questioning",
+     "p": 91,
+     "points": [
+      "Automatic thoughts are not necessarily false or biased and may hold truth or partial truth, so clinicians never challenge them but examine them for validity and utility.",
+      "Change comes from guided discovery rather than telling clients what to think.",
+      "Socratic questioning lets clients be scientists who look at facts, consider alternatives and draw more accurate, less biased conclusions themselves.",
+      "The question list covers evidence, other explanations, others' perspectives, advice to a friend, usefulness of the thought, worst, best and most realistic outcomes, looking ahead, action, and overall conclusion.",
+      "Proficiency lets the clinician be more creative, and tailored Socratic questions can be designed for each client."
+     ]
+    },
+    {
+     "h": "When evidence questions fail",
+     "p": 92,
+     "points": [
+      "Asking for evidence for and against may not help, because depressed clients have a negatively biased view of past and present and accept the distorted view.",
+      "With Amy, asking for evidence about the thought that her husband thinks she is not trying risks confirming it.",
+      "More pointed questions work better, such as whether he has said it, whether he sees how hard things are for her, and whether she tells him.",
+      "If an alternative explanation question gets no answer, ask guided questions about his job, his go-to strategy of fixing problems, and why he wants to solve them.",
+      "The clinician does not know the answers beforehand, so the important task is to make meaning from the data collected."
+     ]
+    },
+    {
+     "h": "Making meaning from the evidence",
+     "p": 93,
+     "points": [
+      "It is not enough to gather evidence that contradicts the thought if it is not linked to a new conclusion.",
+      "For Amy, the evidence suggested her husband understood she was trying her hardest and that his questions were his way of fixing the problem.",
+      "The new conclusion is that problem solving is his modus operandi and his questions did not mean she was being judged.",
+      "Meaning-making matters because the clinician cannot know the answers to the guided questions beforehand; the data must be read and interpreted with the client.",
+      "Pairing the facts with a new conclusion is what turns a pile of evidence into change in how the client sees the situation."
+     ]
+    },
+    {
+     "h": "Thinking errors",
+     "p": 93,
+     "points": [
+      "The aim is not to label every thought but to spot and replace a pattern of thinking errors with more valid viewpoints.",
+      "Extreme thinking is all-or-nothing, such as success or failure. Jordyn saw a B+ as failure, and the remedy is to weigh pluses and minuses and see the big picture.",
+      "Depending on your emotions treats feelings as facts, such as I feel guilty so I messed up. The remedy is to look beyond feelings to the facts.",
+      "Negative self-labeling uses a negative self-definition, such as stupid after a mistake or loser after missing a team. The remedy is to stop letting one shortcoming define the person.",
+      "Zooming in on the negative focuses on negatives and discounts positives, as when Jordyn took one critical comment to mean disaster despite much praise. Sorting positive, negative and neutral information corrects this."
+     ]
+    },
+    {
+     "h": "The thought register",
+     "p": 94,
+     "points": [
+      "A thought register, also called a thought record, is a road map for collecting, evaluating and restructuring biased thoughts, and its main components are the same in every version.",
+      "The first component is the activating situation, the trigger, which may be external such as bad news or internal such as a body sensation, emotion, thought or image.",
+      "Next come body responses, automatic thoughts and emotions, with emotion intensity rated 0 to 10, where 10 is the highest distress possible.",
+      "Then thinking errors and the doubt label, which can be elicited with the downward arrow, are identified.",
+      "Guided questions gather facts for an alternative viewpoint, the raw data for a new conclusion.",
+      "The last component is go time: rethink with a new objective conclusion, relax by re-rating emotions, and respond with an effective behavioral plan."
+     ]
+    },
+    {
+     "h": "Using the register in practice",
+     "p": 96,
+     "points": [
+      "Practice a thought register on yourself first, for example when you notice a change in body response or emotion, or after a challenging situation.",
+      "Once comfortable, introduce it to clients and practice it together in session before asking them to continue outside of session.",
+      "The client worksheet notes that clients need not worry if they cannot name the thinking error.",
+      "The thought register is a road map the clinician and client share, so the clinician should know it well from personal use before teaching it.",
+      "Both thought registers and the alternatives aim to build a new conclusion from the facts rather than only to disprove the thought."
+     ]
+    },
+    {
+     "h": "Pie chart, collages, cost-benefit analysis",
+     "p": 98,
+     "points": [
+      "The responsibility pie chart suits clients who take full responsibility for bad events. They list all contributing factors and assign percentages, showing they cannot be 100 percent responsible.",
+      "It can also show that a client who gained weight is more than his shape, once all other qualities are listed.",
+      "Collages suit clients who will not or cannot complete written registers, from literacy, language or unwillingness. Pictures stand for the negative thoughts and for an alternative reframe.",
+      "Examples: a woman crossed out her collage of an impaired woman and displayed one of a capable woman, and a client with an intellectual level of a second grader used family photos to show she could be happy alone.",
+      "Cost-benefit analysis helps with decisions or with unhelpful thought patterns even if true, by weighing pros and cons of continuing or not continuing.",
+      "Niki saw nothing was gained from dwelling on past injustices, and Zeke saw that calling himself a loser only made him feel defeated and want to quit."
+     ]
+    },
+    {
+     "h": "Continuum analysis and no judgment",
+     "p": 102,
+     "points": [
+      "Continuum analysis puts a worst-case conclusion on a scale from worst to best so the view becomes more objective.",
+      "Brandon thought he was the worst employee. After describing best and worst employees, he saw he matched much of the good definition and was not the worst.",
+      "Depressed clients let negative situations mean more than they do, ascribing personal meaning or assuming things will never improve, which breeds hopelessness, fear and self-doubt.",
+      "Acceptance means acknowledging things as they are without letting doubt, uncertainty or judgment interfere.",
+      "The triple A's are acknowledge the facts, accept by reserving judgment and drawing conclusions only from facts, and act appropriately.",
+      "In the abnormal mammogram example, the client acknowledges the result, reserves judgment since many explanations are benign, and follows up on recommended steps."
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "name": "Guided discovery with Socratic questions",
+     "p": 91,
+     "steps": [
+      "Treat the thought as possibly true, to be examined for validity and utility.",
+      "Ask guided questions about evidence, alternatives, other viewpoints and the effect of believing the thought.",
+      "If evidence questions confirm the bias, ask more pointed questions tailored to the situation.",
+      "Link the collected data to a new conclusion.",
+      "Ask for the overall conclusion and whether it changes how the client sees themselves."
+     ]
+    },
+    {
+     "name": "Thought register",
+     "p": 94,
+     "steps": [
+      "Record the activating situation.",
+      "Record body response, automatic thoughts and emotions with 0 to 10 intensity.",
+      "Identify thinking errors and the doubt label.",
+      "Gather the facts using guided questions.",
+      "Go time: rethink with a new conclusion, relax by re-rating emotions, respond with a behavioral plan.",
+      "Practice it yourself, then in session, then assign it for homework."
+     ]
+    },
+    {
+     "name": "Responsibility pie chart",
+     "p": 98,
+     "steps": [
+      "Pick a situation where the client takes full responsibility.",
+      "List all factors that could have contributed.",
+      "Assign percentages to each factor on the pie.",
+      "Ask for a more reasonable percentage of the client's own responsibility."
+     ]
+    },
+    {
+     "name": "Collage or pictures",
+     "p": 100,
+     "steps": [
+      "Have the client cut out pictures that represent their automatic thoughts, assumptions and beliefs.",
+      "Make a second collage that represents an alternative reframe.",
+      "Mark the negative collage with an X and look at and add to the alternative one through the week."
+     ]
+    },
+    {
+     "name": "Cost-benefit analysis",
+     "p": 100,
+     "steps": [
+      "State the distressing thought, or the decision being weighed.",
+      "List advantages and disadvantages of continuing the thought or action.",
+      "List advantages and disadvantages of not continuing it.",
+      "State the conclusion."
+     ]
+    },
+    {
+     "name": "Cognitive continuum analysis",
+     "p": 102,
+     "steps": [
+      "Take a worst-case conclusion about self or situation.",
+      "Ask what the best examples do and what the worst examples do.",
+      "Place the client's own situation on the continuum.",
+      "State a new conclusion."
+     ]
+    },
+    {
+     "name": "Triple A's of effectiveness",
+     "p": 105,
+     "steps": [
+      "Acknowledge: record the facts, including feelings and body response.",
+      "Accept: reserve judgment and draw conclusions only from the facts.",
+      "Act appropriately: choose the most effective action rather than avoidance or self-harm."
+     ]
+    }
+   ],
+   "pitfalls": [
+    "Challenging thoughts as if they were false rather than examining validity and utility.",
+    "Asking evidence-for-and-against questions of a depressed client without more tailored questions, which can confirm the bias.",
+    "Collecting contradicting evidence without tying it to a new conclusion.",
+    "Trying to label the thinking error for every single thought instead of a pattern.",
+    "Assigning a thought register without first practicing on yourself and then together in session."
+   ]
+  },
+  {
+   "id": "doubt-and-assumptions",
+   "title": "Reframing the doubt label, conditional assumptions and sustaining confidence through action",
+   "pages": "107-112",
+   "summary": "Once thoughts are being reframed, the doubt label is weighed against evidence and rewritten, the if-then assumptions are tested, and clients complete the rethink, relax, respond sequence and keep building confidence through action.",
+   "model": "assumption-doubt-activation",
+   "sections": [
+    {
+     "h": "Why and when to reframe the doubt label, and Amy's belief ratings",
+     "p": 107,
+     "points": [
+      "Move to the doubt label once the client is gaining traction reframing inaccurate automatic thoughts into realistic ones.",
+      "New conclusions about situations modify the label. If a client concludes they succeeded in a situation, the doubt label of failure no longer fits.",
+      "Doubt labels shape how depressed clients see themselves and the world, so reframing them is important for recovery and relapse prevention.",
+      "Amy produced 11 pieces of evidence: four for the doubt label of not good enough, believed at 40 percent, and seven against, believed at 60 percent.",
+      "The result depends not on the number of items in each column but on how strongly the client believes them."
+     ]
+    },
+    {
+     "h": "Collecting and weighing evidence",
+     "p": 107,
+     "points": [
+      "Gather current and historical data for and against the doubt label, focused on objective, observable facts rather than thoughts, feelings, imagined worries or biased past reflections.",
+      "Look at the big picture rather than any one piece of data.",
+      "Clients discount small pieces of evidence against the label, so have them take credit for every action and bit of progress.",
+      "Viewing the data from another person's viewpoint can reveal supporting evidence the client missed.",
+      "New derogatory labels that arise are addressed later, because only one doubt label is addressed at a time.",
+      "Clients rate belief in the evidence for and against from 0 to 100 percent, and you want more evidence against than for."
+     ]
+    },
+    {
+     "h": "Reframing the evidence and the new conclusion",
+     "p": 108,
+     "points": [
+      "Go through each item that supports the doubt label and help the client find a new, more realistic way to think about it, which shrinks its believability.",
+      "Amy reframed doing less than she should as an accomplishment given the depression, and reframed her husband's solutions as his way to help rather than to insult.",
+      "She reframed not getting over the depression as not a character flaw, and reframed weight gain as not making her less as a person.",
+      "The client then re-rates belief. Amy's evidence for the doubt fell to 10 percent and evidence against rose to 90 percent.",
+      "Last, the client forms a new realistic conclusion, which may be the opposite, a variation or a less extreme version, such as I am acceptable, sufficient or adequate.",
+      "Amy concluded she is good enough just the way she is, and that depression makes her self-critical."
+     ]
+    },
+    {
+     "h": "Identifying and evaluating conditional assumptions",
+     "p": 111,
+     "points": [
+      "Conditional assumptions are the if-then beliefs between the doubt label and compensatory coping strategies, and they guide how people operate in the world.",
+      "Splitting them into negative and positive is optional but useful. Negative assumptions activate the doubt label, while positive ones protect against it.",
+      "Amy's negative assumption: if people give me feedback, then I am not good enough. Her positive one: if I am perfect, people will not find out.",
+      "Perfection is impossible, so the positive assumption keeps Amy vulnerable, and advice from anyone risks activating the doubt label with blown-up reactions, intense symptoms and worsening mood."
+     ]
+    },
+    {
+     "h": "Testing assumptions and sustaining confidence",
+     "p": 111,
+     "points": [
+      "Conditional assumptions are testable, by looking at examples in the client's own life or at other people who are good enough without being perfect.",
+      "Behavioral experiments help: Amy could put minor errors in a memo and see whether anyone notices, and what the consequences would be.",
+      "Like any good experiment, get the client's predictions first and match them with the observed data so the hypothesis can be modified.",
+      "Faulty assumptions are modified through Socratic questioning and guided discovery. Amy's reframe includes a realistic plan, effort on what she can do, and accepting feedback as helpful.",
+      "Recovery needs all three steps: rethink thoughts, assumptions and beliefs, which is key; relax; and respond. Relaxation can be helped by self-soothing, diaphragmatic breathing, progressive relaxation and meditation.",
+      "The respond step includes both an immediate behavioral strategy and long-term strategies. Ideas include saying yes and no appropriately, daily records of positive data, three daily affirmations, fact-checking self-doubt, activities fitting the new view, challenges, and coping cards."
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "name": "Reframing the doubt label",
+     "p": 107,
+     "steps": [
+      "Name the doubt label, one at a time.",
+      "Collect objective evidence for and against, current and historical, crediting small items and trying another person's viewpoint.",
+      "Rate belief in each column from 0 to 100 percent.",
+      "Reframe each piece of evidence supporting the doubt label.",
+      "Re-rate belief in the evidence for and against.",
+      "Write a new realistic overall conclusion."
+     ]
+    },
+    {
+     "name": "Testing a conditional assumption",
+     "p": 111,
+     "steps": [
+      "State the if-then assumption, noting negative and positive forms.",
+      "Look at examples from the client's life and from other people's lives.",
+      "Set up an experiment and obtain the client's prediction first.",
+      "Carry it out and compare predictions with the results.",
+      "Use Socratic questioning to revise the assumption into a realistic one."
+     ]
+    },
+    {
+     "name": "Rethink, relax, respond",
+     "p": 111,
+     "steps": [
+      "Rethink the situation, assumption and doubt label.",
+      "Relax the body with self-soothing, slow diaphragmatic breathing, progressive relaxation or meditation.",
+      "Respond with an immediate behavioral strategy and long-term strategies that build confidence."
+     ]
+    },
+    {
+     "name": "Building confidence through action",
+     "p": 112,
+     "steps": [
+      "Have the client say yes to invitations and no when warranted.",
+      "Keep a daily record of positive messages and review it each evening.",
+      "Rehearse at least three daily affirmations consistent with the new self-view.",
+      "Plan an activity that fits the new view and take on challenges.",
+      "Carry coping cards with the new conclusions."
+     ]
+    }
+   ],
+   "pitfalls": [
+    "Starting on doubt labels before the client is reframing automatic thoughts.",
+    "Using evidence taken from feelings, imagined worries or biased memories instead of observable facts.",
+    "Letting the client dismiss small pieces of evidence against the label.",
+    "Working on several doubt labels at once.",
+    "Counting items per column instead of the client's belief strength."
+   ]
+  },
+  {
+   "id": "bipolar",
+   "title": "Considering bipolar disorder",
+   "pages": "88, 111",
+   "summary": "In bipolar disorder the same tools are adapted: depressed phases use standard activation, manic phases use the schedule to cut activity and stabilize routine, and thinking is corrected toward realism. Doubt labels often concern the diagnosis and medication.",
+   "model": "mania-thinking",
+   "sections": [
+    {
+     "h": "Regular routines and vulnerability",
+     "p": 88,
+     "points": [
+      "Regular patterns of sleep, nutrition and activity are critical to wellness in bipolar disorder.",
+      "The biological system is fragile and vulnerable to dysregulation, so inconsistent or extreme schedules are more dangerous.",
+      "A red-eye flight or a late night, a tough day for anyone, can set off significant mood dysregulation.",
+      "Upsets like a missed train or unexpected bill pass for most people, but clients with bipolar disorder may have emotional arousal for days."
+     ]
+    },
+    {
+     "h": "The activity schedule in depressed and manic phases",
+     "p": 88,
+     "points": [
+      "In the depressed phase, behavioral activation is done the same way as for unipolar depression.",
+      "In mania or hypomania the schedule's goals differ: instead of adding activities, the clinician decreases them.",
+      "Clients in mania are urged to stay in bed longer, to set a firm quit time for work, and to eat planned meals even when not hungry.",
+      "Medication is written into the schedule to be taken at the same time daily, and quiet time to relax is scheduled.",
+      "Late-night calls or projects are discouraged and high-risk situations avoided.",
+      "The schedule gives corrective data showing when a client is pushing limits or doing too much, and a plan to sustain wellness."
+     ]
+    },
+    {
+     "h": "Manic thinking and its correction",
+     "p": 88,
+     "points": [
+      "In mania the client has an inflated view of the self, future and experiences, producing overaction, overmobilization, increased independence, recklessness and risk taking.",
+      "Negatively biased thinking is the problem in depression, while overly positive thinking is the problem in mania.",
+      "Manic clients overestimate their capabilities, rely too much on luck, underestimate risk, minimize problems and overvalue immediate gratification.",
+      "Treatment replaces these risky patterns through careful planning, weighing pros and cons, and reviewing past experiences.",
+      "Addressing biased thoughts, assumptions and beliefs also reduces manic symptoms and helps prevent relapse in bipolar disorder."
+     ]
+    },
+    {
+     "h": "Doubt labels, the diagnosis and medication",
+     "p": 111,
+     "points": [
+      "Doubt labels in bipolar disorder often come from the meaning given to the diagnosis or the prescribed medication.",
+      "Clients may believe they are impaired, not good enough, undesirable or incompetent because of the diagnosis.",
+      "They may think of themselves as flawed, weak or defective for having to take medication.",
+      "Therapy helps them define themselves beyond the diagnosis, through interests, skills, aptitudes, values and personality, which counters self-doubt.",
+      "They can make peace with medication by seeing compliance as a sign of strength and wisdom rather than weakness or disability."
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "name": "Activity schedule for mania",
+     "p": 88,
+     "steps": [
+      "Schedule regular sleep, with more time in bed rather than less.",
+      "Plan mealtimes and encourage eating even without hunger.",
+      "Write medication into the schedule at the same time each day.",
+      "Set a scheduled quit time for work and include quiet time to relax.",
+      "Discourage late-night calls or projects and avoid high-risk situations.",
+      "Use the schedule as corrective data showing when limits are being pushed."
+     ]
+    },
+    {
+     "name": "Correcting manic thinking",
+     "p": 88,
+     "steps": [
+      "Spot overestimated ability, reliance on luck, underestimated risk, minimized problems and overvalued immediate gratification.",
+      "Engage the client in careful planning.",
+      "Weigh the pros and cons of the plan.",
+      "Review past experiences."
+     ]
+    },
+    {
+     "name": "Reframing the diagnosis and medication doubt",
+     "p": 111,
+     "steps": [
+      "Identify doubt labels that come from the diagnosis or the medication.",
+      "Help the client define themselves by interests, skills, aptitudes, values and personality.",
+      "Reframe medication compliance as strength and wisdom."
+     ]
+    }
+   ],
+   "pitfalls": [
+    "Adding activities in mania, when the schedule should reduce them.",
+    "Allowing inconsistent or extreme sleep and activity schedules.",
+    "Overlooking that emotional arousal after an upset can last several days.",
+    "Treating mania like depression, when the thinking problem is overly positive rather than negative."
+   ]
+  }
+ ],
+ "walkthroughs": [
+  {
+   "id": "ch5-amy-arrow",
+   "title": "Amy: downward arrow to the doubt label",
+   "p": 90,
+   "case": "Amy was struggling with depression and had not done many things she planned while her husband was away on a trip. Her husband jumped in with solutions on his return, and she came to therapy distressed.",
+   "steps": [
+    {
+     "stage": "Trigger",
+     "what": "Her husband returned from a business trip, found that she had not done many of the things she said she would, and offered many solutions."
+    },
+    {
+     "stage": "Automatic thought",
+     "what": "Amy thought, he thinks I am not trying hard enough, and she was distressed about it when she saw her therapist."
+    },
+    {
+     "stage": "Clinician question",
+     "what": "The therapist asked what it meant to her that he thinks she is not trying hard enough, then repeated the question on each answer."
+    },
+    {
+     "stage": "Arrow",
+     "what": "Amy's answers moved from giving in, to not caring, to being lazy, to being damaged."
+    },
+    {
+     "stage": "Arrow",
+     "what": "They continued to never succeeding, then to the final answer."
+    },
+    {
+     "stage": "Doubt label",
+     "what": "Amy arrived at I am a failure, the deeper doubt label behind the surface thought."
+    },
+    {
+     "stage": "Theme",
+     "what": "Her thoughts, such as I'm lazy and I'll never succeed, showed a concern about capability, which fits achievement concerns about incompetence or helplessness."
+    }
+   ],
+   "lesson": "The first automatic thought is the surface. Repeated probing questions reveal the doubt label and the capability or desirability theme that drives distress."
+  },
+  {
+   "id": "ch5-amy-register",
+   "title": "Amy: guided discovery and the thought register",
+   "p": 92,
+   "case": "Amy believed her husband thought she was not trying hard enough, after he offered solutions on returning from a business trip. The clinician used pointed questions and a thought register.",
+   "steps": [
+    {
+     "stage": "Trigger",
+     "what": "Her husband came back, found tasks undone, and offered many solutions."
+    },
+    {
+     "stage": "Reaction",
+     "what": "In the register, Amy recorded heaviness, lethargy and crying in her body, and sad and hurt feelings at 7 out of 10."
+    },
+    {
+     "stage": "Automatic thought",
+     "what": "She recorded the thought that he thinks she is not trying hard enough, with thinking errors of extreme thinking and depending on her emotions."
+    },
+    {
+     "stage": "Clinician question",
+     "what": "Evidence for and against risked confirming the thought, so the therapist asked whether he had said it, whether he saw her distress, whether she told him, and whether he praised her effort."
+    },
+    {
+     "stage": "Clinician question",
+     "what": "When the alternative-explanation question failed, the therapist asked about his profession, his go-to strategy of fixing problems, and whether he saw her situation as another problem."
+    },
+    {
+     "stage": "New conclusion",
+     "what": "Amy saw that he never said she was not good enough and that jumping in with solutions is his way of handling stress, so there was no evidence for her thought."
+    },
+    {
+     "stage": "Go time",
+     "what": "She rethought the thought as untrue, relaxed as her upset and hurt eased, and planned to credit herself and use some of his suggestions for a realistic plan for tomorrow."
+    },
+    {
+     "stage": "Outcome",
+     "what": "She recognized that her reaction was disproportionate and that her doubt had been getting in the way."
+    }
+   ],
+   "lesson": "Evidence questions can confirm a depressed client's bias, so use more pointed questions and link the data to a new conclusion."
+  },
+  {
+   "id": "ch5-amy-doubt",
+   "title": "Amy: reframing the doubt label 'not good enough'",
+   "p": 107,
+   "case": "After her automatic thoughts were reframed, Amy worked directly on her doubt label of not good enough by weighing evidence.",
+   "steps": [
+    {
+     "stage": "Doubt label",
+     "what": "Amy's doubt label was I'm not good enough."
+    },
+    {
+     "stage": "Intervention",
+     "what": "She and the therapist gathered evidence in two columns, four items for the label and seven against it, such as the dean's list, an advanced degree and a successful marriage."
+    },
+    {
+     "stage": "Rating",
+     "what": "She rated belief in the evidence: 40 percent for the label and 60 percent against, so the evidence against already carried more weight."
+    },
+    {
+     "stage": "Clinician question",
+     "what": "For each item supporting the label, the therapist asked for a more realistic reframe, for example that doing anything while depressed is an accomplishment."
+    },
+    {
+     "stage": "Reframe",
+     "what": "She reframed her husband's solutions as help, depression as not a character flaw, and weight gain as not lowering her worth."
+    },
+    {
+     "stage": "Re-rating",
+     "what": "She re-rated belief at 10 percent for the evidence for the label and 90 percent against."
+    },
+    {
+     "stage": "New conclusion",
+     "what": "Amy concluded she is good enough just the way she is, and that depression makes her self-critical."
+    }
+   ],
+   "lesson": "Belief strength matters more than item counts, and reframing each supporting piece of evidence shrinks the doubt label's believability."
+  },
+  {
+   "id": "ch5-amy-assumption",
+   "title": "Amy: testing the assumption behind the doubt label",
+   "p": 111,
+   "case": "Amy's pattern of reacting strongly to feedback came from conditional assumptions that kept her not good enough doubt active.",
+   "steps": [
+    {
+     "stage": "Negative assumption",
+     "what": "If people give me feedback or suggestions, then I'm not good enough."
+    },
+    {
+     "stage": "Trigger",
+     "what": "Advice from anyone, such as a husband, family member, colleague or stranger, could activate the doubt label."
+    },
+    {
+     "stage": "Reaction",
+     "what": "She was likely to blow the situation out of proportion, with intense emotional or physical discomfort and worsening mood."
+    },
+    {
+     "stage": "Positive assumption",
+     "what": "To compensate she assumed, if I am perfect and do everything right, then people won't find out I'm not good enough, which is impossible to meet."
+    },
+    {
+     "stage": "Clinician question",
+     "what": "The therapist asked how often she had done something imperfectly with no one noticing, and whether she knew someone good enough who was not perfect."
+    },
+    {
+     "stage": "Intervention",
+     "what": "An experiment was proposed: put minor errors in a memo at work, record her prediction, see if anyone notices and what happens, and compare."
+    },
+    {
+     "stage": "New conclusion",
+     "what": "A more reasonable assumption involves realistic expectations, accepting that error is acceptable, and treating feedback as helpful."
+    },
+    {
+     "stage": "Outcome",
+     "what": "Her doubt label changed to I am good enough just the way I am."
+    }
+   ],
+   "lesson": "Conditional assumptions are testable through life examples, others' examples and predictions compared with real data."
+  },
+  {
+   "id": "ch5-schedule-sample",
+   "title": "Reading a sample activity schedule",
+   "p": 74,
+   "case": "A depressed client completed an activity schedule with hourly activities and mood ratings, and the clinician helped her draw conclusions from it.",
+   "steps": [
+    {
+     "stage": "Intervention",
+     "what": "The client filled in the schedule with activity and mood each hour, which was itself credited as an accomplishment."
+    },
+    {
+     "stage": "Clinician question",
+     "what": "The first question was what she gained and learned from doing the exercise."
+    },
+    {
+     "stage": "Pattern",
+     "what": "Napping, lying in bed, eating junk food and watching TV went with mood ratings of 1 or 2, and being alone made her feel worse."
+    },
+    {
+     "stage": "Pattern",
+     "what": "Talking with her daughter, walking, and an exercise class out of the house with other people raised mood to 4 or 5."
+    },
+    {
+     "stage": "Clinician question",
+     "what": "The therapist asked what this tells us about goals and which things clearly are not helping."
+    },
+    {
+     "stage": "Plan",
+     "what": "The schedule became a starting point for intentionally planning activities to add gradually."
+    },
+    {
+     "stage": "Outcome",
+     "what": "The therapist stated the aim as engaging in activities that promote a better mood."
+    }
+   ],
+   "lesson": "The completed schedule exposes which activities lower or lift mood and becomes the basis for mobilizing the client."
+  }
+ ],
+ "checklist": [
+  {
+   "skill": "I can rate mood on a 0 to 10 scale and use the rating to set session priorities, putting suicidal or homicidal risk first.",
+   "p": 70,
+   "link": null
+  },
+  {
+   "skill": "I can introduce and run an activity schedule, starting it in session, and read it for pleasure, mastery and social interaction.",
+   "p": 71,
+   "link": "#/worksheet/activity"
+  },
+  {
+   "skill": "I can teach the key concepts of behavioral activation, including action precedes motivation and success is in the effort.",
+   "p": 75,
+   "link": null
+  },
+  {
+   "skill": "I can turn a goal into a plan with where, what, when and how long, put it on the schedule, and reschedule it if it fails.",
+   "p": 79,
+   "link": "#/worksheet/activity"
+  },
+  {
+   "skill": "I can elicit automatic thoughts, redirect a client's story, and use the downward arrow to reach a doubt label.",
+   "p": 90,
+   "link": "#/arrow"
+  },
+  {
+   "skill": "I can use Socratic questions and name thinking errors to complete a thought register.",
+   "p": 94,
+   "link": "#/worksheet/thought"
+  },
+  {
+   "skill": "I can choose between the pie chart, collage, cost-benefit analysis, continuum and triple A's for a given client problem.",
+   "p": 98,
+   "link": "#/drill/tool"
+  },
+  {
+   "skill": "I can adapt the activity schedule for mania by reducing activity and building in regular sleep, meals and medication.",
+   "p": 88,
+   "link": "#/models"
+  }
+ ],
+ "cards": [
+  {
+   "q": "In a mood rating at session start, what is the first reason the book gives for weekly measures?",
+   "a": "Depressed clients often fail to see their progress, so a weekly scale gives them an objective marker.",
+   "p": 69
+  },
+  {
+   "q": "In the book's gardening example, why schedule more gardening?",
+   "a": "Mood rose from 2 to 4 just talking about the garden, so the activity seems to help.",
+   "p": 70
+  },
+  {
+   "q": "Which problems besides suicide risk does a low mood rating prompt you to check?",
+   "a": "Sleep, dramatic weight change or problematic eating, and daily functioning such as hygiene or mobility.",
+   "p": 70
+  },
+  {
+   "q": "On which day does the activity schedule start, and why start it in session?",
+   "a": "Day 1 is the morning of the session. It shows the client what to do, shows it is doable, and lets you gauge follow-through.",
+   "p": 71
+  },
+  {
+   "q": "What rating scale do clients use on the activity schedule?",
+   "a": "Mood from 0 to 10, with 0 the worst mood and 10 the best.",
+   "p": 71
+  },
+  {
+   "q": "What is the first question to ask after a client completes the activity schedule?",
+   "a": "What the client gained and learned from doing the exercise.",
+   "p": 74
+  },
+  {
+   "q": "What does the activity schedule become once the difficulty is evident?",
+   "a": "A tool for mobilizing the client and a starting point for intentionally planned activities.",
+   "p": 74
+  },
+  {
+   "q": "Why does withdrawal from life keep depression going?",
+   "a": "It produces job loss, interpersonal detachment and shrinking responsibilities, which feed inactivity and the negative view of self, world and future.",
+   "p": 75
+  },
+  {
+   "q": "What does the presence of the client in the office show about the need for motivation?",
+   "a": "They likely lacked motivation and energy that morning yet came, which is evidence against the idea that these are needed first.",
+   "p": 75
+  },
+  {
+   "q": "Why does the book say a rationale beats a demand?",
+   "a": "A should or have to causes frustration and anger that block action, while a sensible goal raises buy-in.",
+   "p": 77
+  },
+  {
+   "q": "What details does a good activity plan include?",
+   "a": "Where, what, when, how much and how long.",
+   "p": 79
+  },
+  {
+   "q": "Which extra ratings can be added to the activity schedule once planned activities begin?",
+   "a": "How pleasurable each activity was and how much accomplishment it brought, on a 10-point scale.",
+   "p": 79
+  },
+  {
+   "q": "What makes pleasure hard for anhedonic clients?",
+   "a": "They have stopped pleasurable activities, and obstacles such as limited money, transport, child care or health problems add to it.",
+   "p": 79
+  },
+  {
+   "q": "What two themes should you watch for in hopelessness-related give-up thoughts?",
+   "a": "Hopelessness (why bother, nothing will help) and fear (something bad will happen if I try).",
+   "p": 80
+  },
+  {
+   "q": "What two principles guide building go-to thoughts?",
+   "a": "Success is in the doing, not the outcome, and action precedes motivation.",
+   "p": 81
+  },
+  {
+   "q": "What does the credit list ask for each accomplishment?",
+   "a": "The effort or challenge involved and what the accomplishment says about the person.",
+   "p": 84
+  },
+  {
+   "q": "Why do depressed clients minimize their accomplishments in the grocery store example?",
+   "a": "They compare themselves with shoppers buying much more, ignoring the courage and effort it took after weeks at home.",
+   "p": 83
+  },
+  {
+   "q": "Why are late-night calls and projects discouraged for clients in mania?",
+   "a": "Their fragile biological system is vulnerable to dysregulation, so inconsistent or extreme schedules are more dangerous.",
+   "p": 88
+  },
+  {
+   "q": "What is the paradoxical technique for eliciting thoughts?",
+   "a": "Offer the opposite of what the client probably thinks, such as asking whether they were thinking about what a great job they did.",
+   "p": 89
+  },
+  {
+   "q": "What does the book suggest for a client who always says they are not thinking anything?",
+   "a": "Tell them to take time to think, leave the room for a minute, and ask again when you return.",
+   "p": 89
+  },
+  {
+   "q": "What example doubt label and assumption does the book give for a poor sales call?",
+   "a": "Assumption: if I performed badly, then I am failing at my job. Doubt label: I am a failure.",
+   "p": 90
+  },
+  {
+   "q": "What false belief do clinicians have about asking many downward arrow questions?",
+   "a": "That clients will be annoyed, but undivided attention usually makes them feel listened to and understood.",
+   "p": 91
+  },
+  {
+   "q": "How did the therapist help Amy see her husband's fixing as problem solving?",
+   "a": "By asking about his profession, his go-to strategy of fixing problems, and whether he saw her situation as another problem.",
+   "p": 93
+  },
+  {
+   "q": "In the thought register, what does relax mean?",
+   "a": "Re-rating the emotions after the new conclusion, noticing that distress has dropped.",
+   "p": 94
+  },
+  {
+   "q": "In Amy's doubt label work, what were her ratings after reframing?",
+   "a": "10 percent for the evidence in support of the label and 90 percent against it.",
+   "p": 108
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the best order for the steps of the activity schedule introduction?",
+   "opts": [
+    "Give a rationale, start it in session from the morning of the visit, then ask the client to continue daily until the next visit",
+    "Assign it as homework only, then review next week",
+    "Start with plan scheduling, then explain the rationale",
+    "Rate pleasure only, then add mood later"
+   ],
+   "a": 0,
+   "why": "The book says to give a clear rationale, begin in session with day 1 as the day of the visit, and have the client complete it daily until the next visit.",
+   "p": 71
+  },
+  {
+   "q": "A client says she did nothing yesterday. What does the book suggest?",
+   "opts": [
+    "Accept the report and move on",
+    "Assign a new goal immediately",
+    "Skip the schedule and start cognitive work",
+    "Walk through the actual day and write down the activities"
+   ],
+   "a": 3,
+   "why": "Depressed clients have negatively biased memories and misreport activity, so writing down the actual day gives a more objective picture.",
+   "p": 71
+  },
+  {
+   "q": "A client says I'll do it later. According to the book, which go-to reply fits best?",
+   "opts": [
+    "I should do it because I have to",
+    "Waiting until I feel like it is sensible",
+    "If I put it off, the odds are I will never do it",
+    "I should try only if I am sure it will help"
+   ],
+   "a": 2,
+   "why": "The book's go-to thought says that doing it later means never, because putting it off makes it unlikely to happen.",
+   "p": 80
+  },
+  {
+   "q": "In the book's treatment of rewards, which statement is correct?",
+   "opts": [
+    "External rewards build self-esteem more than internal ones",
+    "External rewards are temporary and may produce one-time behavior",
+    "Rewards should be avoided entirely",
+    "Intrinsic rewards are temporary"
+   ],
+   "a": 1,
+   "why": "External rewards are tangible, temporary, and can lead to one-time behavior, while intrinsic rewards build confidence.",
+   "p": 85
+  },
+  {
+   "q": "A manic client is asked to follow the activity schedule. Which entry fits the book's guidance?",
+   "opts": [
+    "Sleep less and take on extra projects",
+    "Plan more late-night work to use the energy",
+    "Skip meals if not hungry",
+    "Scheduled meals, medication at the same time daily, and a scheduled quit time"
+   ],
+   "a": 3,
+   "why": "For mania the schedule reduces activity and includes planned meals, medication at the same time daily, quiet time and a quit time.",
+   "p": 88
+  },
+  {
+   "q": "Which strategy for eliciting thoughts has the clinician offer the opposite of what the client probably thinks?",
+   "opts": [
+    "Imagery",
+    "Role-play",
+    "Being paradoxical",
+    "Priming the pump"
+   ],
+   "a": 2,
+   "why": "The paradoxical approach offers the opposite, such as asking if the client was thinking what an awesome job they did.",
+   "p": 89
+  },
+  {
+   "q": "A client begins a long, detailed story about what her husband said and did. Which option does the book favor?",
+   "opts": [
+    "Listening for the first half of the session",
+    "Asking probing questions about her thoughts, feelings and actions as she talks",
+    "Ending the story and moving to homework",
+    "Waiting until the end to ask for thoughts"
+   ],
+   "a": 1,
+   "why": "Option 2 interrupts with probing questions, which allows immediate goal-directed work rather than a non-goal-directed conversation.",
+   "p": 90
+  },
+  {
+   "q": "Amy's therapist asks Why does that bother you? after Amy says she does not know what a question means. What is this?",
+   "opts": [
+    "A different downward arrow question for client obstruction",
+    "A thinking error label",
+    "A guided discovery question about evidence",
+    "A cost-benefit question"
+   ],
+   "a": 0,
+   "why": "The book lists alternate arrow questions such as why does that bother you for clients who say they do not know.",
+   "p": 91
+  },
+  {
+   "q": "Why did the therapist not simply ask Amy for evidence for and against her thought that her husband thought she was not trying?",
+   "opts": [
+    "Evidence questions are never used with depression",
+    "Amy refused to answer",
+    "Her husband was not available",
+    "It might confirm the idea because of her negatively biased view"
+   ],
+   "a": 3,
+   "why": "The book warns that depressed clients' biased view of past and present may simply confirm the thought, so pointed questions are needed.",
+   "p": 92
+  },
+  {
+   "q": "Which describes the go time part of the thought register?",
+   "opts": [
+    "Rethink, re-rate emotions, and plan a response",
+    "Record the trigger and body response",
+    "Identify the doubt label with the arrow",
+    "List thinking errors"
+   ],
+   "a": 0,
+   "why": "Go time means summarizing a new conclusion, re-rating emotions and planning an effective behavioral response.",
+   "p": 94
+  },
+  {
+   "q": "A client says her abnormal mammogram means she has cancer and will die. Which tool does the book use for this example?",
+   "opts": [
+    "Pie chart",
+    "Collage",
+    "Continuum analysis",
+    "Triple A's of effectiveness"
+   ],
+   "a": 3,
+   "why": "The client acknowledges the result, reserves judgment until she has facts, and follows up on recommended steps.",
+   "p": 105
+  },
+  {
+   "q": "When rating the evidence for and against a doubt label, what matters most?",
+   "opts": [
+    "Which column has more items",
+    "How strongly the client believes the evidence in each column",
+    "How long the therapist has known the client",
+    "How recent the evidence is"
+   ],
+   "a": 1,
+   "why": "Amy had fewer items for her doubt label than against it, but the key was the believability, 40 versus 60 percent.",
+   "p": 107
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+  "ch": 1,
+  "subs": [],
+  "walkthroughs": [
+    {
+      "id": "ch1-wedding",
+      "title": "The wedding invitation: three reactions to one trigger",
+      "p": 1,
+      "case": "A wedding invitation arrives at a household of three, a dad, a mom and their son. Each reacts very differently to the same piece of mail.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "An invitation to a wedding is sent to the family. It is an external trigger that all three share."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "The dad thinks it is great, he may see people he has not seen in a while, and it will be fun."
+        },
+        {
+          "stage": "Reaction",
+          "what": "The dad feels happy and energized and puts the date on his calendar."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "The mom thinks she does not want to go, she has gained weight, people will judge her, she has no energy and will never be up for it."
+        },
+        {
+          "stage": "Reaction",
+          "what": "The mom feels low and depressed with a sluggish body, and she tucks the invitation away in a drawer."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "The son finds the invitation and thinks it is the worst possible date. He believes missing the fraternity rush could cost him a pledge invitation and leave him the only friend outside Greek life."
+        },
+        {
+          "stage": "Reaction",
+          "what": "The son feels anxious, his heart pounds, sweat rolls down his face, and he paces while hunting for an excuse not to attend."
+        },
+        {
+          "stage": "Internal trigger",
+          "what": "The son then focuses on his heart rate, shortness of breath and tingling hands, thinks he is having a heart attack, and calls 911 in a panic."
+        }
+      ],
+      "lesson": "The invitation did not decide anyone's reaction. Each person's automatic thought did, and an internal body sensation can start a new chain just as an outside event can."
+    },
+    {
+      "id": "ch1-student",
+      "title": "The confused student and the doubt label",
+      "p": 10,
+      "case": "A student is confused by the material in class but does not ask the teacher to explain it again. The book uses him to show how an underlying belief biases the automatic thought.",
+      "steps": [
+        {
+          "stage": "Doubt label",
+          "what": "Underneath, the student holds the belief that he is stupid. It works like a filter on how he reads events."
+        },
+        {
+          "stage": "Trigger",
+          "what": "He is lost during the lesson and wants to ask the teacher for clarification."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "He assumes he is the only person who is confused and that asking would show everyone how stupid he is."
+        },
+        {
+          "stage": "Alternatives missed",
+          "what": "He does not consider that other students may also be lost, that the teacher may be explaining poorly, or that the material may simply be hard."
+        },
+        {
+          "stage": "Behavior",
+          "what": "He keeps his hand down and does not ask for clarification."
+        },
+        {
+          "stage": "Outcome",
+          "what": "He performs poorly in the class, which acts as a self-fulfilling confirmation of the belief that he is stupid."
+        },
+        {
+          "stage": "Contrast",
+          "what": "Without that belief he would not assume he alone is confused, he would have the courage to ask, and his better performance would support a more positive self-concept."
+        }
+      ],
+      "lesson": "Treating only the negative automatic thought is not enough. The doubt label feeding it also has to be identified and reframed, which is the subject of Chapter 2."
+    }
+  ],
+  "checklist": [
+    {
+      "skill": "I can explain to a client that the interpretation of a situation, not the situation itself, drives distress.",
+      "p": 1,
+      "link": "#/drill/sorter"
+    },
+    {
+      "skill": "I can break any example into trigger, automatic thought, emotion, physiological response and behavior.",
+      "p": 3,
+      "link": "#/drill/sorter"
+    },
+    {
+      "skill": "I can distinguish an external trigger from an internal one and show that both can start negative automatic thoughts.",
+      "p": 2,
+      "link": "#/drill/sorter"
+    },
+    {
+      "skill": "I can teach the model using either a neutral everyday situation or an example from the client's own life.",
+      "p": 2,
+      "link": null
+    },
+    {
+      "skill": "I can run the Awareness of Thoughts and Understanding the Cognitive Model worksheets in session before assigning anything for homework.",
+      "p": 6,
+      "link": null
+    },
+    {
+      "skill": "I can make sure a client accepts that thoughts are not facts before asking them to focus on distressing thoughts.",
+      "p": 7,
+      "link": null
+    },
+    {
+      "skill": "I can guide a client through the three steps of the Apply the Cognitive Model worksheet.",
+      "p": 8,
+      "link": "#/worksheet/thought"
+    },
+    {
+      "skill": "I can describe how a doubt label filters perception and can keep itself going through behavior.",
+      "p": 10,
+      "link": "#/models"
+    }
+  ],
+  "cards": [
+    {
+      "q": "In the wedding invitation example, what did the dad think, feel and do?",
+      "a": "He thought it would be great to see people and have fun. He felt happy and energized and put the date on his calendar.",
+      "p": 1
+    },
+    {
+      "q": "What were the three practice situations on the Understanding the Cognitive Model worksheet?",
+      "a": "A text to a friend unanswered for two days, a boss requesting a meeting, and several unknown cars in the driveway when you arrive home.",
+      "p": 4
+    },
+    {
+      "q": "What may the therapist add when teaching the model with an example?",
+      "a": "Automatic thoughts and reactions the therapist has personally had. The aim is only to show the link between perception and reaction.",
+      "p": 2
+    },
+    {
+      "q": "What sample trigger does Step 1 of the Apply worksheet give?",
+      "a": "A text from a friend cancelling plans, followed by seeing on social media that the friend was out with others. Only the specific trigger is written, not the whole story.",
+      "p": 8
+    },
+    {
+      "q": "What alternative explanations did the confused student overlook?",
+      "a": "That other students might be confused too, that the teacher might be explaining poorly, or that the material might be hard.",
+      "p": 10
+    },
+    {
+      "q": "How does the student's behavior confirm his doubt label?",
+      "a": "By not asking for clarification he performs poorly, and that poor performance seems to prove he is stupid. It is a self-fulfilling confirmation.",
+      "p": 10
+    },
+    {
+      "q": "What would likely have happened if the student lacked the belief that he is stupid?",
+      "a": "He would not assume he was the only one confused, he would have the courage to ask, he would be more likely to do well, and his self-concept would become more positive.",
+      "p": 10
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In the wedding invitation example, what did the mom do in response to her automatic thoughts?",
+      "opts": [
+        "Put the date on the calendar",
+        "Hid the invitation in a drawer",
+        "Paced while looking for an excuse",
+        "Called 911"
+      ],
+      "a": 1,
+      "why": "She thought of her weight and being judged, felt down and sluggish, and hid the invitation. The dad used his calendar and the son paced.",
+      "p": 1
+    },
+    {
+      "q": "A client reports that a car stopped short in front of them and they thought, 'People are out to hurt me.' The therapist then asks about their feelings, body and actions. What is the therapist doing?",
+      "opts": [
+        "Eliciting the doubt label",
+        "Assigning the Awareness of Thoughts worksheet",
+        "Using the client's own example to connect thoughts to reactions",
+        "Running an interoceptive exposure"
+      ],
+      "a": 2,
+      "why": "The book suggests using a real situation from the client's life, such as a car stopping short, and helping the client link thoughts to emotional, physiological and behavioral reactions.",
+      "p": 2
+    },
+    {
+      "q": "Which setting does the book prefer for a client's first attempt at the cognitive model worksheets?",
+      "opts": [
+        "Alone at home, to build independence",
+        "In a group after several weeks",
+        "After the client has named a doubt label",
+        "In session, with the therapist, before any homework"
+      ],
+      "a": 3,
+      "why": "The book advises completing the worksheets in session first, and practicing the Apply worksheet together before sending it home.",
+      "p": 7
+    },
+    {
+      "q": "Why does the book describe the confused student's silence as self-fulfilling?",
+      "opts": [
+        "His poor performance seems to prove the belief that he is stupid",
+        "He copies other students who stay quiet",
+        "The teacher punishes questions",
+        "He relies on the doubt label to study harder"
+      ],
+      "a": 0,
+      "why": "Because the doubt label stops him asking, he does poorly, and the poor result confirms the label.",
+      "p": 10
+    },
+    {
+      "q": "Which treatment aim follows from the doubt label layer of the cognitive model?",
+      "opts": [
+        "Evaluate automatic thoughts only, since labels are fixed",
+        "Avoid discussing self-beliefs until the end of therapy",
+        "Identify and reframe the doubt labels as well as evaluating negative automatic thoughts",
+        "Replace emotions with behaviors"
+      ],
+      "a": 2,
+      "why": "The chapter states that reducing dysfunctional thinking requires working on the doubt labels that drive the automatic thoughts, not only the thoughts.",
+      "p": 10
+    }
+  ]
+}

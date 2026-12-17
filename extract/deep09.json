@@ -1,0 +1,1395 @@
+{
+  "ch": 9,
+  "subs": [
+    {
+      "id": "pd-model",
+      "title": "The cognitive model of personality disorders and core beliefs by disorder",
+      "pages": "185-187",
+      "summary": "Explains how a stable set of negative core beliefs, shaped by temperament and experience, drives the thoughts, feelings and behaviors of personality disorders. Gives the core belief, assumption and compensatory behavior for each of the ten disorders by cluster, and shows how to tell similar disorders apart.",
+      "model": "personality-disorders",
+      "sections": [
+        {
+          "h": "The cognitive model of personality disorders",
+          "p": 185,
+          "points": [
+            "Personality disorders are enduring, inflexible patterns of thinking, feeling and behaving that generally begin in adolescence or early adulthood.",
+            "Clients hold a core set of negative beliefs, called doubt labels, and these beliefs bend their automatic thoughts about the situations that arise around them.",
+            "Those situation-specific automatic thoughts then set off emotional and physiological distress, and from there dysfunctional behavior patterns. The doubt label sits underneath the whole chain.",
+            "The resulting impairment is broad, reaching occupational, social and other life domains rather than one area."
+          ]
+        },
+        {
+          "h": "Where the beliefs come from",
+          "p": 185,
+          "points": [
+            "The negative beliefs are thought to be influenced and sustained by a genetic predisposition combined with life experiences.",
+            "Childhood temperament, such as clinging, shyness or rebelliousness, persists through development and may find continued expression in disorders such as dependent or avoidant personality disorder.",
+            "Life experience can accentuate or diminish innate tendencies. A fearful, clingy child whose parent keeps providing protection and nurturing may come to hold ideas of dependency.",
+            "Predisposition and environment shape beliefs and strategies but do not determine them. Not every timid child becomes a non-risk-taking adult.",
+            "The child's own interpretation matters. A parent who stays at preschool may reinforce helplessness, one who leaves may reinforce independence, and a rejection-sensitive child may read leaving as being unloved."
+          ]
+        },
+        {
+          "h": "What differentiates one disorder from another",
+          "p": 185,
+          "points": [
+            "From a nature and nurture view, clients with personality disorders deviate from others in cognition, affect and motivation.",
+            "Disorders are told apart by the content of the core beliefs about the self, the assumptions the person operates under, and the behavioral actions typically used.",
+            "Histrionic and dependent clients can share the belief that they are inadequate and unable to handle life alone. What separates them is how they cope with that belief.",
+            "Dependent clients make their helplessness known and wait to be cared for. Histrionic clients are more pragmatic and actively seek attention and approval so that others will care for them."
+          ]
+        },
+        {
+          "h": "Cluster A: odd or eccentric",
+          "p": 186,
+          "points": [
+            "Cluster A (schizotypal, paranoid, schizoid) shows interpersonal difficulty because behavior is perceived as peculiar, suspicious or detached.",
+            "Schizotypal clients show magical thinking and odd behavior that makes connection hard. They may believe they are defective, assume hidden motives in others and show marked social anxiety.",
+            "Paranoid clients believe they are vulnerable and assume others will take advantage of them, so they become overly suspicious and overreact to perceived slights.",
+            "Schizoid clients see themselves as social misfits or loners, neither want nor enjoy close relationships, assume they are better off alone, and detach from others."
+          ]
+        },
+        {
+          "h": "Cluster B: dramatic and erratic",
+          "p": 186,
+          "points": [
+            "Cluster B (borderline, histrionic, antisocial, narcissistic) involves very intense emotions and extreme behaviors in response to dysfunctional beliefs.",
+            "Borderline clients believe they are defective, helpless, vulnerable and bad, cannot survive alone, and assume those they depend on will abandon them, which makes relationships volatile.",
+            "Antisocial clients also believe they are vulnerable but assume they will be hurt or used unless they act first, so they lack empathy and openly exploit others.",
+            "Histrionic clients believe they are inadequate and assume they must be the center of attention to earn approval and care, leading to dramatic, seductive or overly entertaining behavior.",
+            "Narcissistic clients believe they are superior and special and protect this with aggrandizing, competitiveness, status displays, needing to be right and demanding special treatment. When not special, hidden beliefs of inferiority and unimportance are triggered."
+          ]
+        },
+        {
+          "h": "Cluster C: anxious and fearful",
+          "p": 186,
+          "points": [
+            "Cluster C (dependent, obsessive-compulsive, avoidant) is marked by pervasive anxiety or fear.",
+            "Dependent clients believe they are helpless and assume they will fail if they rely on themselves, so they depend heavily on others to meet their needs.",
+            "Obsessive-compulsive clients believe they are competent and others are not, and assume things will go out of control if they delegate or miss their own standards. They become preoccupied with order, perfection and control.",
+            "Avoidant clients believe they are unlovable and inadequate, cannot tolerate discomfort or being disliked, and assume others will reject the real person, so they avoid intimacy and criticism."
+          ]
+        },
+        {
+          "h": "Overlap and differential diagnosis",
+          "p": 186,
+          "points": [
+            "Disorders are largely defined by differing core beliefs, yet comorbidity between personality disorders is common, and clients often meet criteria for more than one.",
+            "Because symptoms overlap, a thorough evaluation is often needed to determine which personality disorder is present.",
+            "Histrionic and narcissistic clients both want to be the center of attention. Histrionic clients will act subservient to keep it, while narcissistic clients give up attention to protect their sense of superiority.",
+            "Histrionic and borderline clients both show labile, dramatic emotion. Borderline clients are more likely to show self-destructive behavior and extreme discomfort with strong affect."
+          ]
+        },
+        {
+          "h": "Worked formulation: Rob",
+          "p": 187,
+          "points": [
+            "Rob was a biologically sensitive baby who disliked being left alone, in a family of autonomous siblings who shared none of his sensitivities. His parents treated him no differently and expected independence.",
+            "He struggled to meet those expectations, was seen as the challenging one, and concluded he was not worthwhile because nobody tried to meet his needs.",
+            "His self-doubt grew into a global sense of helplessness and a conviction that he could not do things alone.",
+            "His strategies were to go along passively with others and to get needs met indirectly by being late or unprepared, because he assumed outright asking would bring rejection.",
+            "The book uses Rob to show dependent personality shaped by both genetic predisposition toward connection and a household that did not share his needs. His strategies worked against him and kept distress high."
+          ]
+        }
+      ],
+      "interventions": [],
+      "pitfalls": [
+        "Do not assume a single disorder label. Comorbid personality disorders are common and similar presentations (histrionic, narcissistic, borderline) need a thorough evaluation to separate.",
+        "Do not treat temperament or history as destiny. Predisposition and environment shape beliefs but do not determine them, and the client's interpretation matters."
+      ]
+    },
+    {
+      "id": "pd-goals-motivation",
+      "title": "Establishing goals and increasing motivation and buy-in",
+      "pages": "187-192",
+      "summary": "Sets out what CBT for personality disorders aims at and how it differs from standard CBT, including empathic confrontation. Covers choosing and ordering goals, treating acute symptoms first, getting the doubt label onto the problem list, and building motivation through a cost-benefit analysis of changing the doubt label.",
+      "model": "personality-disorders",
+      "sections": [
+        {
+          "h": "Aims of treatment",
+          "p": 187,
+          "points": [
+            "The evidence base is limited but growing, and it indicates CBT can be effective for personality disorders.",
+            "The aim is to reduce distress and raise functioning by turning exaggerated, pervasive negative core beliefs into more accurate self-concepts, and by changing ineffective compensatory actions into effective ones.",
+            "Clients keep using the same overdeveloped compensatory behaviors even when they fail repeatedly. Treatment helps them detach from these and build alternative strategies.",
+            "Examples: histrionic clients can learn self-discipline and control rather than exhibitionism, and obsessive-compulsive clients can learn spontaneity rather than only control.",
+            "Across all personality disorders the goals are close relationships, self-confidence, self-efficacy and functionality, and a wider repertoire of effective actions."
+          ]
+        },
+        {
+          "h": "How it differs from standard CBT",
+          "p": 187,
+          "points": [
+            "It is still goal-directed and structured, with self-help homework, evidence gathering and hypothesis testing, as in CBT for depression and anxiety.",
+            "Unlike traditional CBT's emphasis on a collaborative relationship, empathic confrontation can also be used as a vehicle for change.",
+            "Empathic confrontation comes only after a therapeutic alliance and trust are established, and lets the therapist more assertively stretch the client's thinking about unhelpful beliefs.",
+            "Treatment is often lengthier and gives greater weight to relevant historical factors that affect the client and the treatment."
+          ]
+        },
+        {
+          "h": "Empathic confrontation in practice",
+          "p": 188,
+          "points": [
+            "Example: an avoidant client in therapy for over a year still calls himself worthless despite overwhelming contrary evidence.",
+            "Rather than guiding him to examine evidence again, the therapist restates all the data already collected and directly points out that his self-view does not fit the facts.",
+            "The therapy relationship can supply data too. If a client says no one cares about her, the therapist cites his availability, scheduling effort and undivided attention as evidence the claim is not wholly true.",
+            "This approach asserts the accumulated data and relies on an established trusting relationship, in place of asking the client to review the same evidence once more."
+          ]
+        },
+        {
+          "h": "Why goals must be specific and prioritized",
+          "p": 188,
+          "points": [
+            "Vague goals mean vague therapy, particularly because chronic problems affect many spheres of life and make focus hard to find.",
+            "Example: a narcissistic client with depression, divorce, custody conflict, probation at work, money trouble and hotel living can turn every session into complaining unless a priority is chosen.",
+            "If therapist and client agree that keeping the job comes first, the focus becomes his anger and aggressive behavior.",
+            "Clients with personality disorders interpret situations extremely and turn events into crises, so therapy can become weekly emergency sessions, especially with borderline clients, instead of skill building and a healthier self-concept.",
+            "Identify which issue is most pressing in the client's hierarchy of concerns to set clear goals and allow cumulative learning."
+          ]
+        },
+        {
+          "h": "Prioritizing and linking goals: the borderline example",
+          "p": 188,
+          "points": [
+            "For a borderline client, fear of abandonment may top the list because it keeps her in an abusive relationship, isolates her from support and reinforces a belief of being unloved.",
+            "Once overcoming that fear is the named goal, the therapist links it to other concerns, such as judging whether the relationship makes sense, easing fear of connecting, and building a more reasonable self-view.",
+            "Change in one goal may be impossible without work on the others, but each session now has a clearly defined focus.",
+            "Defining the most pressing issue lets sessions build cumulatively instead of each one reviewing the week's injustice, abandonment or failure."
+          ]
+        },
+        {
+          "h": "Sequencing: acute symptoms first, then core beliefs",
+          "p": 188,
+          "points": [
+            "Early in treatment the primary focus is symptom reduction and better coping, especially with acute comorbid problems such as PTSD, depression or anxiety.",
+            "A dependent client with PTSD may need to deal with intrusive memories and avoidance before beliefs of helplessness.",
+            "A narcissistic client with depression may need behavioral activation if he cannot get himself to work or social activities.",
+            "An avoidant client with social anxiety and panic may need to address fear of bodily harm before self-concept or social avoidance.",
+            "Only after acute symptoms settle does work turn to CBT interventions aimed at the personality disorder itself, guided by a clear problem list and specific goals."
+          ]
+        },
+        {
+          "h": "Doubt label and conceptualization",
+          "p": 189,
+          "points": [
+            "Changing negative core beliefs is necessary for sustained recovery once symptoms are reduced, so the doubt label must be on the problem list.",
+            "Make sure the client understands the doubt conceptualization: exactly what the doubt label is, what contributed to its development, and how it keeps ineffective compensatory behaviors going.",
+            "The book directs the clinician to the Doubt Conceptualization Model from Chapter 2 to build a comprehensive formulation.",
+            "After acute symptoms settle, targeted work on the personality disorder issues continues, guided by the problem list and the specific goals set with the client."
+          ]
+        },
+        {
+          "h": "Increasing motivation and buy-in",
+          "p": 189,
+          "points": [
+            "Many clients fear change. Suffering is familiar and change is the scary unknown, so appreciate the anxiety that comes when their sense of self is questioned.",
+            "A cost-benefit analysis of changing versus keeping the doubt label builds the case for change, in the hope that the pros of change and costs of staying the same outweigh reasons to keep the label.",
+            "Ali, avoidant, believes she does not matter. She must be willing to work on that belief first, or fear wins and avoidance continues.",
+            "Often the disadvantages of change are imaginary or exaggerated, so they are examined with objective, guided questioning and reframed to lower anxiety and firm up commitment.",
+            "End by building an overall conclusion about the importance of change, such as that discomfort is worth it for the long-term benefit."
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "name": "Empathic confrontation",
+          "p": 188,
+          "steps": [
+            "Establish the therapeutic alliance and trust first.",
+            "When a client keeps a self-view that the collected data contradict, gather and restate the data already obtained.",
+            "Point out directly that the client's view of self does not fit the facts, instead of asking for another round of evidence review.",
+            "Use data from the therapy relationship itself, such as the therapist's reliability and effort, to show the belief cannot be entirely true."
+          ]
+        },
+        {
+          "name": "Setting and ordering goals",
+          "p": 188,
+          "steps": [
+            "Build a clear problem list with the client.",
+            "Collaboratively choose the issue that is most pressing in the client's hierarchy of concerns.",
+            "Link that goal to related concerns so that each session has a defined focus.",
+            "Treat acute comorbid symptoms and coping skills first, using tools such as behavioral activation or exposure to bodily fear as needed.",
+            "Add the doubt label to the problem list and review the doubt conceptualization with the client, then target the personality disorder issues."
+          ]
+        },
+        {
+          "name": "Cost-benefit analysis of changing the doubt label",
+          "p": 189,
+          "steps": [
+            "Take time to acknowledge the client's fear of change.",
+            "Have the client list advantages and disadvantages of changing the doubt label, and advantages and disadvantages of keeping it.",
+            "Examine each disadvantage of changing through guided questioning, because many are imaginary or exaggerated.",
+            "Write a more realistic reframe for each disadvantage (for example, anxiety will be temporary).",
+            "Develop an overall conclusion about whether the change is worth it, to solidify commitment.",
+            "Use the client worksheet on pages 191-192 for this exercise."
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Vague goals produce vague therapy and sessions that become complaint or crisis sessions.",
+        "Do not go straight to core beliefs when acute comorbid symptoms such as trauma symptoms, depression or panic are active.",
+        "Do not skip the client's fear of change. Without willingness to work on the doubt belief, fear prevails and avoidance continues.",
+        "Empathic confrontation is for after trust is established, not a replacement for the alliance."
+      ]
+    },
+    {
+      "id": "pd-self-view",
+      "title": "Building a confident self-view",
+      "pages": "193-208",
+      "summary": "Covers the main intervention on the doubt label: treating the belief as a hypothesis, weighing current and historical evidence, rehearsing the new belief, and then fueling it with data, logs, cards, behavioral stretches and acceptance of individuality. Includes the brain versus gut exercise and imagery rescripting.",
+      "model": "personality-disorders",
+      "sections": [
+        {
+          "h": "Examine the data",
+          "p": 193,
+          "points": [
+            "Every negative core belief is a hypothesis, not a fact, and was fueled by how the client perceived history rather than by history itself.",
+            "Negative self-beliefs are never 100 percent true and never true 100 percent of the time. Sometimes the opposite is true, and more often a moderate belief such as 'I'm okay' fits.",
+            "Examining the data for and against the doubt label is called the most crucial step in building a new, more accurate positive view.",
+            "Current or historical data can be used, but it is easier to begin with current information supporting a new, more positive belief.",
+            "Also collect data that seems to support the old belief while offering an alternative reading. Start the worksheet in session, then have the client keep collecting data alone."
+          ]
+        },
+        {
+          "h": "Gaining perspective and continuum thinking: Deja and Jen",
+          "p": 193,
+          "points": [
+            "Deja (obsessive-compulsive) held herself responsible for everything and saw any flaw as proof life was spiraling. She concluded she was bad and worked toward the belief 'decent person.'",
+            "Her supporting evidence included babysitting for a friend, helping her sister while exhausted, not holding a grudge, and offering to help in a friend's garden.",
+            "Apparent evidence for the old belief was reread: wanting to return to work, declining lunch when busy, keeping a private opinion and making a work error did not make her bad.",
+            "Jen (dependent) saw herself as an especially incompetent mother needing constant support, because she failed to see how much she handles well.",
+            "The therapist compared definitions of incompetent and competent mothers so Jen could see she met the competent criteria, and helped her accept that slips and impatience are compatible with competence.",
+            "Viewing behavior along a continuum lets clients measure themselves more reasonably. Jen's coping card said she can lack patience and still be competent, and has permission not to be perfect.",
+            "Her homework: tell herself she is competent but not perfect, accept she can be cranky and competent, and reduce stress partly by accepting some childcare help, though not around the clock."
+          ]
+        },
+        {
+          "h": "Brain versus gut",
+          "p": 195,
+          "points": [
+            "Clients often say they understand the new belief intellectually but it does not feel true, because they spent years filtering in data for the negative view and discounting the rest.",
+            "Accepting positive aspects takes much time and rehearsal. The key is to put the rational brain in charge of the subjective gut.",
+            "After gathering evidence, the client practices talking back to the gut, playing both roles. The therapist can offer suggestions if the brain role stalls.",
+            "In the example, the gut raises one objection after another (trouble conceiving, no degree, a more successful sister, anxiety) and the brain answers each with facts.",
+            "The exercise ends with the brain concluding that the emotional gut is unreliable and that the evidence supports the new belief."
+          ]
+        },
+        {
+          "h": "Historical review of the evidence",
+          "p": 196,
+          "points": [
+            "When a current review is not enough, examine historical evidence. Many self-conclusions come from personalizing and misreading early events.",
+            "Because personality disorders are chronic and pervasive, understanding early life experience is critical.",
+            "Examples: a child hit by his mother and called a loser may believe it and adopt aggression. A child whose father left may feel unwanted and avoid closeness, feeding avoidant patterns.",
+            "Therapy offers another lens, such as the mother's own severe mental illness or the father's unhealthy relationship with his wife, so the client can externalize the event and give it less personal meaning.",
+            "Start with the earliest memories linked to the self-doubt and move forward in time, listing events that seem to confirm the belief and events that contradict it."
+          ]
+        },
+        {
+          "h": "Harlow's historical review",
+          "p": 197,
+          "points": [
+            "Harlow believed she was bad because her father yelled at, insulted and abused her but not her younger sister, her mother did not protect her, and she was bullied with few friends.",
+            "Contradicting history: she was a good student, cared for her baby sister, was liked by teachers, and did much of the cooking and cleaning.",
+            "Review showed her father's behavior reflected his drinking and violence, her mother's inaction came from self-preservation due to disabling anxiety, and her sister was spared because he neglected her.",
+            "Peers mocked her partly because she turned them away, afraid to let anyone near her home. She concluded she was exceptionally good and responsible, and had become so responsible that she developed obsessive-compulsive personality traits."
+          ]
+        },
+        {
+          "h": "Imagery to modify doubt beliefs",
+          "p": 200,
+          "points": [
+            "Imagery rescripting is an advanced technique used after the evidence for the doubt belief has been reframed.",
+            "The client closes their eyes and recounts a memory that evoked the doubt belief in great detail, reliving it, while the therapist elicits emotions, automatic thoughts and core beliefs.",
+            "Cognitive restructuring then happens in the image through dialogue with another figure who enters, such as an older version of the client or an ally like a therapist or friend.",
+            "In the sample, 'big you' enters, removes the assailant, comforts 'little you' and tells her she is not bad and the other person was bigger and stronger.",
+            "Prepare clients first by reframing evidence verbally, and always bring the exercise to resolution by finishing the whole memory so the client learns they are no longer in harm's way."
+          ]
+        },
+        {
+          "h": "Fuel the new belief: logs and cards",
+          "p": 201,
+          "points": [
+            "To keep confidence growing and stop self-doubt from biasing processing, clients must attend to data supporting the new, more realistic view: remove the negative filter, seek confirming data and rehearse the positive message.",
+            "The fuel handout offers competency prompts (feedback, praise, responsibilities handled, whether complaints came from outside factors) and desirability prompts (thank-yous, invitations, contacts from others, being a good friend).",
+            "A confidence log is a daily record of experiences and feedback supporting the new view, meant to filter in positive information. It can be general or titled for a belief such as 'I am capable.'",
+            "With an avoidant client, therapist and client first define a 'desirable package' (loyal, funny, generous), she sees she meets the definition, and her homework log records daily proof.",
+            "Confidence-building cards hold coping statements citing the evidence, kept visible so the mind does not twist information toward the old bias.",
+            "The book lists many placements, such as the bathroom mirror, wallet, phone notes, screen saver, sticky notes or a voicemail to oneself, and offers statements for each personality disorder.",
+            "Regularly reading through the collected log and cards helps the new self-view sink in."
+          ]
+        },
+        {
+          "h": "Stretch the comfort zone and embrace individuality",
+          "p": 208,
+          "points": [
+            "Pushing to do what was feared or avoided fuels confidence. Examples: avoidant clients accepting invitations, dependent clients eating alone or traveling alone, obsessive-compulsive clients doing something imperfectly, paranoid clients trusting a relative.",
+            "A narcissistic client could compromise by dining at a time he did not prefer.",
+            "Remind clients that heading toward a goal matters more than reaching it, since outcomes depend on factors outside their control, but rewarded effort makes success more likely.",
+            "Some self-labels should not be disputed but embraced, such as weird, quirky, shy, nerdy, eccentric or odd. Help clients carry them with pride and not as proof of being less than others.",
+            "The book reminds that no one is average or ordinary and gives an 'embrace your individuality' coping card."
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "name": "Build a confident belief (current evidence)",
+          "p": 193,
+          "steps": [
+            "Name the new, more realistic belief the client will work toward.",
+            "In session, list current evidence supporting the new belief (roles, compliments, feedback, strengths).",
+            "List evidence that seems to support the old belief and reframe each item with a more accurate view.",
+            "Have the client keep collecting data between sessions."
+          ]
+        },
+        {
+          "name": "Compare the extreme label with definitions and continuum thinking",
+          "p": 195,
+          "steps": [
+            "Discuss collaboratively what the extreme label (for example incompetent mother) truly means.",
+            "Have the client define the opposite (competent) and compare themselves with it.",
+            "Help the client accept imperfection as compatible with competence.",
+            "Write a coping card with continuum statements and assign homework to rehearse them and choose new actions."
+          ]
+        },
+        {
+          "name": "Brain versus gut",
+          "p": 195,
+          "steps": [
+            "First gather evidence for the new view.",
+            "Have the client play both the brain and the gut in a dialogue.",
+            "Let the gut voice each objection and have the brain answer with evidence. Offer suggestions if the client stalls.",
+            "Close with a brain conclusion that the unreliable gut is wrong and the evidence supports the new belief."
+          ]
+        },
+        {
+          "name": "Historical review",
+          "p": 196,
+          "steps": [
+            "Ask for the earliest memories linked to the self-doubt.",
+            "Move forward in time, collecting events linked to the self-view.",
+            "For events that seem to support the doubt, look for an alternative explanation, including the other person's circumstances.",
+            "Point out history that contradicts the doubt.",
+            "Help the client draw a new conclusion about how history affected the self-view, using the capture-interpretations worksheet."
+          ]
+        },
+        {
+          "name": "Imagery rescripting",
+          "p": 200,
+          "steps": [
+            "Verbally reframe the evidence for the doubt belief first.",
+            "Take the client back to a memory or image that evoked the doubt belief and have them describe it in detail with eyes closed.",
+            "Elicit the emotions, automatic thoughts and core beliefs it triggered.",
+            "Introduce a second figure (older self, therapist or friend) who intervenes, protects and speaks the more accurate view.",
+            "Finish the whole memory to a resolution so the client sees they are no longer in danger and the new belief is reinforced."
+          ]
+        },
+        {
+          "name": "Fuel the new belief and confidence log",
+          "p": 201,
+          "steps": [
+            "Teach clients to remove the negative filter, seek confirming data and rehearse the positive message, using the fuel handout.",
+            "Agree on a general or specific log title tied to the new belief.",
+            "Define with the client what the quality means so the log targets their own definition.",
+            "Assign daily entries, then review the whole log regularly."
+          ]
+        },
+        {
+          "name": "Confidence-building cards",
+          "p": 206,
+          "steps": [
+            "Write coping statements citing the evidence for the new self-view, tailored to the disorder.",
+            "Place them where they will be seen repeatedly, such as a mirror, wallet, phone or voicemail.",
+            "Have the client review them often so the facts are available when the old bias appears."
+          ]
+        },
+        {
+          "name": "Stretch the comfort zone",
+          "p": 208,
+          "steps": [
+            "Identify what the client has feared or avoided in line with their disorder.",
+            "Have them do it anyway, such as accepting an invitation or letting someone else control a project.",
+            "Reward effort and goal direction, not only outcomes."
+          ]
+        },
+        {
+          "name": "Embrace individuality",
+          "p": 208,
+          "steps": [
+            "Identify labels such as quirky or shy that the client does not need to dispute.",
+            "Do not look for data to refute them or let the client judge them as undesirable.",
+            "Encourage the client to carry the label with pride and use the embrace-your-individuality coping card."
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Starting with historical data can be harder than starting with current supporting data.",
+        "Doing imagery work before the evidence has been reframed verbally, or leaving an imagery exercise unresolved.",
+        "Assuming intellectual agreement is enough. Clients may know the new belief but not feel it, and need time and rehearsal.",
+        "Trying to dispute labels that the client could simply embrace."
+      ]
+    },
+    {
+      "id": "pd-action",
+      "title": "Modifying ineffective action",
+      "pages": "208-211",
+      "summary": "Shows how to address the overdeveloped compensatory strategies that follow from doubt beliefs and the underdeveloped alternatives clients lack. Uses Jansen and Harper to show restructuring plus new behaviors, and distinguishes reasonable but misfiring strategies from toxic ones, especially in borderline personality disorder.",
+      "model": "personality-disorders",
+      "sections": [
+        {
+          "h": "Why ineffective actions persist",
+          "p": 208,
+          "points": [
+            "Building a confident self-view is only one part of treatment. The compensatory actions taken in response to doubt beliefs must also be addressed.",
+            "Overdeveloped strategies block goals and often cause social, occupational or personal harm.",
+            "When a strategy fails, clients usually keep it or intensify it rather than change, expecting more frequency or intensity to finally work.",
+            "They also lack alternative strategies, so their ability to consider other choices may not be apparent."
+          ]
+        },
+        {
+          "h": "Self-defeating behavior examples",
+          "p": 209,
+          "points": [
+            "A narcissistic man competes with everyone and never cheers anyone on, then wonders why nobody supports him.",
+            "An adolescent with borderline personality disorder keeps cutting, breaking things and berating others even though her parents have said she will lose her place in the home.",
+            "Helping clients see when their strategies are self-defeating, and teaching more effective ones, is critical to better functioning.",
+            "The cases of Jansen and Harper below show a biased conclusion driving an action that defeats the client's real goal, and what treatment adds."
+          ]
+        },
+        {
+          "h": "Jansen: narcissistic personality disorder",
+          "p": 209,
+          "points": [
+            "Jansen returns to his club after months away and nobody pauses the card game to greet him. He thinks he is not special or important and does not need them.",
+            "Though he wants friendship and popularity, he plans to never speak to them again and lashes out. Isolation produces the opposite of what he wants and strengthens his belief that he is not important.",
+            "Cognitive restructuring helps him see that it is not always about him and that others not meeting his wishes does not mean they do not care.",
+            "He accepts that being the most important person to everyone is impossible, considers others' perspectives and recalls times friends included him.",
+            "He keeps his long-term aim in mind and stays calm instead of lashing out, which lets him keep friendships."
+          ]
+        },
+        {
+          "h": "Harper: obsessive-compulsive personality",
+          "p": 209,
+          "points": [
+            "Harper has top grades and test scores but gives up social life and activities for schoolwork, and feels isolated and anxious about the future.",
+            "Her doubt beliefs say she would turn out irresponsible and lazy unless schoolwork gets all her effort.",
+            "An activity schedule with mood ratings can show her mood is highest with friends and lowest when doing schoolwork.",
+            "Interoceptive exposure can show that anxiety about leaving work behind is worse than leaving it, and that sweating, tingling or a pounding heart are harmless and pass without action.",
+            "A plan adds one hour of fun time daily and limits unnecessary studying, and she gives herself permission to take time off knowing she is responsible, not lazy.",
+            "She learns to talk back to give-up thoughts with go-to thoughts. The aim is to add spontaneity and flexibility, not remove thoroughness."
+          ]
+        },
+        {
+          "h": "Overdeveloped and underdeveloped strategies by disorder",
+          "p": 210,
+          "points": [
+            "The book tabulates for each disorder the strategies to reduce (overdeveloped) and strategies to build (underdeveloped).",
+            "Paranoid: reduce vigilance and mistrust, build trust and relaxing. Schizoid: reduce withdrawal and isolation, build intimacy and reciprocity. Schizotypal: reduce magical thinking and assuming hidden motives, build rational thinking.",
+            "Antisocial: reduce attacking and exploiting, build empathy and reciprocity. Narcissistic: reduce competitiveness and demands for special treatment, build empathy, support and compassion.",
+            "Borderline: reduce dependency, extreme behaviors and emotional dysregulation, build emotional and behavioral control, flexibility and concern for others. Histrionic: reduce drama and seductiveness, build quiet, less extreme behavior.",
+            "Avoidant: reduce avoidance and inhibition, build assertiveness and openness. Dependent: reduce clinging and over-reliance, build autonomy and self-sufficiency. Obsessive-compulsive: reduce control, build flexibility and spontaneity."
+          ]
+        },
+        {
+          "h": "Reasonable strategies versus toxic actions",
+          "p": 211,
+          "points": [
+            "Some actions are reasonable strategies that are simply not working at a particular time, as in Harper's case.",
+            "Others are toxic, never work or carry a heavy cost. Avoidant clients may procrastinate, shun recovery opportunities and self-medicate with alcohol or marijuana. Narcissistic clients may threaten, attack and cut others off.",
+            "The most toxic actions are self-harm behaviors such as self-mutilation, substance use and suicide attempts, especially in borderline clients.",
+            "In borderline clients, impulsivity combined with hopelessness raises the risk of self-harm and suicidality in particular.",
+            "Borderline clients hold egocentric beliefs and use demand imperatives and permission-giving beliefs. They feel unable to control themselves and focus on the present moment without regard to past or future consequences."
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "name": "Restructuring and replacing a self-defeating strategy (Jansen)",
+          "p": 209,
+          "steps": [
+            "Identify how the biased conclusion drives the compensatory action and how that action defeats the client's real goal.",
+            "Use cognitive restructuring to show that others' behavior is not always about the client.",
+            "Teach perspective taking about why others could not accommodate him.",
+            "Review past examples of support and focus on the long-term goal.",
+            "Rehearse calm acceptance in place of impulsive anger."
+          ]
+        },
+        {
+          "name": "Behavioral work for rigid perfectionism (Harper)",
+          "p": 209,
+          "steps": [
+            "Have the client track activities and mood on an activity schedule to see which activities lift mood.",
+            "Use interoceptive exposure to show that anxiety symptoms are not dangerous and pass on their own.",
+            "Set a concrete plan for built-in fun time and limited unnecessary work.",
+            "Help the client grant permission to take time off based on evidence of responsibility.",
+            "Teach talking back to give-up thoughts with go-to thoughts."
+          ]
+        },
+        {
+          "name": "Reduce overdeveloped strategies and increase underdeveloped strategies",
+          "p": 210,
+          "steps": [
+            "Identify the overdeveloped strategies for the client's disorder.",
+            "Name the underdeveloped alternatives to build (for example assertiveness, empathy, flexibility).",
+            "Decide whether each action is a reasonable strategy that is currently misfiring or a toxic action with significant cost.",
+            "Treat self-harm as the highest priority toxic action."
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Expecting clients to generate alternatives on their own. They often lack alternative behavioral strategies.",
+        "Missing that clients escalate a failing strategy rather than abandoning it.",
+        "Trying to remove thoroughness or control entirely. The goal is to add flexibility and spontaneity, not stop being responsible.",
+        "Underestimating self-harm risk in borderline clients, where impulsivity and hopelessness combine."
+      ]
+    },
+    {
+      "id": "self-harm",
+      "title": "Cognitive model of self-harm and intervention",
+      "pages": "211-217",
+      "summary": "Presents self-harm as an ineffective compensatory strategy with a stepwise cognitive path from trigger to behavior. Each step on the path is a point of intervention, and Kali's case shows how restructuring, behavioral alternatives, rebuttals to permission-giving beliefs and review of consequences are combined.",
+      "model": "self-harm",
+      "sections": [
+        {
+          "h": "Self-harm as an ineffective compensatory action",
+          "p": 211,
+          "points": [
+            "Self-harm behaviors are ineffective compensatory actions that clients use to deal with their distress.",
+            "They are not unique to personality disorders. Anyone in distress or desperate to meet needs may self-harm or attempt suicide.",
+            "Clients with personality disorders use these strategies regularly, while those with depression or anxiety may do so only in the acute phase.",
+            "The cognitive model of the self-harm cycle is the same in either case."
+          ]
+        },
+        {
+          "h": "The path of self-harm",
+          "p": 211,
+          "points": [
+            "A triggering stimulus activates an underlying doubt belief, which leads to negative automatic thoughts, which produce unpleasant emotions and an increased urge to self-harm.",
+            "The client gives in to the urge when permission-giving beliefs rationalize the behavior.",
+            "Triggers can be external (a breakup, job loss, not getting a job, making a team, a party invitation) or internal (despair, loneliness, anger, or sensations such as racing heart or dissociation).",
+            "Triggers do not inherently cause distress. They give the underlying self-doubt an opportunity to surface.",
+            "Clients with personality disorders are most vulnerable because their self-doubt is always present."
+          ]
+        },
+        {
+          "h": "Thoughts, emotions and permission-giving beliefs",
+          "p": 212,
+          "points": [
+            "Activated doubt beliefs produce distorted, biased thoughts about the event, such as that no one will ever want me, or that I cannot survive alone.",
+            "These thoughts bring despair, hopelessness and fear, which raise the urge to self-harm.",
+            "Permission-giving beliefs make self-harm seem reasonable, for example that cutting is the only way to cope, that it will make a partner stay, or that everybody does it.",
+            "When permission-giving beliefs rule the decision, self-harm follows, as the sequence the book diagrams."
+          ]
+        },
+        {
+          "h": "Kali's path",
+          "p": 212,
+          "points": [
+            "Kali is a high school senior whose mother died, whose sister moved away, and whose father spends time at his girlfriend's home. He promised to be home more.",
+            "Trigger: she arrives home on the promised Friday to an empty house. Doubt belief: I am unloved and helpless.",
+            "Automatic thoughts included that her father should have been there, that only her mother cared and that everyone abandoned her. Emotions were frustration, anger, helplessness and distress.",
+            "The urge to cut rose, she told herself that if she feels the urge she has to act, and she cut herself.",
+            "She felt brief relief, then felt worse and was admitted to a psychiatric ward."
+          ]
+        },
+        {
+          "h": "Mapping the path and building investment",
+          "p": 212,
+          "points": [
+            "Map the self-harm path soon after an episode, review earlier episodes and consider future triggers. Once the path is understood, the way to intervene is clear.",
+            "The same interventions apply whether self-harm comes from personality pathology or other problems.",
+            "The first step is helping the client embrace the goal of stopping self-harm. Many do not see a problem, since it may be their only way to relieve, control or show pain.",
+            "Use cognitive restructuring and guided questioning on consequences: permanent scarring, risk of serious harm or death, unwanted attention, blocking healthier coping and opportunities, and possible hospitalization or changed living situation.",
+            "Kali came to see cutting as a bad choice that produced the opposite of what she wanted, more distance from her father, and said she wanted to work on it."
+          ]
+        },
+        {
+          "h": "Points of intervention along the path",
+          "p": 213,
+          "points": [
+            "Each point on the path is a point of intervention. Not all triggers can be predicted, so build awareness of what tends to activate doubt beliefs and restructure the beliefs and automatic thoughts directly.",
+            "Build self-confidence by collecting evidence against the doubt belief and for a more positive self-view.",
+            "Had Kali known an absent person would trigger self-doubt, she could have gone to a diner or called a friend.",
+            "In therapy, data show her father cares but is absorbed in grief, and her friends care and were upset she did not call. She can accept it is not wholly possible that she is unlovable."
+          ]
+        },
+        {
+          "h": "Behavioral alternatives, rebuttals and adaptive coping",
+          "p": 213,
+          "points": [
+            "When the urge erupts, offer alternatives: relaxation (breathing, mindfulness, muscle relaxation), distraction (exercise, cooking, reading, television), and social options (connecting with others, a recording of a session, reminders of love or competence).",
+            "Temporarily, harmless substitutes that simulate what self-harm provides can be used, such as cracking raw eggs on the body or drawing on the skin with a thick red marker.",
+            "Over time teach emotion regulation skills to lower reactivity so that problem solving can be used.",
+            "Develop rebuttals to permission-giving beliefs and have the client read them daily. Kali learned the beliefs were hypotheses and showed at school that she could have an urge, resist it and relieve distress other ways.",
+            "Have the client list the alternatives and track when they succeeded in resisting or delaying, and when obstacles arose. Kali replaced cutting with contacting friends and reading coping cards."
+          ]
+        },
+        {
+          "h": "Consequences as deterrents and the worksheet",
+          "p": 214,
+          "points": [
+            "Naming the consequences strengthens investment in reducing self-harm. Hospitalization, incarceration, eviction or loss of child custody show its danger.",
+            "Consequences also pull clients from their goals and damage the person they want to be for themselves and others.",
+            "Kali's cutting led to an unpleasant hospital stay and upset friends. Her wish to avoid a psychiatric unit and keep her friendships became deterrents that were recorded and reviewed regularly.",
+            "A clinician worksheet lists each point on the path (trigger, doubt belief, automatic thoughts, emotions, urge, permission-giving beliefs, behavior and consequence) with space for an intervention at each."
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "name": "Map the path of self-harm",
+          "p": 212,
+          "steps": [
+            "Map the client's path soon after an episode of self-harm.",
+            "Examine previous episodes to see what repeats.",
+            "Identify likely future triggers.",
+            "Record the specific intervention for each point on the path using the clinician worksheet on pages 215-217."
+          ]
+        },
+        {
+          "name": "Build investment in stopping self-harm",
+          "p": 212,
+          "steps": [
+            "Recognize that the client may view self-harm as their only way to relieve or show pain and may minimize the risks.",
+            "Use guided questioning to restructure beliefs about the consequences, including permanent scars, accidental serious harm and lost opportunities.",
+            "Help the client conclude that self-harm worsens what they hoped to fix and elicit their own wish to change."
+          ]
+        },
+        {
+          "name": "Restructure doubt beliefs and automatic thoughts",
+          "p": 213,
+          "steps": [
+            "Help the client recognize what tends to activate their doubt belief.",
+            "Evaluate the doubt belief and automatic thoughts using evidence against them.",
+            "Build the new, more positive self-view with supporting evidence.",
+            "Plan in advance what to do if a known trigger occurs."
+          ]
+        },
+        {
+          "name": "Behavioral alternatives to urges",
+          "p": 213,
+          "steps": [
+            "Teach relaxation and distraction techniques.",
+            "Add social alternatives, such as connecting with others or holding reminders of love or competence.",
+            "Temporarily allow harmless substitutes that simulate the effect of self-harm.",
+            "Gradually teach emotion regulation to reduce reactivity so problem solving becomes possible."
+          ]
+        },
+        {
+          "name": "Rebut permission-giving beliefs",
+          "p": 213,
+          "steps": [
+            "Identify the beliefs that give permission, such as having to act on an urge or self-harm being the only relief.",
+            "Present them as hypotheses to be tested.",
+            "Write rebuttals and have the client read them daily.",
+            "Use experiences of resisting an urge as evidence."
+          ]
+        },
+        {
+          "name": "Replace self-harm with adaptive coping",
+          "p": 213,
+          "steps": [
+            "List all alternative behaviors discussed in treatment.",
+            "Have the client practice them and track successes in resisting or delaying.",
+            "Note obstacles that arose and plan for them.",
+            "Identify consequences and deterrents, then record and review them regularly."
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Assuming the client sees self-harm as a problem. Many call it no big deal and need help seeing its costs first.",
+        "Trying to predict every trigger. The book stresses awareness plus restructuring of the doubt belief instead.",
+        "Treating the urge as an order. Clients should learn that an urge can be felt without acting on it."
+      ]
+    },
+    {
+      "id": "suicidality",
+      "title": "Suicidality: assessment and intervention, including the safety planning intervention",
+      "pages": "218-228",
+      "summary": "Frames hopelessness as a central driver of suicidality and states that the primary goal is the client's survival. Walks through risk assessment, the stepwise Safety Planning Intervention, reasons for living, coping cards, reframing suicidogenic beliefs, and the closing advice on reviewing a crisis.",
+      "model": "suicidality",
+      "sections": [
+        {
+          "h": "Hopelessness, risk and level of care",
+          "p": 218,
+          "points": [
+            "Hopelessness, a general set of negative expectations about self and future, is one of the strongest predictors of suicidality. When pain seems unending and unsolvable, suicide becomes the answer in the client's mind.",
+            "Risk is particularly high in personality disorders, especially borderline, as chronic pervasive problems raise vulnerability to depression and hopelessness.",
+            "Impulsivity and present orientation add risk because the person cannot weigh past or future consequences.",
+            "The primary goal with a suicidal client is to keep the client alive and ensure the client's survival.",
+            "Ways to achieve it include intensive outpatient therapy, medication or inpatient hospitalization. The chapter focuses on outpatient work, but that is not always the preferred route.",
+            "The treating clinician decides the level of care case by case, based on the client's best interest."
+          ]
+        },
+        {
+          "h": "Suicide risk assessment",
+          "p": 218,
+          "points": [
+            "The first level of intervention is a thorough suicide risk assessment, done before the other steps below.",
+            "Risk factors include hopelessness, family history of mental illness or suicide, drug and alcohol abuse, access to firearms, physical illness and loss of a parent or significant figure in childhood.",
+            "Risk is also higher in clients who are male, over 45, living alone, separated, divorced or widowed, unemployed or retired, or who have attempted before.",
+            "Tools named include the Scale for Suicide Ideation, the Columbia Suicide Severity Rating Scale and the SAFE-T plan.",
+            "Because of the link to hopelessness, the Beck Hopelessness Scale can specifically measure perceived hopelessness (feelings about the future, loss of motivation and expectations) and is described as a sensitive indicator of suicide potential."
+          ]
+        },
+        {
+          "h": "Safety Planning Intervention: purpose and warning signs",
+          "p": 218,
+          "points": [
+            "Develop a safety plan collaboratively in early treatment, with escalating steps for the urge to self-harm or an acute suicide crisis.",
+            "The Safety Planning Intervention (Stanley and Brown) is a tool to stop or de-escalate a crisis or get a client through the moment, and is cited as a best practice by suicide prevention organizations.",
+            "Step 1 is identifying the client's own warning signs: thoughts, images, mood and behaviors that signal risk. They give a chance to act early and reduce hopelessness.",
+            "After a crisis passes, use it to find warning signs not previously recognized.",
+            "Listed examples include vague comments about not being around, giving away possessions, feeling trapped, more substance use, withdrawing, farewell notes, arranging affairs, canceling sessions and self-doubt labels.",
+            "One client is at risk when exhausted, calling himself failure, staying in bed and declining invitations. His step 1 response is behavioral activation: act before motivation, get dressed, arrange lunch with his sister."
+          ]
+        },
+        {
+          "h": "Steps 2 to 5: internal coping, people and places, help, professionals",
+          "p": 219,
+          "points": [
+            "Step 2 is a list of internal coping strategies used alone to distract until the urge subsides. Distraction makes suicidal thinking harder and is described as the most effective way to head off a crisis.",
+            "Examples include a hot shower, exercise, walking, music, pets, puzzles, reading, yoga and cooking. Forecast and remove obstacles to using them.",
+            "Coping alone also builds accomplishment, pleasure, self-efficacy and control. The aim is for clients to be their own therapist first.",
+            "Step 3 lists people or social settings that give distraction (a gym, place of worship, supermarket, mall). Step 4 lists people to ask for help. Include contact details for easy access during a crisis.",
+            "Step 5 lists professionals and agencies, including the therapist, local emergency departments and national suicide prevention services, with addresses and contact information."
+          ]
+        },
+        {
+          "h": "Step 6 and optional step 7: safe environment and reasons for living",
+          "p": 220,
+          "points": [
+            "Step 6 makes the environment safe by reducing access to lethal means.",
+            "Ask what method the client would consider in a crisis and ask specifically about firearm access.",
+            "Advise removing or restricting access, or work out how a responsible person can limit or secure the means. Family or roommates can remove or lock up dangerous items.",
+            "Record the arrangement on the safety plan. The template adds an optional step 7 listing reasons for living (page 222)."
+          ]
+        },
+        {
+          "h": "Reasons for living and coping cards",
+          "p": 223,
+          "points": [
+            "After the acute-phase plan, address the hopelessness directly. Having clients list reasons for living is one strategy that increases hope.",
+            "For clients who have attempted suicide, this can be hard because they often enter treatment not wanting to live. Respect their inner experience while building willingness to work on being alive.",
+            "Many will acknowledge they may want to want to live, which is a solid starting point.",
+            "Review all life spheres (social, occupational, personal, academic, romantic) for people, places and things that matter, since reasons may not be visible in distress.",
+            "Coping cards support the wish to live by acknowledging distress, noting it is temporary, reminding of resources, specifying action and saying what they would tell a loved one in their position."
+          ]
+        },
+        {
+          "h": "Reframing suicidogenic beliefs",
+          "p": 225,
+          "points": [
+            "Clients also have reasons to die, but these are often distortions because depression biases thinking, so address them by modifying the reasons for dying and the thinking errors behind them.",
+            "Hopelessness may attach to specific automatic thoughts such as never passing an exam, or to broader beliefs such as that life will not improve.",
+            "Validate the distress without validating the distorted belief. Express understanding of how hard things have been, but resist validating the hopelessness.",
+            "Reframe the thinking error instead of accepting it. Death is an escape, not a solution, and working toward solutions is the better alternative.",
+            "Sample reframes cover beliefs about no one caring, nothing to look forward to, being a burden, things never improving, deserving to die and wanting to teach others a lesson."
+          ]
+        },
+        {
+          "h": "Closing guidance after a crisis",
+          "p": 228,
+          "points": [
+            "A clear conceptualization makes it easier to connect with clients, feel compassion and see a path to recovery.",
+            "After a suicide crisis, review all the factors that contributed to the hopelessness and to the suicidal action.",
+            "Discuss cognitive and behavioral tools to reduce future crises, but do not lose sight of life-enhancing goals.",
+            "Increase social connection, push clients to reach out and accept invitations, and help them find pleasure through new experiences and meaningful activity."
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "name": "Suicide risk assessment",
+          "p": 218,
+          "steps": [
+            "Conduct a thorough assessment as the first level of intervention.",
+            "Review risk factors including hopelessness, family history, substance use, firearm access, physical illness and childhood loss.",
+            "Note demographic and situational factors: male, over 45, living alone, relationship loss, unemployed or retired, prior attempt.",
+            "Use a structured tool such as the Scale for Suicide Ideation, Columbia scale or SAFE-T.",
+            "Assess hopelessness specifically with the Beck Hopelessness Scale."
+          ]
+        },
+        {
+          "name": "Safety Planning Intervention",
+          "p": 218,
+          "steps": [
+            "Build the plan collaboratively in early treatment.",
+            "Step 1: list the client's warning signs and plan to act on them, for example with behavioral activation.",
+            "Step 2: list internal coping strategies done alone and forecast obstacles.",
+            "Step 3: list people and social settings that provide distraction.",
+            "Step 4: list people the client can ask for help, with phone numbers.",
+            "Step 5: list professionals and agencies, including the therapist and local emergency services.",
+            "Step 6: make the environment safe by asking about method and firearm access and arranging restriction or removal.",
+            "Step 7 (optional): list reasons for living."
+          ]
+        },
+        {
+          "name": "Identify reasons for living",
+          "p": 223,
+          "steps": [
+            "Do this after the safety plan, in order to address hopelessness.",
+            "Respect the client's current experience, even if they do not want to live.",
+            "Build willingness to want to want to live.",
+            "Explore all life spheres for people, places and things that matter and compile a list, using the worksheet on page 224."
+          ]
+        },
+        {
+          "name": "Coping cards for suicidal thoughts",
+          "p": 225,
+          "steps": [
+            "Write statements that accept the distress and note that it is temporary.",
+            "Remind the client of internal and external resources.",
+            "State a constructive action to take.",
+            "Include what they would say to a friend in their position.",
+            "Have the client use the cards during distressing moments."
+          ]
+        },
+        {
+          "name": "Reframe suicidogenic beliefs",
+          "p": 225,
+          "steps": [
+            "Elicit the client's reasons for dying.",
+            "Validate the distress but not the distorted belief or hopelessness.",
+            "Identify the thinking error behind each reason.",
+            "Reframe it to a more accurate alternative, using the worksheet on page 227.",
+            "Keep the focus on solutions rather than escape."
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Validating the hopelessness. Validate the pain and distress but not the belief that dying is the answer.",
+        "Assuming outpatient treatment is right for every client. The level of care is decided case by case.",
+        "Leaving out contact details on the safety plan, or skipping obstacles to using coping strategies.",
+        "Forgetting to ask about firearms and other means.",
+        "After the crisis, concentrating only on crisis tools and losing sight of life-enhancing goals."
+      ]
+    }
+  ],
+  "walkthroughs": [
+    {
+      "id": "ch9-kali",
+      "title": "Kali: the path to cutting",
+      "p": 212,
+      "case": "A high school senior living with her father after her mother's death has self-harm urges and has asked him to spend more evenings at home.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "On the first Friday after her father promised to be home more, Kali arrives at the agreed time to an empty house."
+        },
+        {
+          "stage": "Doubt belief",
+          "what": "The empty house activates the belief that she is unloved and helpless."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "She thinks her situation is horrible, her father should have been there, only her dead mother cared, and everyone abandoned her."
+        },
+        {
+          "stage": "Reaction",
+          "what": "She feels frustrated, angry, helpless and distressed, and the urge to cut increases."
+        },
+        {
+          "stage": "Permission-giving belief",
+          "what": "She tells herself that if she feels the urge she has to act on it, and she cuts herself with a knife."
+        },
+        {
+          "stage": "Outcome",
+          "what": "She feels brief relief, then worse, and ends up admitted to a psychiatric ward."
+        },
+        {
+          "stage": "Intervention",
+          "what": "Therapy uses guided questioning so she sees cutting produced the opposite of what she wanted, and she says it was a bad choice she wants to change."
+        },
+        {
+          "stage": "New conclusion",
+          "what": "She collects data that her father cares but is caught up in grief and that her friends care. She tests her beliefs about urges by resisting them at school, and replaces cutting with contacting friends and reading coping cards."
+        },
+        {
+          "stage": "Deterrent",
+          "what": "Her wish to avoid the psychiatric unit and keep her friendships is recorded and reviewed regularly."
+        }
+      ],
+      "lesson": "Each step on the self-harm path is a point of intervention. Combine restructuring the doubt belief and thoughts, rebutting permission-giving beliefs, behavioral alternatives and reviewed consequences."
+    },
+    {
+      "id": "ch9-jansen",
+      "title": "Jansen: the card room",
+      "p": 209,
+      "case": "A man with narcissistic personality disorder returns to his country club after months away and wants friendship and popularity.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "He enters the card room and nobody stops the game to greet him or ask how he is."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "He thinks he is not special, nobody cares, and that if he were special they would make a fuss."
+        },
+        {
+          "stage": "Doubt label",
+          "what": "The thoughts conclude that he is not important and not good enough for them, and he tells himself he does not need them."
+        },
+        {
+          "stage": "Reaction",
+          "what": "He plans to never speak to them again and verbally lashes out."
+        },
+        {
+          "stage": "Consequence",
+          "what": "Isolating himself produces the opposite of the connection he wants and strengthens his belief that he is not important."
+        },
+        {
+          "stage": "Intervention",
+          "what": "Cognitive restructuring shows him that it is not always about him and that people not giving him what he wants does not mean they do not care."
+        },
+        {
+          "stage": "New conclusion",
+          "what": "He accepts that being the most important person to everyone is impossible, considers others' perspectives and remembers past times friends included him."
+        },
+        {
+          "stage": "Outcome",
+          "what": "He keeps his long-term aim in mind, stays calm rather than lashing out, and can sustain friendships."
+        }
+      ],
+      "lesson": "Biased conclusions lead to compensatory actions that defeat the client's own goal. Restructure the thought and teach a more effective behavior."
+    },
+    {
+      "id": "ch9-harper",
+      "title": "Harper: schoolwork above everything",
+      "p": 209,
+      "case": "A high-achieving student with obsessive-compulsive personality sacrifices social life and activities for schoolwork and feels isolated and anxious.",
+      "steps": [
+        {
+          "stage": "Problem",
+          "what": "Harper has top grades and test scores but gives up activities and friends to make schoolwork the sole priority."
+        },
+        {
+          "stage": "Doubt belief",
+          "what": "She believes that anything less than total devotion to schoolwork would make her irresponsible and lazy."
+        },
+        {
+          "stage": "Reaction",
+          "what": "She feels isolated from friends and anxious about the future, though she wants a more well-rounded life."
+        },
+        {
+          "stage": "Intervention",
+          "what": "She monitors activities and mood on an activity schedule and finds her mood is highest with friends and lowest doing schoolwork."
+        },
+        {
+          "stage": "Intervention",
+          "what": "Interoceptive exposure shows her that anxiety about leaving work behind is worse than leaving it, and that symptoms like sweating and a pounding heart are harmless."
+        },
+        {
+          "stage": "Plan",
+          "what": "She plans one hour of fun time daily and limits unnecessary studying, giving herself permission to take time off because she is exceptionally responsible and prepared."
+        },
+        {
+          "stage": "Homework",
+          "what": "She practices talking back to give-up thoughts such as 'I'll finish everything first, then play' with go-to thoughts such as 'It's never going to happen if I don't play now.'"
+        },
+        {
+          "stage": "Outcome",
+          "what": "The goal is to add spontaneity, impulsivity and flexibility while keeping her thoroughness and control."
+        }
+      ],
+      "lesson": "Some compensatory strategies are reasonable but rigid. The aim is to add underdeveloped strategies, not eliminate the strengths."
+    },
+    {
+      "id": "ch9-harlow",
+      "title": "Harlow: reviewing childhood evidence",
+      "p": 197,
+      "case": "A client believes she is bad because of how her father treated her, and is helped to review her history from another angle.",
+      "steps": [
+        {
+          "stage": "History",
+          "what": "Her father yelled at her, insulted her and abused her but never mistreated her younger sister, and her mother never took her side."
+        },
+        {
+          "stage": "History",
+          "what": "She was bullied at school and had few friends."
+        },
+        {
+          "stage": "Doubt label",
+          "what": "She concluded she was bad."
+        },
+        {
+          "stage": "Contradicting data",
+          "what": "She was a good student, took excellent care of her baby sister, was liked by teachers and did much of the housework."
+        },
+        {
+          "stage": "Alternative explanation",
+          "what": "Review showed her father's behavior reflected his drinking and violence, her mother was disabled by anxiety and acting out of self-preservation, and her sister was spared because he did not notice her."
+        },
+        {
+          "stage": "Alternative explanation",
+          "what": "Peers teased her partly because she turned them away, afraid to let anyone near her home because of her father's wrath."
+        },
+        {
+          "stage": "New conclusion",
+          "what": "She saw that the data showed she was and is an exceptionally good and responsible person."
+        },
+        {
+          "stage": "Outcome",
+          "what": "Her excessive responsibility had developed into symptoms consistent with obsessive-compulsive personality disorder."
+        }
+      ],
+      "lesson": "Beliefs about the self come from the interpretation of history. Review evidence supporting and contradicting the doubt, then find alternative explanations, to reach a more accurate conclusion."
+    },
+    {
+      "id": "ch9-ali",
+      "title": "Ali: cost-benefit analysis of changing a doubt label",
+      "p": 189,
+      "case": "A woman with avoidant personality disorder fears being hurt and rejected and believes she does not matter.",
+      "steps": [
+        {
+          "stage": "Doubt label",
+          "what": "Ali believes she does not matter."
+        },
+        {
+          "stage": "Reaction",
+          "what": "The belief fuels fear and avoidance of social situations where she might be judged, and she feels low and lonely."
+        },
+        {
+          "stage": "Problem",
+          "what": "She is unwilling to put herself out there. Behavior will not change unless she is first willing to work on the belief."
+        },
+        {
+          "stage": "Clinician question",
+          "what": "The clinician has her list advantages and disadvantages of changing the label, and of keeping it."
+        },
+        {
+          "stage": "Analysis",
+          "what": "Advantages of changing include going after what she wants, boosting self-esteem and having the courage to say no. Disadvantages include feeling anxious and perhaps upsetting someone."
+        },
+        {
+          "stage": "Analysis",
+          "what": "Keeping the label means avoiding anxiety and others' anger, but never getting needs met and living in fear of rejection."
+        },
+        {
+          "stage": "Reframe",
+          "what": "Anxiety will be temporary, probably no one will be mad and if they are it matters little, and she does not need excuses to avoid caring for herself."
+        },
+        {
+          "stage": "Outcome",
+          "what": "Her conclusion is that although change may be uncomfortable, the benefits make it worth it in the long run."
+        }
+      ],
+      "lesson": "Motivation to change a doubt label can be built by weighing costs and benefits and reframing the exaggerated disadvantages of change."
+    }
+  ],
+  "checklist": [
+    {
+      "skill": "I can state the core belief, typical assumption and compensatory behavior for each of the ten personality disorders in their clusters.",
+      "p": 186,
+      "link": "#/models"
+    },
+    {
+      "skill": "I can distinguish dependent from histrionic and histrionic from narcissistic or borderline presentations using beliefs and coping style.",
+      "p": 187,
+      "link": "#/compare"
+    },
+    {
+      "skill": "I can set a prioritized goal with a personality disorder client, treat acute comorbid symptoms first, and place the doubt label on the problem list.",
+      "p": 188,
+      "link": "#/concept"
+    },
+    {
+      "skill": "I can run a cost-benefit analysis of changing a doubt label and reframe the exaggerated disadvantages.",
+      "p": 189,
+      "link": "#/worksheet/continuum"
+    },
+    {
+      "skill": "I can build a confident self-view using current evidence, continuum thinking, brain versus gut, historical review and confidence logs.",
+      "p": 193,
+      "link": "#/worksheet/continuum"
+    },
+    {
+      "skill": "I can identify a client's overdeveloped and underdeveloped strategies and choose behavioral interventions such as activity scheduling and exposure.",
+      "p": 209,
+      "link": "#/worksheet/activity"
+    },
+    {
+      "skill": "I can map a client's path to self-harm and name an intervention at each point, including rebuttals to permission-giving beliefs.",
+      "p": 213,
+      "link": "#/models"
+    },
+    {
+      "skill": "I can complete a suicide risk assessment and build a collaborative safety plan with all of its steps, including means safety, and reframe suicidogenic beliefs.",
+      "p": 218,
+      "link": "#/safety-plan"
+    }
+  ],
+  "cards": [
+    {
+      "q": "Rob's dependent personality developed from which combination of factors?",
+      "a": "A biologically sensitive temperament with a need to stay connected, in a family of autonomous members who did not share his needs and expected independence.",
+      "p": 187
+    },
+    {
+      "q": "What compensatory strategies did Rob use?",
+      "a": "He went along passively with others and tried to get needs met indirectly, for example by being late or unprepared, because he assumed asking outright would bring rejection.",
+      "p": 187
+    },
+    {
+      "q": "What example shows empathic confrontation with an avoidant client?",
+      "a": "After a year of therapy he still calls himself worthless, so the therapist restates all collected data and directly points out that his view does not fit the facts.",
+      "p": 188
+    },
+    {
+      "q": "What example does the book give of focusing a narcissistic client's goals?",
+      "a": "A client with divorce, custody, job probation, money and housing problems; agreeing that keeping his job comes first focuses sessions on his anger and aggression.",
+      "p": 188
+    },
+    {
+      "q": "Why link a top-priority goal to other concerns for a borderline client afraid of abandonment?",
+      "a": "Change in one area may not be possible without the others, but linking them still leaves each session with a clearly defined focus.",
+      "p": 188
+    },
+    {
+      "q": "In Ali's cost-benefit analysis, what was the reframe of the concern that someone might be mad?",
+      "a": "Most likely no one will be mad, and if they are, it matters little.",
+      "p": 190
+    },
+    {
+      "q": "What are the steps after a client lists the disadvantages of changing a doubt label?",
+      "a": "Examine and reframe each disadvantage through guided questioning, then write an overall conclusion about the importance of change.",
+      "p": 190
+    },
+    {
+      "q": "How was Deja's evidence for her old belief that she was bad handled?",
+      "a": "Each item was reread with a new perspective, for example that wanting to work or making a mistake does not make her bad, only human.",
+      "p": 193
+    },
+    {
+      "q": "What did Jen's homework include?",
+      "a": "Reminding herself she is competent but not perfect, accepting she can be cranky and still competent, and managing stress by accepting some childcare help, cutting work hours and attending therapy.",
+      "p": 195
+    },
+    {
+      "q": "In the brain versus gut exercise, how does it end?",
+      "a": "The brain concludes that the unreliable emotional gut is saying the client is a failure, and that the evidence contradicts it.",
+      "p": 196
+    },
+    {
+      "q": "How did Harlow's review change her conclusion that she was bad?",
+      "a": "Her father's abuse reflected his drinking and violence, her mother's inaction reflected disabling anxiety, and she kept peers away out of fear. She concluded she was exceptionally good and responsible.",
+      "p": 197
+    },
+    {
+      "q": "What must the clinician do before using imagery to restructure a doubt belief?",
+      "a": "First examine and reframe the evidence for the belief verbally, so the client is prepared to see the more accurate conclusion when facing the image.",
+      "p": 200
+    },
+    {
+      "q": "How did the avoidant client's log on being a desirable package begin?",
+      "a": "Therapist and client first listed descriptive terms for desirability, she saw she met them, and then she logged daily supporting evidence as homework.",
+      "p": 203
+    },
+    {
+      "q": "Give three ways clients can use confidence-building cards.",
+      "a": "Post them on the bathroom mirror, keep them in a wallet, use them as a screen saver or phone note, text or voicemail them to oneself, or place them in drawers around the home.",
+      "p": 206
+    },
+    {
+      "q": "What happens when a failing strategy does not work, according to the book?",
+      "a": "Clients with personality disorders tend to keep it or increase its intensity or frequency, believing results will follow, because they have few alternative strategies.",
+      "p": 208
+    },
+    {
+      "q": "What did the activity schedule show Harper?",
+      "a": "Her mood was highest while socializing with friends and lowest while doing schoolwork.",
+      "p": 209
+    },
+    {
+      "q": "Name two give-up thoughts and go-to thoughts used with Harper.",
+      "a": "Give-up: 'I cannot afford to take time off.' Go-to: that she can take time off because she is more than prepared.",
+      "p": 209
+    },
+    {
+      "q": "What strategies are overdeveloped and underdeveloped in dependent personality disorder?",
+      "a": "Overdeveloped: help-seeking, clinging and over-reliance on others. Underdeveloped: autonomy, self-sufficiency and mobility.",
+      "p": 210
+    },
+    {
+      "q": "What distinguishes a reasonable strategy from a toxic action?",
+      "a": "A reasonable strategy is simply not working at the moment, as with Harper. A toxic action will never work or carries a significant cost, such as attacking others or substance self-medication.",
+      "p": 211
+    },
+    {
+      "q": "How can a trigger activate different beliefs after a breakup?",
+      "a": "It may be read as proof of being unlovable or defective, or as abandonment that activates helplessness and inability to survive alone.",
+      "p": 211
+    },
+    {
+      "q": "What substitute behaviors does the book allow temporarily for self-cutting?",
+      "a": "Harmless alternatives that simulate what self-harm provides, such as cracking raw eggs on the body or writing on the skin with a thick red marker.",
+      "p": 213
+    },
+    {
+      "q": "What deterrents were recorded for Kali?",
+      "a": "Her motivation to avoid returning to a psychiatric unit and her investment in her friendships.",
+      "p": 214
+    },
+    {
+      "q": "What is the step 1 warning-sign example client doing when at risk, and what is his response?",
+      "a": "He feels exhausted, calls himself failure, stays in bed and declines invitations. He uses behavioral activation, acting before feeling motivated, and tells himself the label is depression talking.",
+      "p": 219
+    },
+    {
+      "q": "What did the book say about distraction in the safety plan?",
+      "a": "Distraction makes it harder to think about suicide and is described as the most effective way to circumvent a crisis.",
+      "p": 219
+    },
+    {
+      "q": "How do you handle a client who has attempted suicide when listing reasons for living?",
+      "a": "Give credence to their inner experience while building willingness to be alive. Most can agree they may want to want to live, which is a starting point.",
+      "p": 223
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In the book's example, which feature of Rob's background best explains why his parents' treatment worsened his self-doubt?",
+      "opts": [
+        "His parents were overprotective and prevented independence",
+        "They treated him like his autonomous siblings despite his sensitivities, so he decided he was not worth caring for",
+        "He was rejected by peers in childcare",
+        "His siblings bullied him at home"
+      ],
+      "a": 1,
+      "why": "Rob's parents gave him the same independence as his siblings, he struggled, was seen as the challenging one and concluded no one tried to take care of his needs.",
+      "p": 187
+    },
+    {
+      "q": "A client whose therapy has run a year still says he is worthless despite abundant contrary data. What does the book suggest?",
+      "opts": [
+        "Return to the beginning and gather evidence again with Socratic questions",
+        "Reiterate the collected data and directly point out that his self-view does not fit the facts",
+        "Stop work on beliefs and focus only on behavior",
+        "Refer him because he is not responding"
+      ],
+      "a": 1,
+      "why": "This is empathic confrontation, used after trust is established to stretch the client's thinking rather than repeat the evidence exercise.",
+      "p": 188
+    },
+    {
+      "q": "A borderline client's goal is overcoming fear of abandonment. What does the book say the therapist can do next?",
+      "opts": [
+        "Drop other concerns until the fear is resolved",
+        "Link the goal to related concerns such as whether staying in the relationship makes sense, so each session keeps a clear focus",
+        "Move straight to imagery rescripting",
+        "Ask the client to wait before choosing a goal"
+      ],
+      "a": 1,
+      "why": "The goal is linked to other areas such as evaluating the relationship and building a more reasonable self-view, giving each session a defined focus.",
+      "p": 188
+    },
+    {
+      "q": "After Ali lists the disadvantages of changing her doubt label, what is the next step?",
+      "opts": [
+        "Discard the list because avoidance is the problem",
+        "Examine and reframe the disadvantages and draw an overall conclusion about change",
+        "Begin graded social exposure immediately",
+        "Ask her to commit to a behavioral contract"
+      ],
+      "a": 1,
+      "why": "The disadvantages of change are often imaginary or exaggerated, so they are reframed, and an overall conclusion solidifies commitment.",
+      "p": 190
+    },
+    {
+      "q": "Jen believes she is an incompetent mother. Which step helps her accept occasional slips?",
+      "opts": [
+        "Work with her to accept she is not perfect and can still be competent, using continuum statements",
+        "Confront her with her childhood",
+        "Help her avoid childcare tasks",
+        "Challenge her to prove competence daily"
+      ],
+      "a": 0,
+      "why": "The therapist helped Jen accept imperfection as compatible with competence and gave her a coping card to keep her from deciding she is incompetent whenever she is irritable.",
+      "p": 195
+    },
+    {
+      "q": "Why does the book have the client voice both the brain and the gut?",
+      "opts": [
+        "To let the gut win so feelings are validated",
+        "To rehearse answering emotional objections with evidence so the rational brain takes charge",
+        "To show the therapist which side is true",
+        "To replace the confidence log"
+      ],
+      "a": 1,
+      "why": "Clients know the new belief intellectually but it does not feel true, so they practice talking back to the gut with the rational brain.",
+      "p": 196
+    },
+    {
+      "q": "Which is the correct way to end an imagery rescripting exercise?",
+      "opts": [
+        "Stop at the most distressing moment to preserve emotion",
+        "Finish the whole memory to a resolution so the client learns they are no longer in harm's way",
+        "Ask the client to open their eyes once the helper figure appears",
+        "Move to a different memory immediately"
+      ],
+      "a": 1,
+      "why": "The exercise must come to resolution, because fully processing the image lets clients see their distortions and reinforces the new belief.",
+      "p": 200
+    },
+    {
+      "q": "What is the message the book gives about stretching the comfort zone?",
+      "opts": [
+        "Success depends on reaching the goal",
+        "Goal direction matters more than goal attainment, since effort and goal-directed action make success more likely",
+        "Only avoidant clients should stretch",
+        "Stretching should wait until all beliefs are changed"
+      ],
+      "a": 1,
+      "why": "Outcomes can be affected by factors the client cannot control, so effort and goal-directed action are what to reward.",
+      "p": 208
+    },
+    {
+      "q": "In Jansen's case, what made his behavior self-defeating?",
+      "opts": [
+        "His lashing out and isolating himself produced the opposite of the friendships he wanted and fed his belief that he was unimportant",
+        "He agreed to every request from others",
+        "He avoided the club completely",
+        "He reassured himself too often"
+      ],
+      "a": 0,
+      "why": "His biased conclusions led him to push everyone away, which confirmed his core belief.",
+      "p": 209
+    },
+    {
+      "q": "In the self-harm model, which belief does the book call a permission-giving belief?",
+      "opts": [
+        "I am unloved",
+        "My father should have been home",
+        "Cutting is the only way to deal with being upset",
+        "My friends were upset with me"
+      ],
+      "a": 2,
+      "why": "Permission-giving beliefs rationalize the behavior, such as the idea that self-harm is the only way to cope or will make a partner stay.",
+      "p": 212
+    },
+    {
+      "q": "Why did the book note that it is not enough to prevent self-harm by predicting every trigger?",
+      "opts": [
+        "Triggers are always internal",
+        "It is unrealistic to predict all triggers, so build awareness and restructure the doubt beliefs and automatic thoughts directly",
+        "Triggers do not matter in personality disorders",
+        "Clients should avoid all triggers permanently"
+      ],
+      "a": 1,
+      "why": "Kali could not have predicted the empty house, so the key is awareness of what activates doubt and direct restructuring.",
+      "p": 213
+    },
+    {
+      "q": "Which of these is step 5 of the Safety Planning Intervention?",
+      "opts": [
+        "Listing people and settings that provide distraction",
+        "Listing professionals and agencies to contact in a crisis, including local emergency services",
+        "Making the environment safe",
+        "Listing reasons for living"
+      ],
+      "a": 1,
+      "why": "Step 5 lists professional resources with contact information. Step 3 is distraction, step 6 is environment safety and step 7 (optional) is reasons for living.",
+      "p": 219
+    }
+  ]
+}

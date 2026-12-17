@@ -1,0 +1,279 @@
+{
+  "ch": 7,
+  "subs": [],
+  "walkthroughs": [
+    {
+      "id": "ch7-alex",
+      "title": "Alex: the stolen parking spot",
+      "p": 151,
+      "case": "Alex is hurrying home to cook for her family and stops at a grocery store. Another woman takes the parking spot she was waiting for, and Alex berates her twice.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "Alex sees a spot right in front of the store, but another woman pulls into it before Alex can."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "She yells that the woman shouldn't have stolen the spot and is an awful person, then later in the store that the woman did it on purpose to take advantage of her."
+        },
+        {
+          "stage": "Reaction",
+          "what": "She becomes enraged, verbally berates the woman from her car window, and attacks her again when they meet in the store."
+        },
+        {
+          "stage": "Thinking errors",
+          "what": "The book labels the thinking as a lens of demands (she shouldn't have), jumping to conclusions (she did it on purpose) and labeling (she is awful)."
+        },
+        {
+          "stage": "Meaning",
+          "what": "Her thoughts tie to the assumption that people take advantage of her, which activates the underlying belief that she is powerless."
+        },
+        {
+          "stage": "Intervention",
+          "what": "The therapist helps Alex evaluate the automatic thoughts, gather data for and against them, and consider alternatives, such as the woman not knowing Alex was waiting. Alex also steps into the other woman's shoes."
+        },
+        {
+          "stage": "New conclusion",
+          "what": "Even if the spot was taken on purpose, Alex could not control it, and it was not necessarily aimed at her personally."
+        },
+        {
+          "stage": "Outcome",
+          "what": "The goal is acceptance that no one controls everything in the environment, while we manage our own response and learn to say so what."
+        }
+      ],
+      "lesson": "Anger rests on the belief that someone violated a demand. Evaluating the meaning, taking the other person's view and accepting powerlessness over others reduces the anger."
+    },
+    {
+      "id": "ch7-will",
+      "title": "Will: diverting anger while cleaning",
+      "p": 166,
+      "case": "Will is cleaning his friend John's house when another friend arrives to use the computer. The chapter maps every tool onto this one situation.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "While Will is cleaning, another friend shows up to use the computer."
+        },
+        {
+          "stage": "Demand",
+          "what": "Will thinks the friend should know not to come in while he cleans, should have seen his car, and should be more considerate."
+        },
+        {
+          "stage": "Ascribed meaning",
+          "what": "He reads it as audacity, as proof that his time does not matter and that the friend thinks the world revolves around him."
+        },
+        {
+          "stage": "Urge",
+          "what": "Will feels the urge to strike out and tell the friend to leave right now."
+        },
+        {
+          "stage": "Reframe",
+          "what": "He reminds himself that he does not control the rest of the world and that the friend does not know Will's rule, so he cannot be breaking it knowingly."
+        },
+        {
+          "stage": "New meaning",
+          "what": "He sees the friend as a nervous man driven by anxiety who is trying to manage agitation, not trying to inconvenience Will."
+        },
+        {
+          "stage": "Cost-benefit analysis",
+          "what": "Will lists the pros of lashing out (the friend would probably leave) and the cons (guilt, John upset and never letting him clean again) and concludes it is not in his interest."
+        },
+        {
+          "stage": "Manage arousal",
+          "what": "He notices his anger has reached 9, goes to another room and breathes deeply until it drops to a manageable level."
+        },
+        {
+          "stage": "Outcome",
+          "what": "He lets the friend use the computer and finishes cleaning afterward. His anger subsides, he feels good about his restraint and he sees that he is in control, not powerless."
+        }
+      ],
+      "lesson": "Demand, meaning, cost-benefit analysis and arousal management work together to redirect the path of anger toward an appropriate action."
+    },
+    {
+      "id": "ch7-executive",
+      "title": "The business executive: anger at herself",
+      "p": 167,
+      "case": "A business executive is angry at herself because her sales numbers are lower than she thinks they should be.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "Her sales numbers fall short of what she believed they should be."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "She thinks she should be able to do better and should be more organized, efficient and successful."
+        },
+        {
+          "stage": "Doubt label",
+          "what": "The meaning behind the unmet expectation is her doubt label: I am a failure, I am lazy."
+        },
+        {
+          "stage": "Reaction",
+          "what": "She second-guesses herself and questions whether she can succeed, and her stress, anger, frustration and depression escalate."
+        },
+        {
+          "stage": "Intervention",
+          "what": "Work includes examining other plausible reasons for the numbers: the business is tough, building a client list takes time, and she is still new."
+        },
+        {
+          "stage": "Evidence",
+          "what": "She is steadily adding clients, her boss is pleased, she works long hours and has the intelligence and experience for the job."
+        },
+        {
+          "stage": "New conclusion",
+          "what": "A lazy person would not show up, call or email, and a failure would not try or gain clients, so she is neither lazy nor a failure."
+        },
+        {
+          "stage": "Homework",
+          "what": "She is given the Beating the Self-Doubt card and the worksheet for collecting specific positive actions and what they mean about her."
+        }
+      ],
+      "lesson": "Self-imposed shoulds can activate self-doubt and anger at oneself. Evidence of effort and strengths counters the doubt label and shows the demand was unreasonable."
+    }
+  ],
+  "checklist": [
+    {
+      "skill": "I can spot should, must, ought to and have to statements and rewrite each as a preference.",
+      "p": 153,
+      "link": "#/worksheet/thought"
+    },
+    {
+      "skill": "I can explain to a client why demanding that others behave a certain way assumes control they do not have.",
+      "p": 151,
+      "link": null
+    },
+    {
+      "skill": "I can ask what an unmet demand means to the client or about them to uncover hurt, fear and automatic thoughts.",
+      "p": 151,
+      "link": "#/socratic"
+    },
+    {
+      "skill": "I can use perspective taking and name thinking errors such as lens of demands, jumping to conclusions and labeling.",
+      "p": 152,
+      "link": "#/drill/errors"
+    },
+    {
+      "skill": "I can teach the 10-point emotional thermometer, the time-out at 8 or higher and relaxation or distraction options.",
+      "p": 160,
+      "link": "#/coping"
+    },
+    {
+      "skill": "I can distinguish passive, assertive, passive-aggressive and aggressive communication and teach the five assertive steps.",
+      "p": 163,
+      "link": null
+    },
+    {
+      "skill": "I can run a cost-benefit analysis of lashing out that acknowledges real advantages while building a longer list of costs.",
+      "p": 164,
+      "link": "#/tools"
+    },
+    {
+      "skill": "I can treat anger at the self by finding the doubt label and having the client collect evidence of strengths.",
+      "p": 167,
+      "link": "#/concept"
+    }
+  ],
+  "cards": [
+    {
+      "q": "In the parking spot case, what did Alex do when she met the same woman again in the store?",
+      "a": "She attacked her again, accusing her of stealing the spot on purpose and of being one more person trying to take advantage of her.",
+      "p": 151
+    },
+    {
+      "q": "In Alex's case, what does the book say actually caused her distress?",
+      "a": "Her belief that the other woman stole her spot, which made her dwell on the perceived injustice and lash out.",
+      "p": 152
+    },
+    {
+      "q": "In the cashier sample on the Reframe the Expectation worksheet, what are the two better actions?",
+      "a": "Politely and assertively ask the cashier to speed things up, or wait patiently while recognizing you chose to shop on a tight schedule.",
+      "p": 154
+    },
+    {
+      "q": "What kind of reframe does the sample Anger Log reach about the husband's dirty clothes?",
+      "a": "He is not careless on purpose, he has always been messy, demanding change is pointless, and his many positive qualities outweigh the flaw.",
+      "p": 158
+    },
+    {
+      "q": "What two guided questions does the cost-benefit worksheet on anger suggest for questioning the data?",
+      "a": "Does the evidence suggest a new conclusion, and is there a bigger price to consider.",
+      "p": 165
+    },
+    {
+      "q": "What are the two categories of the cost-benefit worksheet for anger beyond lashing out?",
+      "a": "The advantages and disadvantages of using an alternative strategy, such as doing nothing or being assertive.",
+      "p": 165
+    },
+    {
+      "q": "What cons of lashing out did Will weigh in the diverting anger example?",
+      "a": "He would feel guilty, and John might be upset with him and ask him never to clean the house again.",
+      "p": 166
+    },
+    {
+      "q": "What evidence did the book use to show the executive was not lazy or a failure?",
+      "a": "She shows up, makes calls and sends emails, keeps adding clients, works long hours, and her boss is happy with her progress.",
+      "p": 167
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did Will realize about the friend who walked in while he was cleaning?",
+      "opts": [
+        "The friend was deliberately testing him",
+        "The friend did not know Will's rule and was an anxious man managing agitation",
+        "The friend needed to be told to leave immediately",
+        "The friend was punishing him for being late"
+      ],
+      "a": 1,
+      "why": "Will's new meaning was that the friend was driven by his anxiety and did not set out to inconvenience him or know about Will's rule.",
+      "p": 166
+    },
+    {
+      "q": "In Will's example, what did he do when his anger reached 9?",
+      "opts": [
+        "Told the friend to leave",
+        "Finished cleaning faster",
+        "Wrote an Anger Log at once",
+        "Went to another room and breathed deeply until it eased"
+      ],
+      "a": 3,
+      "why": "He recognized the escalation, took himself to another room and practiced deep breathing until the anger was manageable.",
+      "p": 166
+    },
+    {
+      "q": "Which is the doubt label under the executive's thought 'I should be able to do better'?",
+      "opts": [
+        "I am a failure, I am lazy",
+        "I am unlovable",
+        "I am powerless over others",
+        "I am too nervous"
+      ],
+      "a": 0,
+      "why": "The book says the meaning behind her unmet expectation is driven by the doubt label of being a failure and lazy.",
+      "p": 167
+    },
+    {
+      "q": "In the cost-benefit analysis of lashing out, which cost does the book list?",
+      "opts": [
+        "Reduced autonomic arousal",
+        "Reinforcing the negative opinions others already have of you",
+        "Improved credibility",
+        "Greater control over others"
+      ],
+      "a": 1,
+      "why": "The listed costs include saying things one regrets, arrest, ruined relationships, isolation, worse mood, and reinforcing others' negative opinions.",
+      "p": 164
+    },
+    {
+      "q": "A client who is passive-aggressive most resembles which example?",
+      "opts": [
+        "Someone who says nothing and hopes others guess their wishes",
+        "Someone who says they will do a task right away but has no intention of doing it",
+        "Someone who states facts and feelings calmly and asks for what they would like",
+        "Someone who demands that another person stop and do what they want"
+      ],
+      "a": 1,
+      "why": "Passive-aggressive communication complies on the surface while intending defiance, as in saying I'll get right on it and not doing so.",
+      "p": 162
+    }
+  ]
+}

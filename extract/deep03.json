@@ -1,0 +1,267 @@
+{
+  "ch": 3,
+  "subs": [],
+  "walkthroughs": [
+    {
+      "id": "ch3-problem-dialogue",
+      "title": "Defining a vague problem: the anxious client",
+      "p": 33,
+      "case": "A client lists anxiety, her husband, her kids and her self-esteem as problems. The book shows how questions turn the first of these into a specific problem.",
+      "steps": [
+        {
+          "stage": "Clinician question",
+          "what": "The therapist begins with the chief complaint question, asking what the client's chief complaint is."
+        },
+        {
+          "stage": "Vague problem",
+          "what": "The client says anxiety is her biggest problem. This names an area but not what makes it a problem."
+        },
+        {
+          "stage": "Clinician question",
+          "what": "The therapist asks how anxiety is a problem for her. She says it keeps her from doing things."
+        },
+        {
+          "stage": "Clarifying",
+          "what": "Asked what it keeps her from doing, she says she cannot go anywhere for fear of having horrible anxiety."
+        },
+        {
+          "stage": "Reflection",
+          "what": "The therapist sums up that anxiety stops her doing things she would like to do, and asks whether the feeling itself is a problem too."
+        },
+        {
+          "stage": "Avoidance",
+          "what": "She says yes, and she does everything she can to avoid those feelings."
+        },
+        {
+          "stage": "Worst fear",
+          "what": "Asked for her worst fear about the feelings, she says she will have a heart attack and die."
+        },
+        {
+          "stage": "Defined problem",
+          "what": "Anxiety is now understood as a fear of having a heart attack together with phobic avoidance."
+        }
+      ],
+      "lesson": "A problem list needs why each item is a problem, not just a topic. The remaining items, husband, kids and self-esteem, are clarified the same way by asking how each is a problem for her."
+    },
+    {
+      "id": "ch3-goals",
+      "title": "From problem list to personal goals",
+      "p": 34,
+      "case": "The same anxious client now needs a goal for each defined problem. The book shows goals that are specific, realistic and about the client rather than about changing other people.",
+      "steps": [
+        {
+          "stage": "Problem 1",
+          "what": "Anxiety, now understood as fear of a heart attack and avoidance. The therapist asks if she would like to face all the things she fears and has her list them."
+        },
+        {
+          "stage": "Goal 1",
+          "what": "Work with her to confront and challenge those fears gradually."
+        },
+        {
+          "stage": "Problem 2",
+          "what": "Her husband does not understand her and places demands on her. He may think she uses anxiety as an excuse."
+        },
+        {
+          "stage": "Goal 2",
+          "what": "Therapy cannot change him, so the goal is to reduce the effect of his demands on her, help her consider that he may think he is helping, teach her to assert herself and set limits, or seek couples counseling if discord continues."
+        },
+        {
+          "stage": "Problem 3",
+          "what": "Her kids: she limits their activities for fear of passing on her anxiety."
+        },
+        {
+          "stage": "Goal 3",
+          "what": "Find ways for the children to take part in activities whether or not she goes, aiming for her to join in, and give her coping tools so she does not pass on needless anxiety."
+        },
+        {
+          "stage": "Problem 4 and goal 4",
+          "what": "Self-esteem: she believes she fails at everything and questions every decision. The goal is to see herself more realistically positively, take credit for what she does, and build confidence through assertiveness and social skills."
+        }
+      ],
+      "lesson": "Goals follow from the problem list and are measurable, realistic and personal. Therapy cannot change other people, but it can change how the client responds and what she does."
+    },
+    {
+      "id": "ch3-agenda-cycle",
+      "title": "One session item from what to homework: can't get things done",
+      "p": 42,
+      "case": "A client puts an agenda item on the list that she cannot get things done. The book follows it through the middle, summary and homework of a session.",
+      "steps": [
+        {
+          "stage": "Agenda item",
+          "what": "The item is stated as a problem: she can't get things done."
+        },
+        {
+          "stage": "Define the what: thinking",
+          "what": "The thought getting in the way is that she will just do it later."
+        },
+        {
+          "stage": "Define the what: behavior",
+          "what": "The behavior is procrastination, such as watching TV and checking social media."
+        },
+        {
+          "stage": "Define the how: thinking",
+          "what": "Replace give-up thinking with go-to thinking."
+        },
+        {
+          "stage": "Define the how: behavior",
+          "what": "Set a goal, plan, resist distractions and follow the plan."
+        },
+        {
+          "stage": "Summary",
+          "what": "Asked for the takeaway, the client says her thoughts get in the way of acting, that goal-orienting thoughts push her to act, and that she feels better when she follows her plan."
+        },
+        {
+          "stage": "Homework",
+          "what": "She reviews her reasons to follow through, follows a plan of spending 5 to 7 p.m. each day on postponed tasks, and replaces give-up thoughts with go-to thoughts."
+        }
+      ],
+      "lesson": "Each agenda item has a cycle: identify the thinking and behavior driving it, choose skills for each, have the client state the takeaway, and tie the homework directly to the problem."
+    }
+  ],
+  "checklist": [
+    {
+      "skill": "I can ask how each item on a problem list is a problem, so that vague topics become specific difficulties.",
+      "p": 33,
+      "link": "#/socratic"
+    },
+    {
+      "skill": "I can engage a client who was sent to therapy by someone else by asking why that person thinks treatment is needed.",
+      "p": 34,
+      "link": null
+    },
+    {
+      "skill": "I can write treatment goals that are specific, measurable, realistic and personal, and avoid goals that depend on changing another person.",
+      "p": 34,
+      "link": null
+    },
+    {
+      "skill": "I can open a session with a mood check, medication and homework check-in and a collaborative problem-focused agenda that fits the time.",
+      "p": 37,
+      "link": "#/session"
+    },
+    {
+      "skill": "I can run the middle of a session by defining the what and the how for each agenda item.",
+      "p": 42,
+      "link": "#/session"
+    },
+    {
+      "skill": "I can elicit summaries based on content, in the client's own words, throughout and at the end of a session.",
+      "p": 43,
+      "link": null
+    },
+    {
+      "skill": "I can set tailored homework with a rationale, ask how likely the client is to do it, and respond to obstacles.",
+      "p": 44,
+      "link": "#/drill/flaws"
+    },
+    {
+      "skill": "I can rate a session on the CTRS items and know the competency threshold.",
+      "p": 48,
+      "link": "#/ctrs"
+    }
+  ],
+  "cards": [
+    {
+      "q": "How is the Mood Check worksheet set up?",
+      "a": "The therapist writes in the client's three main moods. The client rates each from 0 to 10 and describes what 0, 5 and 10 look like in their own life.",
+      "p": 37
+    },
+    {
+      "q": "For the agenda item 'Perceives criticism from Mom', what are the thinking and behavior and the matching skills?",
+      "a": "Thinking: my mom should just shut up, with fights, yelling and ignoring her wishes. Skills: replace the should statement with a preference statement, and practice assertiveness and compromise.",
+      "p": 42
+    },
+    {
+      "q": "Why must a summary focus on content, not process?",
+      "a": "Saying we talked about your husband does not show learning. The therapist asks what the client learned from talking about him.",
+      "p": 43
+    },
+    {
+      "q": "What does the book give as common causes when homework is not done?",
+      "a": "Real obstacles sometimes, but more often psychological difficulties, lack of buy-in, not understanding the assignment, or hopelessness.",
+      "p": 44
+    },
+    {
+      "q": "Why should dependent clients be given the rationale for homework?",
+      "a": "They seek approval and tend to comply blindly, gaining less from the work. Autonomous clients also choose better when they know the rationale.",
+      "p": 44
+    },
+    {
+      "q": "What can the therapist ask to prompt a client to start homework straight after the session?",
+      "a": "What were you planning to do when you leave here, and what might be the advantages of doing the assignment right now.",
+      "p": 44
+    },
+    {
+      "q": "What if a client gives positive feedback that the session was helpful?",
+      "a": "Ask what made it helpful. Positive feedback does not by itself show the client can cope or has less distress, so ask what they learned.",
+      "p": 45
+    },
+    {
+      "q": "How does the CTRS score items, and how many are there?",
+      "a": "There are 11 items, each rated 0 to 6, with descriptions for the even points. If between two descriptors, use the odd number in between.",
+      "p": 49
+    }
+  ],
+  "quiz": [
+    {
+      "q": "The anxious client's husband is fed up with her refusals. Which goal does the book give as appropriate?",
+      "opts": [
+        "Get him to stop making demands",
+        "Reduce the negative impact of his demands and help her consider his view and assert herself",
+        "Tell him he is wrong",
+        "Wait until he joins therapy"
+      ],
+      "a": 1,
+      "why": "Therapy goals are personal and cannot be about changing the husband, so the goal is her response, including assertiveness, alternative viewpoints and possibly couples counseling.",
+      "p": 35
+    },
+    {
+      "q": "For the agenda item 'Can't get things done', which pair does the book give for the how?",
+      "opts": [
+        "Challenge her husband and avoid distractions",
+        "Rate mood and start the homework later",
+        "Replace give-up thinking with go-to thinking, and set a goal and follow the plan",
+        "Practice assertiveness and compromise"
+      ],
+      "a": 2,
+      "why": "The how for this item pairs a cognitive skill (go-to thinking) with behavioral steps (goal, plan, resist distractions, follow it). Assertiveness and compromise belong to the Mom item.",
+      "p": 42
+    },
+    {
+      "q": "On the CTRS the therapist set a very good agenda but did not set priorities. How should it be scored?",
+      "opts": [
+        "4",
+        "6",
+        "5",
+        "3"
+      ],
+      "a": 2,
+      "why": "The directions say to use the intervening odd number when the therapist falls between two descriptors, and give this exact example as a 5.",
+      "p": 49
+    },
+    {
+      "q": "Why does the book have the client set the homework with the therapist?",
+      "opts": [
+        "To save session time",
+        "It prevents the need for a rationale",
+        "It removes obstacles automatically",
+        "It is tailored to the client, raising the chance of compliance"
+      ],
+      "a": 3,
+      "why": "The book says homework should grow from each client's needs and that involving the client makes it individually tailored and more likely to be done.",
+      "p": 44
+    },
+    {
+      "q": "What is the purpose of describing 0, 5 and 10 on the Mood Check worksheet?",
+      "opts": [
+        "To anchor the numbers to what the emotion looks like in the client's life",
+        "To diagnose the mood",
+        "To replace the standardized scales",
+        "To plan the homework"
+      ],
+      "a": 0,
+      "why": "The worksheet asks the client to describe what each anchor looks like, so a rating has a concrete meaning for that person.",
+      "p": 38
+    }
+  ]
+}

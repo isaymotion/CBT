@@ -1,0 +1,267 @@
+{
+  "ch": 2,
+  "subs": [],
+  "walkthroughs": [
+    {
+      "id": "ch2-party-arrow",
+      "title": "Downward arrow: the party invitation",
+      "p": 20,
+      "case": "A client was not invited to a party. The book shows the therapist moving from the surface thought to the doubt label with repeated personal-meaning questions.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "The client does not receive an invitation to a party."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "The client says that as far as they know they are the only one who was not invited."
+        },
+        {
+          "stage": "Clinician question",
+          "what": "The therapist asks what that means about the client, turning from the event to its personal meaning."
+        },
+        {
+          "stage": "Deeper thought",
+          "what": "The client answers that the host does not like them."
+        },
+        {
+          "stage": "Clinician question",
+          "what": "The therapist asks what it would mean about the client if the host does not like them."
+        },
+        {
+          "stage": "Doubt label",
+          "what": "The client arrives at the label, I am unlikeable."
+        },
+        {
+          "stage": "Theme",
+          "what": "Unlikeable belongs to the social acceptance theme, so it points to a sociotropic vulnerability."
+        }
+      ],
+      "lesson": "Keep asking what the thought means about the person until the negative name the client calls themselves appears. Each question moves from the event to the self."
+    },
+    {
+      "id": "ch2-workload-arrow",
+      "title": "Downward arrow: the increased workload",
+      "p": 20,
+      "case": "A client's workload has just been increased. The therapist uses the arrow to reach a doubt label on the achievement side.",
+      "steps": [
+        {
+          "stage": "Trigger",
+          "what": "The client's workload at work has just been increased."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "The client thinks they will never be able to get all this work done."
+        },
+        {
+          "stage": "Clinician question",
+          "what": "The therapist asks what it says about the client that they will not be able to get the work done."
+        },
+        {
+          "stage": "Deeper thought",
+          "what": "The client answers that they cannot handle it."
+        },
+        {
+          "stage": "Clinician question",
+          "what": "The therapist asks what it means about the client that they cannot handle it."
+        },
+        {
+          "stage": "Doubt label",
+          "what": "The client reaches the label, I am incompetent."
+        },
+        {
+          "stage": "Theme",
+          "what": "Incompetent belongs to the capability theme, which fits an achievement oriented, autonomous vulnerability."
+        }
+      ],
+      "lesson": "The same technique reaches a different label depending on what the client values. Social themes lead to labels like unlikeable, achievement themes to labels like incompetent."
+    },
+    {
+      "id": "ch2-unlovable-date",
+      "title": "The client who believes she is unlovable",
+      "p": 26,
+      "case": "A client holds the doubt label that she is unlovable. The book builds her doubt conceptualization and then shows how it shapes her reactions in three situations.",
+      "steps": [
+        {
+          "stage": "Shaping experiences",
+          "what": "She grew up with a hardworking, highly critical father, an emotionally distant mother, a favored and challenging brother, and three older sisters who always got compliments on appearance."
+        },
+        {
+          "stage": "Doubt label",
+          "what": "From this family context she came to believe, I am unlovable."
+        },
+        {
+          "stage": "Assumptions",
+          "what": "She developed rules such as if I am perfect then people will love me, if I always say yes then people will love me, and if I assert myself then people won't love me."
+        },
+        {
+          "stage": "Compensatory actions",
+          "what": "She tries to be perfect, never asserts herself and says yes to everyone, and stays quiet and well behaved."
+        },
+        {
+          "stage": "Trigger",
+          "what": "On a date, her date looks at something behind her head. The activated rule is that being ignored means she won't be loved."
+        },
+        {
+          "stage": "Automatic thought",
+          "what": "She thinks he wants to be with the person he is looking at and is going to break up with her."
+        },
+        {
+          "stage": "Reaction",
+          "what": "She feels sad and anxious, shaky with a pit in her stomach, smiles as if all is well, and after the date never speaks to him again."
+        },
+        {
+          "stage": "Other scenarios",
+          "what": "When her sisters are praised for their hair she thinks she is the family reject and fixes her hair and makeup. When her parents give her brother a gift she feels sad and angry, but pretends all is fine and cries at home."
+        }
+      ],
+      "lesson": "Once the doubt conceptualization is built, return to the cognitive model. The doubt label, through its assumptions, explains why one person reads many different situations in the same painful way."
+    }
+  ],
+  "checklist": [
+    {
+      "skill": "I can describe sociotropy and autonomy and explain why they are a continuum rather than two types.",
+      "p": 11,
+      "link": null
+    },
+    {
+      "skill": "I can use the Vulnerability Quiz scores to judge whether a client's distress is mainly social, achievement related, or both.",
+      "p": 14,
+      "link": null
+    },
+    {
+      "skill": "I can predict which doubt label themes fit a socially oriented or an achievement oriented client.",
+      "p": 18,
+      "link": "#/drill/sorter"
+    },
+    {
+      "skill": "I can use the downward arrow to move from an automatic thought to a doubt label, and use the Find Your Doubt Labels list if the client stalls.",
+      "p": 20,
+      "link": "#/arrow"
+    },
+    {
+      "skill": "I can explore which life events shaped a doubt label while keeping in view that the meaning given to the event, not the event alone, matters.",
+      "p": 21,
+      "link": null
+    },
+    {
+      "skill": "I can recognize ineffective compensatory actions and ask whether they are a pattern for the client.",
+      "p": 23,
+      "link": null
+    },
+    {
+      "skill": "I can write positive and negative if-then assumptions that link a doubt label to a behavior.",
+      "p": 24,
+      "link": "#/concept"
+    },
+    {
+      "skill": "I can assemble a doubt conceptualization model and then return to the cognitive model to explain situation-specific automatic thoughts.",
+      "p": 26,
+      "link": "#/concept"
+    }
+  ],
+  "cards": [
+    {
+      "q": "How does the book show that sociotropy or autonomy appears very early in life?",
+      "a": "A baby who wants to be held constantly is sociotropic, while a baby who self-soothes and sits entertained by a screen or fish tank is more autonomous.",
+      "p": 11
+    },
+    {
+      "q": "In the second grade reading test example, how might a more autonomous Student B react to an 87 percent and second group placement?",
+      "a": "Disappointed or even devastated at missing the top group. A more socially inclined student might not care about the score at all.",
+      "p": 12
+    },
+    {
+      "q": "Name several strategies the book calls typically effective for reaching goals.",
+      "a": "Problem solving, prioritizing, staying focused, being assertive, self-soothing, exercising, asking for help, realistic standards, and turning off worry.",
+      "p": 23
+    },
+    {
+      "q": "Which background factors should a thoughtful doubt conceptualization consider?",
+      "a": "The client's cultural, social and economic background and other relevant factors, so it can guide diagnosis, goals, treatment plan and intervention choice.",
+      "p": 26
+    },
+    {
+      "q": "What shaping experiences does the sample unlovable client have?",
+      "a": "A hardworking critical father with demanding expectations, an emotionally distant mother, a favored brother in the spotlight, and three older sisters always complimented on appearance.",
+      "p": 27
+    },
+    {
+      "q": "What ineffective compensatory actions does the sample unlovable client use?",
+      "a": "Trying to be perfect, never asserting herself and saying yes to everyone, and staying quiet and well behaved.",
+      "p": 27
+    },
+    {
+      "q": "In scenario 2 of the situation-specific sample, what is the event, thought and behavior?",
+      "a": "Her sisters all get a compliment on their hair. She thinks no one likes her ugly hair and she is the family reject, and she tries to look perfect by fixing her hair and makeup.",
+      "p": 31
+    },
+    {
+      "q": "In scenario 3 of the sample, which assumption is activated and what does she do?",
+      "a": "If I assert myself then people won't love me. When her parents give her brother a gift she feels sad and angry, but pretends all is okay and cries when she gets home.",
+      "p": 31
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Second graders receive reading test scores. A more social student would most likely do what?",
+      "opts": [
+        "Be devastated by any score below the top group",
+        "Care little about the score, and perhaps be pleased if friends scored similarly",
+        "Ignore all friends and focus on tutoring",
+        "Want to retake the test alone"
+      ],
+      "a": 1,
+      "why": "The book says socially inclined students may not care about their scores, and the lowest scorer may even be pleased if friends did similarly. Autonomous students are the ones affected by scores.",
+      "p": 12
+    },
+    {
+      "q": "In the book's party example, which question moves the client from 'She doesn't like me' to the doubt label?",
+      "opts": [
+        "What does it mean about you if she doesn't like you?",
+        "Why did you not call her?",
+        "Can you list the evidence for that thought?",
+        "What would you tell a friend?"
+      ],
+      "a": 0,
+      "why": "A downward arrow question asks for the personal meaning, here leading to the label I'm unlikeable.",
+      "p": 20
+    },
+    {
+      "q": "In the sample unlovable client, which assumption is linked to her smiling and acting fine when her date looks away, then avoiding him afterward?",
+      "opts": [
+        "If I assert myself, then people won't love me",
+        "If I am complimented, then I am lovable",
+        "If I am ignored, then I won't be loved",
+        "If I always say yes, then people will love me"
+      ],
+      "a": 2,
+      "why": "Her date looking elsewhere is read as being ignored, activating the assumption that being ignored means she will not be loved.",
+      "p": 30
+    },
+    {
+      "q": "Why do people at the extreme ends of the sociotropy-autonomy continuum have less internal conflict?",
+      "opts": [
+        "They avoid all situations",
+        "They have no doubt labels",
+        "They never experience distress",
+        "Their preferred choice between social and achievement goals is clear"
+      ],
+      "a": 3,
+      "why": "The book says those who fall in the middle value both domains and find the choice difficult, which triggers distress. Extreme clients have a clear preference.",
+      "p": 12
+    },
+    {
+      "q": "When building the doubt conceptualization, what does the book suggest doing after the model is complete?",
+      "opts": [
+        "Return to the cognitive model to see how the doubt labels shape situation-specific automatic thoughts",
+        "Stop, since the model replaces the cognitive model",
+        "Discard the compensatory actions",
+        "Repeat the Vulnerability Quiz"
+      ],
+      "a": 0,
+      "why": "Chapter 2 returns to the cognitive model so the clinician can see how the doubt label influences thoughts and reactions across different scenarios.",
+      "p": 29
+    }
+  ]
+}
