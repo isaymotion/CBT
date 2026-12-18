@@ -1,5 +1,7 @@
 import json, re, sys
 D={n:json.load(open('extract/ch%02d.json'%n)) for n in range(1,11)}
+# Bonus chapters: content from a source OTHER than the book (she asked for these). Numbered from 11 so ids stay positional. No page numbers.
+BONUS=[json.load(open(p)) for p in sorted(__import__('glob').glob('extract/bonus*.json'))]
 import os
 BOOK_TXT=os.environ.get('BOOK_TXT','book/full.txt')   # pdftotext -layout output of the book; optional (only for the verbatim-overlap check)
 book=re.sub(r'\s+',' ',open(BOOK_TXT,errors='ignore').read().lower()) if os.path.exists(BOOK_TXT) else ''
@@ -20,13 +22,31 @@ def walk(o,path):
             if k in('q',) and 'socratic' in path: continue
             walk(x,path+'.'+k)
 for n,d in D.items(): walk(d,'ch%d'%n)
+# bonus chapters are checked against their own source text (book/bonusNN.txt), with a stricter 12-word window
+def clean(t):
+    t=re.sub(r'\s+',' ',t.lower()); t=re.sub(r'[^a-z0-9 ]','',t.replace('’',"'").replace("'",'')); return re.sub(r' +',' ',t)
+for i,b in enumerate(BONUS):
+    assert b['n']==11+i and b.get('bonus') and b['source']['cite'],b.get('n')
+    tp='book/bonus%02d.txt'%(i+1); src=clean(open(tp,errors='ignore').read()) if os.path.exists(tp) else ''
+    def bw(o,path):
+        if isinstance(o,str):
+            w=norm(o)
+            for j in range(0,max(0,len(w)-11)):
+                if src and ' '.join(w[j:j+12]) in src: over.append((path,o)); break
+        elif isinstance(o,list):
+            for j,x in enumerate(o): bw(x,path+'[%d]'%j)
+        elif isinstance(o,dict):
+            for k,x in o.items():
+                if k!='source': bw(x,path+'.'+k)
+    bw(b,'bonus%d'%(i+1)); print('bonus',b['n'],b['title'],'source text','found' if src else 'NOT found (overlap check skipped)')
+    D[b['n']]=b
 json.dump(over,open('extract/_overlap.json','w'),indent=1)
 print('verbatim >=14-word runs:',len(over))
 
 def js(name,var,obj):
-    open('CBT/data/%s.js'%name,'w').write('/* Study content drawn from The Comprehensive Clinician\'s Guide to Cognitive Behavioral Therapy (Sokol & Fox, 2019). Paraphrased study notes; p = book page. */\nwindow.%s = %s;\n'%(var,json.dumps(obj,ensure_ascii=False,separators=(',',':'))))
+    open('CBT/data/%s.js'%name,'w').write('/* Study content drawn from The Comprehensive Clinician\'s Guide to Cognitive Behavioral Therapy (Sokol & Fox, 2019). Paraphrased study notes; p = book page. Items with ch >= 11 are BONUS chapters from another source, credited in CBT_CHAPTERS[].source. */\nwindow.%s = %s;\n'%(var,json.dumps(obj,ensure_ascii=False,separators=(',',':'))))
 
-chapters=[{'n':n,'title':d['title'],'pages':d['pages'],'notes':d['notes'],'hy':d['highYield']} for n,d in D.items()]
+chapters=[dict({'n':n,'title':d['title'],'pages':d['pages'],'notes':d['notes'],'hy':d['highYield']},**({'bonus':True,'source':d['source']} if d.get('bonus') else {})) for n,d in D.items()]
 js('chapters','CBT_CHAPTERS',chapters)
 import os
 DQ=json.load(open('extract/_deep_cq.json')) if os.path.exists('extract/_deep_cq.json') else {'cards':{},'quiz':{}}

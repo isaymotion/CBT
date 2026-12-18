@@ -1,4 +1,4 @@
-# CBT Trainer: handoff (18 Dec 2026, after v1.3.0)
+# CBT Trainer: handoff (18 Dec 2026, after v1.5.0)
 
 ## 1. Project and audience
 Study app for Dr. Isabella Navarro (incoming first-year psychiatry resident, MMWGH) and fellow residents, built from ONE book: *The Comprehensive Clinician's Guide to Cognitive Behavioral Therapy* (Sokol & Fox, 2019, 10 chapters, 240 pages).
@@ -12,6 +12,7 @@ Study app for Dr. Isabella Navarro (incoming first-year psychiatry resident, MMW
 - Items not taken from the book's own examples are tagged `src: "practice"` and shown as "Practice item".
 - Attribution, exact: `App created by Isabella Navarro, MD. Latest version <Month YYYY>. isaymotion@gmail.com`.
 - Storage prefix `ct:v1:`; cache prefix `cbt-`; hue teal (185). Icon is her pixel-art image on dark slate `#33434F` (source `icon-src.png`).
+- Bonus chapters are the one exception to "only the book": she may attach another source and ask for a bonus chapter. It is numbered from 11, labelled "Bonus chapter" everywhere (never "Chapter 11"), carries no page numbers, and credits its source on the chapter page, in the footer disclaimer and in the README. Same paraphrase rule, checked against the source text.
 - No patient data anywhere; worksheets and write-up carry de-identify notices.
 - Tagalog wording is original, NOT from the book, marked draft until she reviews it.
 - Her preference: use subagents (Sonnet) for extraction and other simple work; keep design, clinical decisions and final review yourself.
@@ -24,7 +25,7 @@ Screens are `VIEWS.<key>` functions in `js/app.js`, routed by hash (`#/key/arg1/
 Data files (generated; do not hand-edit, rebuild instead):
 | File | Global | Built by | Shape (tiny example) |
 |---|---|---|---|
-| `data/chapters.js` | `CBT_CHAPTERS` | build_data.py | `{n:5,title,pages,notes:[{h,p,points:[]}],hy:[]}` |
+| `data/chapters.js` | `CBT_CHAPTERS` | build_data.py | `{n:5,title,pages,notes:[{h,p,points:[]}],hy:[]}`; a bonus chapter adds `bonus:true, source:{short,cite,url,license}` and has `pages:""` |
 | `data/cards.js` | `CBT_CARDS` | build_data.py | `{id:"c5-12",ch:5,q,a,p}` (ids are index-based: only append) |
 | `data/quiz.js` | `CBT_QUIZ` | build_data.py | `{id:"q5-3",ch,q,opts:[4],a:0,why,p}` |
 | `data/glossary.js` | `CBT_GLOSSARY` | build_data.py | `{term,def,p,ch}` |
@@ -33,7 +34,7 @@ Data files (generated; do not hand-edit, rebuild instead):
 | `data/extras.js` | `CBT_EXTRAS` | build_extras.py | socratic, copingCards, safetyPlan, writeup, writeupTips, distortions, goals, goalDrill, pdBeliefs, ctr, tagalog (list is INSIDE build_extras.py), ws (worksheet examples) |
 | `data/deep.js` | `CBT_DEEP` | build_deep.py | `{subs:{6:[{id,title,pages,summary,model,sections,interventions,pitfalls}]},walks:[{id,ch,title,p,kase,steps:[{stage,what}],lesson}],checks:{6:[{skill,p,link}]}}` |
 
-Inputs: `extract/chNN.json` (round one, spec `extract/SPEC.md`), `extract/deepNN.json` (round two, spec `extract/SPEC2.md`), `extract/_pass2.json` and `_deep_cq.json` (intermediate, regenerated).
+Inputs: `extract/bonusNN.json` (bonus chapters, same keys as a chapter file plus `bonus` and `source`, no `p`; build_data.py picks up every file and checks `n` is 11, 12, ...), `extract/chNN.json` (round one, spec `extract/SPEC.md`), `extract/deepNN.json` (round two, spec `extract/SPEC2.md`), `extract/_pass2.json` and `_deep_cq.json` (intermediate, regenerated).
 
 ## 4. Recipe for a content or feature unit
 1. If new book content is needed: have her re-attach the PDF, run `pdftotext` + `split_book.py`, give a Sonnet subagent the relevant spec and chapter file, have it write JSON into `extract/`.
@@ -41,7 +42,9 @@ Inputs: `extract/chNN.json` (round one, spec `extract/SPEC.md`), `extract/deepNN
 3. Add or change screens in `CBT/js/app.js` (insert before `/* ===== Router ===== */`), styles at the end of `css/app.css`, script tags in `index.html`, new data files in `sw.js` CORE.
 4. Bump the version in THREE places: `data/app-meta.js`, `sw.js` (`PREFIX + 'x.y.z'`), and a new first entry in `data/changelog.js`. Update `README.md`.
 5. Run `make_offline_list.py`, then the checks in section 5. Delete `_qa/`.
-6. Commit to `main`, push, update this file and the project build notes.
+6. `git fetch origin main` and rebase first (other chats also release to `main`), then commit, push, update this file and the project build notes.
+
+Bonus chapter recipe: `pdftotext -layout <source.pdf> book/bonusNN.txt`, write `extract/bonusNN.json`, rebuild, fix anything listed in `extract/_overlap.json` (12-word window for bonus sources), add its routes to `tests/smoke.py`. In `app.js` always label chapters through `chName(n)`, `chNum(c)`, `chBadge(c)` and `chSrc(c)`, never `'Chapter ' + n`.
 
 ## 5. Commands
 ```
@@ -68,14 +71,16 @@ Passing: `PASS` from both check scripts; smoke prints `phone errors []` and `des
 | 1.1.0 | Worksheets (5), write-up coach, Socratic bank, compare models, coping cards, safety plan, Sa Tagalog | pushed |
 | 1.2.0 | Sub-chapters for Ch 5 (6), 6 (9), 9 (6); 34 walkthroughs; skill checklists; more cards and quiz | pushed |
 | 1.3.0 | Problem list and goals + rewrite drill, PD belief table + drill, CT-R notes | pushed |
-Counts: 467 cards, 244 quiz, 174 glossary terms, 33 models, 143 tools, 112 Socratic questions, 25 coping cards, 20 Tagalog drafts.
+| 1.4.0 | Section list beside the text, Jump to a section bar, Aa > Section list (released from another chat; not in `src/`) | pushed |
+| 1.5.0 | Bonus chapter 11: Person-centered therapy (Rogerian therapy), from Yao & Kabir, StatPearls 2023 (NBK589708): 11 note sections, 29 cards, 14 quiz, 13 glossary terms, 2 model maps, 2 tools | pushed |
+Counts: 496 cards, 258 quiz, 187 glossary terms, 35 models, 145 tools, 112 Socratic questions, 25 coping cards, 20 Tagalog drafts.
 
 ## 7. Next steps (awaiting her choice of 2 to 4)
-1. Her review of the 20 Tagalog drafts (edit the `tagalog` list in `build_extras.py`, rebuild).
+1. Her review of the 20 Tagalog drafts (edit the `tagalog` list in `build_extras.py`, rebuild). IN PROGRESS: she chose this step and was shown all 20 on 18 Dec; waiting for her edits (unmentioned numbers count as approved) and her answer on whether the "draft" label comes off. Claude flagged 1 (loses the "trigger" sense), 9 (adds "kung totoo po iyon" and "bilang tao"), 10 and 20 ("nababagabag", "takdang gawain" may be stiff) and 11 (long).
 2. Usap Tayo (repo isaymotion/Tagalog): add a link or deep link to CBT Trainer's `#/tagalog`.
 3. Write-up coach: load a PsychInterview case export (repo case-psychinterview; read its export format first).
 4. Add CBT Trainer (`https://isaymotion.github.io/CBT/`) to `APP_LINKS` in the other apps, and to the cross-book Topic Review (skill `topic-review-cross-book`).
-Next version: 1.3.1 for fixes or 1.4.0 for a feature; cache name `cbt-1.4.0`.
+Next version: 1.5.1 for fixes (the Tagalog review) or 1.6.0 for a feature; cache name follows the version.
 Known loose ends: about 25 wordy points in the Chapter 6 sub-chapters; not every quiz item was verified against the book (samples held).
 
 ## 8. Pitfalls learned
@@ -85,7 +90,8 @@ Known loose ends: about 25 wordy points in the Chapter 6 sub-chapters; not every
 - Card and quiz ids are positional. Append new items; never reorder or delete, or saved progress shifts.
 - The scaffold put a literal `\'` in the footer disclaimer; fixed by hand in `index.html`.
 - `mtRender` (model rebuild) is shared with the safety plan test via `mt.links`; keep that branch when editing.
+- `main` can move under you: 1.4.0 was pushed from another chat while this one was working, so a push was rejected and the release had to be rebased and renumbered. Fetch before choosing a version number. After a rebase, check `data/changelog.js` by loading it in node; git merged the two top entries into one broken object.
 - Dropped on purpose: an assembled "suicidality" model (book gives none) and two "I feel that" sorter items (not in the book).
 
 ## 9. Files to re-attach
-`The_Comprehensive_Clinicians_Guide_to_CBT.pdf`. Needed only to extract new content or run the copied-text check; not needed for features, fixes, Tagalog edits or cross-app links.
+`The_Comprehensive_Clinicians_Guide_to_CBT.pdf`, and for the bonus chapter the StatPearls PDF (Person-Centered Therapy, NBK589708). Needed only to extract new content or run the copied-text check; not needed for features, fixes, Tagalog edits or cross-app links.
