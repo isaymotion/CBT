@@ -611,9 +611,9 @@
   function chOf(n) { n = Number(n); for (var i = 0; i < CH.length; i++) if (CH[i].n === n) return CH[i]; return null; }
   function byId(list, id) { for (var i = 0; i < list.length; i++) if (String(list[i].id) === String(id)) return list[i]; return null; }
   /* Bonus chapters (n >= 11) come from a source other than the book: no chapter number, no book pages, own credit line. */
-  function chName(n) { var c = chOf(n); return c && c.bonus ? 'Bonus chapter' : 'Chapter ' + n; }
-  function chNum(c) { return c.bonus ? 'Bonus: ' : c.n + '. '; }
-  function chBadge(c) { return c.bonus ? '+' : c.n; }
+  function chName(n) { var c = chOf(n); return c && c.bonus ? 'Bonus ' + (c.n - 10) : 'Chapter ' + n; }
+  function chNum(c) { return c.bonus ? 'Bonus ' + (c.n - 10) + ': ' : c.n + '. '; }
+  function chBadge(c) { return c.bonus ? 'B' + (c.n - 10) : c.n; }
   function chSrc(c) { return c.bonus ? 'Source: ' + c.source.short : 'pp. ' + c.pages; }
   function pg(p) { return p ? ' <span class="pg">p.&nbsp;' + esc(p) + '</span>' : ''; }
   function head(title, sub, back) {
@@ -765,7 +765,7 @@
     return page(head('Chapters', BOOK + ' (Sokol & Fox, 2019). Paraphrased study notes with book page numbers.') +
       '<div class="stack">' + CH.map(function (c, ci) {
         var k = deckCounts(c.n);
-        return (c.bonus && !(CH[ci - 1] || {}).bonus ? '</div><h2>Bonus chapter</h2><p class="muted">Extra reading from outside the book, added at Dr. Navarro’s request. Its source is credited on the chapter page.</p><div class="stack">' : '') + '<a class="row row--ch" href="#/chapter/' + c.n + '"><span class="row__num">' + chBadge(c) + '</span><span><h3>' + esc(c.title) + '</h3><p>' + esc(chSrc(c)) + ' · ' + k.seen + '/' + k.total + ' cards started' + (best[c.n] !== undefined ? ' · quiz best ' + best[c.n] + '%' : '') + (subsOf(c.n).length ? ' · ' + subsOf(c.n).length + ' parts in depth' : '') + (checksOf(c.n).length ? ' · skills ' + skillsDone(c.n) + '/' + checksOf(c.n).length : '') + '</p></span>' + (read[c.n] ? '<span class="badge badge--ok">Read</span>' : '<span></span>') + '</a>';
+        return (c.bonus && !(CH[ci - 1] || {}).bonus ? '</div><h2>Bonus chapters</h2><p class="muted">Extra reading from outside the book, added at Dr. Navarro’s request. Each one credits its source on its own page.</p><div class="stack">' : '') + '<a class="row row--ch" href="#/chapter/' + c.n + '"><span class="row__num">' + chBadge(c) + '</span><span><h3>' + esc(c.title) + '</h3><p>' + esc(chSrc(c)) + ' · ' + k.seen + '/' + k.total + ' cards started' + (best[c.n] !== undefined ? ' · quiz best ' + best[c.n] + '%' : '') + (subsOf(c.n).length ? ' · ' + subsOf(c.n).length + ' parts in depth' : '') + (checksOf(c.n).length ? ' · skills ' + skillsDone(c.n) + '/' + checksOf(c.n).length : '') + '</p></span>' + (read[c.n] ? '<span class="badge badge--ok">Read</span>' : '<span></span>') + '</a>';
       }).join('') + '</div>' +
       '<h2>How to study a chapter</h2><div class="card"><ol class="steps"><li>Read the notes. Tap any underlined term for its definition. Chapters 5, 6 and 9 also have in-depth parts.</li><li>Step through “How the book does it” and predict each next step.</li><li>Open the chapter’s model map and test yourself on the chain.</li><li>Do the chapter flashcards, then the quiz.</li><li>Finish with a practice drill, then tick off “Can you do this?”.</li></ol></div>');
   };
@@ -860,9 +860,9 @@
     }).join(''));
   };
   VIEWS.glossary = function (focus) {
-    return page(head('Glossary', plural(GLOSS.length, 'term') + ' from the book and the bonus chapter. Type to filter.') +
+    return page(head('Glossary', plural(GLOSS.length, 'term') + ' from the book and the bonus chapters. Type to filter.') +
       '<p><label class="sr-only" for="gq">Filter terms</label><input class="field" id="gq" type="search" placeholder="Filter terms" autocomplete="off" value="' + esc(focus || '') + '"></p>' +
-      '<dl class="gloss" id="gl">' + GLOSS.map(function (g) { return '<div class="gloss__i" data-k="' + esc((g.term + ' ' + g.def).toLowerCase()) + '"><dt>' + esc(g.term) + '</dt><dd>' + esc(g.def) + ' <a class="pg" href="#/chapter/' + g.ch + '">' + (chOf(g.ch) && chOf(g.ch).bonus ? 'Bonus' : 'Ch. ' + g.ch) + (g.p ? ', p. ' + esc(g.p) : '') + '</a></dd></div>'; }).join('') + '</dl><p class="muted" id="gl-none" hidden>No terms match.</p>');
+      '<dl class="gloss" id="gl">' + GLOSS.map(function (g) { return '<div class="gloss__i" data-k="' + esc((g.term + ' ' + g.def).toLowerCase()) + '"><dt>' + esc(g.term) + '</dt><dd>' + esc(g.def) + ' <a class="pg" href="#/chapter/' + g.ch + '">' + (chOf(g.ch) && chOf(g.ch).bonus ? chName(g.ch) : 'Ch. ' + g.ch) + (g.p ? ', p. ' + esc(g.p) : '') + '</a></dd></div>'; }).join('') + '</dl><p class="muted" id="gl-none" hidden>No terms match.</p>');
   };
   AFTER.glossary = function () {
     var q = $('#gq'); if (!q) return;

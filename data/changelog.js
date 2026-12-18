@@ -4,6 +4,17 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.6.0',
+    date: '2026-12-18',
+    title: 'Second bonus chapter: CBT overview',
+    items: [
+      { type: 'content', text: 'Bonus 2, an overview of cognitive behavior therapy: Beck\u2019s origins, eleven cognitive distortions, core and intermediate beliefs, how treatment and each session are run, and its use in anxiety, depression and ADHD. Paraphrased from Chand, Kuckel & Huecker, StatPearls (2023), not from the book.', href: '#/chapter/12' },
+      { type: 'content', text: '39 flashcards, 18 quiz questions and 16 glossary terms for Bonus 2.', href: '#/review/12' },
+      { type: 'feature', text: 'Three new model maps: the hallway example, levels of belief, and the order of a session.', href: '#/model/cbt-belief-levels' },
+      { type: 'update', text: 'The bonus chapters are now labelled Bonus 1 (person-centered therapy) and Bonus 2.' }
+    ]
+  },
+  {
     version: '1.5.0',
     date: '2026-12-18',
     title: 'Bonus chapter: person-centered therapy',
