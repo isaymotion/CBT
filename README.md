@@ -6,9 +6,10 @@ Learn the cognitive model, practise conceptualization and technique choice, and 
 
 ## Features
 
-Study content is drawn only from *The Comprehensive Clinician's Guide to Cognitive Behavioral Therapy* (Sokol & Fox, 2019), paraphrased, with book page numbers.
+Study content is drawn from *The Comprehensive Clinician's Guide to Cognitive Behavioral Therapy* (Sokol & Fox, 2019), paraphrased, with book page numbers. The one exception is the bonus chapter, which is labelled as such in the app and credits its own source.
 
 - **Chapters**: notes for all 10 chapters, high-yield points, tap-to-define glossary terms.
+- **Bonus chapter**: Person-centered therapy (Rogerian therapy), paraphrased from Yao L, Kabir R, *Person-Centered Therapy (Rogerian Therapy)*, StatPearls, 2023 (https://www.ncbi.nlm.nih.gov/books/NBK589708/). It has its own notes, flashcards, quiz, glossary terms and two model maps, and shows no book page numbers.
 - **Flashcards** with spaced repetition (4 ratings, up to 20 new cards a day) and a **quiz** per chapter plus a mixed round.
 - **Doubt conceptualization builder**: values, history, doubt label, assumptions, compensatory actions, then compare with the model answer.
 - **Downward arrow trainer**: choose the next question until the doubt label appears.
@@ -21,6 +22,8 @@ Study content is drawn only from *The Comprehensive Clinician's Guide to Cogniti
 
 Added in 1.1.0: interactive worksheets (thought register, pie chart, continuum, activity schedule, fear hierarchy), case write-up coach, Socratic question bank, model compare, coping card deck, safety plan walkthrough, and a draft Tagalog question set (original wording, pending review).
 Added in 1.2.0: in-depth sub-chapters for Chapters 5, 6 and 9, "How the book does it" case walkthroughs and a "Can you do this?" skill checklist for every chapter, plus more flashcards and quiz questions.
+Added in 1.5.0: a bonus chapter on person-centered (Rogerian) therapy from StatPearls, with flashcards, a quiz, glossary terms and two model maps.
+
 Added in 1.3.0: problem list and goals with a rewrite drill, personality disorder belief table with a drill, and CT-R notes for psychosis.
 
 ## Files to upload
@@ -94,4 +97,4 @@ Reusable CSS classes are in `css/app.css`: `btn`, `btn--solid`, `link-btn`, `fil
 
 App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com
 
-An independent study aid for psychiatry residents built from The Comprehensive Clinician's Guide to Cognitive Behavioral Therapy (Sokol & Fox, 2019). Not affiliated with or endorsed by the author or publisher. Not a substitute for the source book or for clinical judgment.
+An independent study aid for psychiatry residents built from The Comprehensive Clinician's Guide to Cognitive Behavioral Therapy (Sokol & Fox, 2019). Not affiliated with or endorsed by the author or publisher. The bonus chapter on person-centered therapy is paraphrased from Yao & Kabir, Person-Centered Therapy (Rogerian Therapy), StatPearls (2023), and is not from the book. Not a substitute for the source book or for clinical judgment.

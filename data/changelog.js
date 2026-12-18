@@ -4,6 +4,16 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.5.0',
+    date: '2026-12-18',
+    title: 'Bonus chapter: person-centered therapy',
+    items: [
+      { type: 'content', text: 'Bonus chapter on person-centered (Rogerian) therapy: core conditions, Rogers\u2019 six conditions, criticisms, when it is used and the evidence against CBT. Paraphrased from Yao & Kabir, StatPearls (2023), not from the book.', href: '#/chapter/11' },
+      { type: 'content', text: '29 flashcards, 14 quiz questions and 13 glossary terms for the bonus chapter.', href: '#/review/11' },
+      { type: 'feature', text: 'Two new model maps: how change happens in person-centered therapy, and Rogers\u2019 six conditions. Try comparing one with a CBT model.', href: '#/model/person-centered' }
+    ]
+  },
+  {
     version: '1.4.0',
     date: '2026-12-18',
     title: 'Jump to a section',

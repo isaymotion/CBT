@@ -610,6 +610,11 @@
   var BOOK = 'The Comprehensive Clinician’s Guide to Cognitive Behavioral Therapy';
   function chOf(n) { n = Number(n); for (var i = 0; i < CH.length; i++) if (CH[i].n === n) return CH[i]; return null; }
   function byId(list, id) { for (var i = 0; i < list.length; i++) if (String(list[i].id) === String(id)) return list[i]; return null; }
+  /* Bonus chapters (n >= 11) come from a source other than the book: no chapter number, no book pages, own credit line. */
+  function chName(n) { var c = chOf(n); return c && c.bonus ? 'Bonus chapter' : 'Chapter ' + n; }
+  function chNum(c) { return c.bonus ? 'Bonus: ' : c.n + '. '; }
+  function chBadge(c) { return c.bonus ? '+' : c.n; }
+  function chSrc(c) { return c.bonus ? 'Source: ' + c.source.short : 'pp. ' + c.pages; }
   function pg(p) { return p ? ' <span class="pg">p.&nbsp;' + esc(p) + '</span>' : ''; }
   function head(title, sub, back) {
     return (back ? crumb(back[0], back[1]) : '') + '<header class="page__head"><h1>' + esc(title) + '</h1>' + (sub ? '<p>' + esc(sub) + '</p>' : '') + '</header>';
@@ -722,8 +727,8 @@
 
   /* ---------- search index ---------- */
   CH.forEach(function (c) {
-    c.notes.forEach(function (s) { SEARCH_INDEX.push({ title: s.h, text: s.points.join(' '), href: '#/chapter/' + c.n, kind: 'Chapter ' + c.n }); });
-    SEARCH_INDEX.push({ title: 'Chapter ' + c.n + ': ' + c.title, text: c.hy.join(' '), href: '#/chapter/' + c.n, kind: 'Chapter ' + c.n });
+    c.notes.forEach(function (s) { SEARCH_INDEX.push({ title: s.h, text: s.points.join(' '), href: '#/chapter/' + c.n, kind: chName(c.n) }); });
+    SEARCH_INDEX.push({ title: chName(c.n) + ': ' + c.title, text: c.hy.join(' '), href: '#/chapter/' + c.n, kind: chName(c.n) });
   });
   GLOSS.forEach(function (g) { SEARCH_INDEX.push({ title: g.term, text: g.def, href: '#/glossary/' + encodeURIComponent(g.term.toLowerCase()), kind: 'Glossary' }); });
   MODELS.forEach(function (m) { SEARCH_INDEX.push({ title: m.title, text: m.intro + ' ' + m.steps.map(function (s) { return s.label + ' ' + s.detail; }).join(' '), href: '#/model/' + m.id, kind: 'Model map' }); });
@@ -758,20 +763,21 @@
   VIEWS.chapters = function () {
     var read = store.get('read', null) || {}, best = store.get('quizBest', null) || {};
     return page(head('Chapters', BOOK + ' (Sokol & Fox, 2019). Paraphrased study notes with book page numbers.') +
-      '<div class="stack">' + CH.map(function (c) {
+      '<div class="stack">' + CH.map(function (c, ci) {
         var k = deckCounts(c.n);
-        return '<a class="row row--ch" href="#/chapter/' + c.n + '"><span class="row__num">' + c.n + '</span><span><h3>' + esc(c.title) + '</h3><p>pp. ' + esc(c.pages) + ' · ' + k.seen + '/' + k.total + ' cards started' + (best[c.n] !== undefined ? ' · quiz best ' + best[c.n] + '%' : '') + (subsOf(c.n).length ? ' · ' + subsOf(c.n).length + ' parts in depth' : '') + (checksOf(c.n).length ? ' · skills ' + skillsDone(c.n) + '/' + checksOf(c.n).length : '') + '</p></span>' + (read[c.n] ? '<span class="badge badge--ok">Read</span>' : '<span></span>') + '</a>';
+        return (c.bonus && !(CH[ci - 1] || {}).bonus ? '</div><h2>Bonus chapter</h2><p class="muted">Extra reading from outside the book, added at Dr. Navarro’s request. Its source is credited on the chapter page.</p><div class="stack">' : '') + '<a class="row row--ch" href="#/chapter/' + c.n + '"><span class="row__num">' + chBadge(c) + '</span><span><h3>' + esc(c.title) + '</h3><p>' + esc(chSrc(c)) + ' · ' + k.seen + '/' + k.total + ' cards started' + (best[c.n] !== undefined ? ' · quiz best ' + best[c.n] + '%' : '') + (subsOf(c.n).length ? ' · ' + subsOf(c.n).length + ' parts in depth' : '') + (checksOf(c.n).length ? ' · skills ' + skillsDone(c.n) + '/' + checksOf(c.n).length : '') + '</p></span>' + (read[c.n] ? '<span class="badge badge--ok">Read</span>' : '<span></span>') + '</a>';
       }).join('') + '</div>' +
       '<h2>How to study a chapter</h2><div class="card"><ol class="steps"><li>Read the notes. Tap any underlined term for its definition. Chapters 5, 6 and 9 also have in-depth parts.</li><li>Step through “How the book does it” and predict each next step.</li><li>Open the chapter’s model map and test yourself on the chain.</li><li>Do the chapter flashcards, then the quiz.</li><li>Finish with a practice drill, then tick off “Can you do this?”.</li></ol></div>');
   };
   VIEWS.chapter = function (n, sub) {
     var c = chOf(n); if (!c) return missingView();
-    if (sub) { var sb = subsOf(c.n).filter(function (x) { return x.id === sub; })[0]; if (sb) noteVisit('#/chapter/' + c.n + '/' + sub, sb.title, 'Chapter ' + c.n + ' in depth'); return deepSub(c, sub); }
+    if (sub) { var sb = subsOf(c.n).filter(function (x) { return x.id === sub; })[0]; if (sb) noteVisit('#/chapter/' + c.n + '/' + sub, sb.title, chName(c.n) + ' in depth'); return deepSub(c, sub); }
     var read = store.get('read', null) || {}, k = deckCounts(c.n);
     var ms = MODELS.filter(function (m) { return m.ch === c.n; }), ts = TOOLS.filter(function (x) { return x.ch === c.n; });
     var qn = QUIZ.filter(function (q) { return q.ch === c.n; }).length;
-    noteVisit('#/chapter/' + c.n, 'Chapter ' + c.n + ': ' + c.title, 'pp. ' + c.pages);
-    return page(head('Chapter ' + c.n + ': ' + c.title, 'Book pages ' + c.pages, ['#/chapters', 'Chapters']) +
+    noteVisit('#/chapter/' + c.n, chName(c.n) + ': ' + c.title, chSrc(c));
+    return page(head(chName(c.n) + ': ' + c.title, c.bonus ? 'Not from the book. ' + chSrc(c) : 'Book pages ' + c.pages, ['#/chapters', 'Chapters']) +
+      (c.bonus ? '<div class="callout"><p class="callout__title">Bonus chapter: a different source</p>These notes are paraphrased from ' + esc(c.source.cite) + ' <a href="' + esc(c.source.url) + '" target="_blank" rel="noopener">Open the original article</a>. ' + esc(c.source.license) + '</div>' : '') +
       '<p class="actions"><a class="btn btn--solid" href="#/review/' + c.n + '">Flashcards (' + k.total + ')</a> <a class="btn" href="#/quiz/' + c.n + '">Quiz (' + qn + ')</a> <button type="button" class="btn" data-read="' + c.n + '" aria-pressed="' + (!!read[c.n]) + '">' + (read[c.n] ? 'Marked as read' : 'Mark as read') + '</button></p>' +
       '<div class="callout"><p class="callout__title">High-yield</p><ul class="tight">' + c.hy.map(function (h) { return '<li>' + defined(h) + '</li>'; }).join('') + '</ul></div>' +
       secBlock(c.notes.map(function (s, i) { return { id: 'n-' + (i + 1), h: s.h }; }).reduce(function (a, x) { a.push(x); return a; }, subsOf(c.n).length ? [{ id: 'n-depth', h: 'In depth: ' + plural(subsOf(c.n).length, 'part') }] : []),
@@ -780,7 +786,7 @@
       (ms.length ? '<h2>Model maps in this chapter</h2><div class="chips">' + ms.map(function (m) { return '<a class="chip" href="#/model/' + esc(m.id) + '">' + esc(m.title) + '</a>'; }).join('') + '</div>' : '') +
       (ts.length ? '<h2>Tools in this chapter</h2><div class="chips">' + ts.map(function (x) { return '<a class="chip" href="#/tool/' + encodeURIComponent(x.id) + '">' + esc(x.name) + '</a>'; }).join('') + '</div>' : '') +
       (c.n === 3 ? '<h2>Practise this chapter</h2><div class="chips"><a class="chip" href="#/goals">Problem list and goals</a><a class="chip" href="#/session">Session structure sequencer</a><a class="chip" href="#/ctrs">CTRS self-rater</a></div>' : c.n === 9 ? '<h2>Reference for this chapter</h2><div class="chips"><a class="chip" href="#/pd-beliefs">Personality disorder beliefs</a><a class="chip" href="#/safety-plan">Safety plan walkthrough</a></div>' : c.n === 10 ? '<h2>Reference for this chapter</h2><div class="chips"><a class="chip" href="#/ctr">CT-R for psychosis</a></div>' : '') +
-      '<p class="actions">' + (chOf(c.n - 1) ? '<a class="btn" href="#/chapter/' + (c.n - 1) + '">‹ Chapter ' + (c.n - 1) + '</a> ' : '') + (chOf(c.n + 1) ? '<a class="btn" href="#/chapter/' + (c.n + 1) + '">Chapter ' + (c.n + 1) + ' ›</a>' : '') + '</p>');
+      '<p class="actions">' + (chOf(c.n - 1) ? '<a class="btn" href="#/chapter/' + (c.n - 1) + '">‹ ' + chName(c.n - 1) + '</a> ' : '') + (chOf(c.n + 1) ? '<a class="btn" href="#/chapter/' + (c.n + 1) + '">' + chName(c.n + 1) + ' ›</a>' : '') + '</p>');
   };
   /* Section list for the reading notes: a sticky side list on wide landscape screens, a sticky "Jump to a section" drop-down elsewhere. */
   function notesHTML(list, pre) {
@@ -850,13 +856,13 @@
   TITLES['high-yield'] = 'High-yield'; TITLES.glossary = 'Glossary';
   VIEWS['high-yield'] = function () {
     return page(head('High-yield', 'The must-know points of each chapter.') + CH.map(function (c) {
-      return '<section class="note"><h2><a href="#/chapter/' + c.n + '">' + c.n + '. ' + esc(c.title) + '</a></h2><ul class="prose">' + c.hy.map(function (h) { return '<li>' + defined(h) + '</li>'; }).join('') + '</ul></section>';
+      return '<section class="note"><h2><a href="#/chapter/' + c.n + '">' + chNum(c) + esc(c.title) + '</a></h2><ul class="prose">' + c.hy.map(function (h) { return '<li>' + defined(h) + '</li>'; }).join('') + '</ul></section>';
     }).join(''));
   };
   VIEWS.glossary = function (focus) {
-    return page(head('Glossary', plural(GLOSS.length, 'term') + ' defined in the book. Type to filter.') +
+    return page(head('Glossary', plural(GLOSS.length, 'term') + ' from the book and the bonus chapter. Type to filter.') +
       '<p><label class="sr-only" for="gq">Filter terms</label><input class="field" id="gq" type="search" placeholder="Filter terms" autocomplete="off" value="' + esc(focus || '') + '"></p>' +
-      '<dl class="gloss" id="gl">' + GLOSS.map(function (g) { return '<div class="gloss__i" data-k="' + esc((g.term + ' ' + g.def).toLowerCase()) + '"><dt>' + esc(g.term) + '</dt><dd>' + esc(g.def) + ' <a class="pg" href="#/chapter/' + g.ch + '">Ch. ' + g.ch + (g.p ? ', p. ' + esc(g.p) : '') + '</a></dd></div>'; }).join('') + '</dl><p class="muted" id="gl-none" hidden>No terms match.</p>');
+      '<dl class="gloss" id="gl">' + GLOSS.map(function (g) { return '<div class="gloss__i" data-k="' + esc((g.term + ' ' + g.def).toLowerCase()) + '"><dt>' + esc(g.term) + '</dt><dd>' + esc(g.def) + ' <a class="pg" href="#/chapter/' + g.ch + '">' + (chOf(g.ch) && chOf(g.ch).bonus ? 'Bonus' : 'Ch. ' + g.ch) + (g.p ? ', p. ' + esc(g.p) : '') + '</a></dd></div>'; }).join('') + '</dl><p class="muted" id="gl-none" hidden>No terms match.</p>');
   };
   AFTER.glossary = function () {
     var q = $('#gq'); if (!q) return;
@@ -884,7 +890,7 @@
     }
     if (scope !== 'all' && !chOf(scope)) return missingView();
     fc = { scope: scope, queue: buildQueue(scope), i: 0, flipped: false, done: 0 };
-    return page(head(scope === 'all' ? 'Flashcards: all chapters' : 'Flashcards: Chapter ' + scope, scope === 'all' ? '' : chOf(scope).title, ['#/review', 'Flashcards']) + '<div id="fc-root"></div>');
+    return page(head(scope === 'all' ? 'Flashcards: all chapters' : 'Flashcards: ' + chName(scope), scope === 'all' ? '' : chOf(scope).title, ['#/review', 'Flashcards']) + '<div id="fc-root"></div>');
   };
   function fcRender() {
     var root = $('#fc-root'); if (!root || !fc) return;
@@ -898,7 +904,7 @@
     var c = fc.queue[fc.i], s = SRS[c.id];
     root.innerHTML = '<div class="tally"><span>Card ' + (fc.i + 1) + ' of ' + fc.queue.length + '</span><div class="tally__bar"><span class="tally__known" style="width:' + pct(fc.i, fc.queue.length) + '%"></span></div></div>' +
       '<div class="fcard' + (fc.flipped ? ' is-flipped' : '') + '" id="fc" tabindex="0" role="button" aria-label="' + (fc.flipped ? 'Answer side' : 'Question side, activate to show the answer') + '">' +
-        '<div class="fcard__top"><span class="fcard__tag">Chapter ' + c.ch + '</span><span>' + (s ? (s.i >= 21 ? 'Mastered' : 'Learning') : 'New') + '</span></div>' +
+        '<div class="fcard__top"><span class="fcard__tag">' + chName(c.ch) + '</span><span>' + (s ? (s.i >= 21 ? 'Mastered' : 'Learning') : 'New') + '</span></div>' +
         '<p class="fcard__q">' + esc(c.q) + '</p>' +
         (fc.flipped ? '<div class="fcard__a"><p>' + esc(c.a) + '</p><p class="muted">' + 'Source:' + pg(c.p) + '</p></div>' : '<p class="fcard__hint">Say the answer to yourself, then tap the card or press Space.</p>') +
       '</div>' +
@@ -920,7 +926,7 @@
     if (g === 1) fc.queue.push(c);   // see it again this session
     fc.i++; fc.done++; fc.flipped = false; fcRender();
   }
-  AFTER.review = function (scope) { if (scope) { fcRender(); noteVisit('#/review/' + scope, 'Flashcards: ' + (scope === 'all' ? 'all chapters' : 'Chapter ' + scope), ''); } };
+  AFTER.review = function (scope) { if (scope) { fcRender(); noteVisit('#/review/' + scope, 'Flashcards: ' + (scope === 'all' ? 'all chapters' : chName(scope)), ''); } };
   document.addEventListener('keydown', function (e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     var tag = (e.target.tagName || '').toLowerCase(); if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
@@ -982,7 +988,7 @@
   function quizItems(list) {
     return list.map(function (q) {
       var opts = shuffle(q.opts.map(function (o, j) { return { label: o, ok: j === q.a }; }));
-      return { id: q.id, tag: 'Chapter ' + q.ch, prompt: esc(q.q), opts: opts, why: '<p>' + esc(q.why) + pg(q.p) + '</p>' };
+      return { id: q.id, tag: chName(q.ch), prompt: esc(q.q), opts: opts, why: '<p>' + esc(q.why) + pg(q.p) + '</p>' };
     });
   }
   VIEWS.quiz = function (scope) {
@@ -997,9 +1003,9 @@
     }
     if (scope === 'mix') return mcqPage('Quiz: mixed round', '', ['#/quiz', 'Quiz'], { key: 'quiz', items: quizItems(pickSession('quiz', QUIZ, 10)), back: ['#/quiz', 'All quizzes'] });
     var c = chOf(scope); if (!c) return missingView();
-    return mcqPage('Quiz: Chapter ' + c.n, c.title, ['#/quiz', 'Quiz'], { key: 'quiz', items: quizItems(shuffle(QUIZ.filter(function (q) { return q.ch === c.n; }))), back: ['#/chapter/' + c.n, 'Back to chapter'], bestKey: c.n });
+    return mcqPage('Quiz: ' + chName(c.n), c.title, ['#/quiz', 'Quiz'], { key: 'quiz', items: quizItems(shuffle(QUIZ.filter(function (q) { return q.ch === c.n; }))), back: ['#/chapter/' + c.n, 'Back to chapter'], bestKey: c.n });
   };
-  AFTER.quiz = function (scope) { if (scope) { mcqRender(); noteVisit('#/quiz/' + scope, 'Quiz: ' + (scope === 'mix' ? 'mixed round' : 'Chapter ' + scope), ''); } };
+  AFTER.quiz = function (scope) { if (scope) { mcqRender(); noteVisit('#/quiz/' + scope, 'Quiz: ' + (scope === 'mix' ? 'mixed round' : chName(scope)), ''); } };
 
   /* ---------- Practice hub ---------- */
   TITLES.practice = 'Practice'; TITLES.drill = 'Practice';
@@ -1047,7 +1053,7 @@
     if (which === 'tool') {
       items = pickSession('tool', DR.whichTool || [], 10).map(function (w) {
         var a = toolById(w.a), opts = [{ label: a ? a.name : w.a, ok: true }].concat(w.d.map(function (id) { var x = toolById(id); return { label: x ? x.name : id, ok: false }; }));
-        return { id: w.id, tag: 'Chapter ' + w.ch + ' · ' + srcTag(w.src), prompt: esc(w.stem), opts: shuffle(opts), why: '<p>' + esc(w.why) + pg(w.p) + '</p>' + (a ? '<p><a href="#/tool/' + encodeURIComponent(a.id) + '">Open “' + esc(a.name) + '” in the tool library</a></p>' : '') };
+        return { id: w.id, tag: chName(w.ch) + ' · ' + srcTag(w.src), prompt: esc(w.stem), opts: shuffle(opts), why: '<p>' + esc(w.why) + pg(w.p) + '</p>' + (a ? '<p><a href="#/tool/' + encodeURIComponent(a.id) + '">Open “' + esc(a.name) + '” in the tool library</a></p>' : '') };
       });
       return mcqPage('Which tool?', 'Pick the intervention the book would reach for.', back, { key: 'tool', items: items, back: back });
     }
@@ -1263,18 +1269,18 @@
     return page(head('Model maps', 'Each cognitive model as a chain from trigger to outcome. Read the map, then rebuild it from memory.') +
       CH.map(function (c) {
         var ms = MODELS.filter(function (m) { return m.ch === c.n; }); if (!ms.length) return '';
-        return '<h2>' + c.n + '. ' + esc(c.title) + '</h2><div class="stack">' + ms.map(function (m) { return '<a class="row row--sm" href="#/model/' + esc(m.id) + '"><span class="row__ico">' + icon('flow') + '</span><span><h3>' + esc(m.title) + '</h3><p>' + plural(m.steps.length, 'step') + (m.p ? ' · p. ' + m.p : '') + '</p></span>' + (done[m.id] ? '<span class="badge badge--ok">Rebuilt</span>' : '<span></span>') + '</a>'; }).join('') + '</div>';
+        return '<h2>' + chNum(c) + esc(c.title) + '</h2><div class="stack">' + ms.map(function (m) { return '<a class="row row--sm" href="#/model/' + esc(m.id) + '"><span class="row__ico">' + icon('flow') + '</span><span><h3>' + esc(m.title) + '</h3><p>' + plural(m.steps.length, 'step') + (m.p ? ' · p. ' + m.p : '') + '</p></span>' + (done[m.id] ? '<span class="badge badge--ok">Rebuilt</span>' : '<span></span>') + '</a>'; }).join('') + '</div>';
       }).join('') +
       '<div class="callout"><p class="callout__title">About these maps</p>Where the book prints a diagram, the map follows it. Where the book describes a model in prose, the chain is assembled from that description. The page number takes you to the source.</div>');
   };
   VIEWS.model = function (id, mode) {
     var m = byId(MODELS, id); if (!m) return missingView();
     if (mode === 'test') { mt = { m: m, i: 0, wrong: 0, msg: '' }; return page(head('Rebuild: ' + m.title, 'Choose each step in order.', ['#/model/' + m.id, 'Model map']) + '<div id="mt-root"></div>'); }
-    return page(head(m.title, 'Chapter ' + m.ch + (m.p ? ' · book page ' + m.p : ''), ['#/models', 'Model maps']) +
+    return page(head(m.title, chName(m.ch) + (m.p ? ' · book page ' + m.p : ''), ['#/models', 'Model maps']) +
       (m.intro ? '<p class="lead">' + defined(m.intro) + '</p>' : '') +
       '<div class="model">' + m.steps.map(function (s, i) { return '<div class="model__n"><p class="model__l"><span class="model__k">' + (i + 1) + '</span>' + esc(s.label) + '</p><p class="model__d">' + defined(s.detail) + '</p></div>'; }).join('<div class="model__a" aria-hidden="true">↓</div>') + '</div>' +
       (m.notes && m.notes.length ? '<h2>Notes</h2><ul class="prose">' + m.notes.map(function (n) { return '<li>' + defined(n) + '</li>'; }).join('') + '</ul>' : '') +
-      '<p class="actions"><a class="btn btn--solid" href="#/model/' + esc(m.id) + '/test">Rebuild it from memory</a> <a class="btn" href="#/chapter/' + m.ch + '">Chapter ' + m.ch + ' notes</a></p>');
+      '<p class="actions"><a class="btn btn--solid" href="#/model/' + esc(m.id) + '/test">Rebuild it from memory</a> <a class="btn" href="#/chapter/' + m.ch + '">' + chName(m.ch) + ' notes</a></p>');
   };
   function mtRender() {
     var root = $('#mt-root'); if (!root || !mt) return;
@@ -1303,7 +1309,7 @@
       '<p><label class="sr-only" for="tq">Filter tools</label><input class="field" id="tq" type="search" placeholder="Filter tools" autocomplete="off"></p>' +
       CH.map(function (c) {
         var ts = TOOLS.filter(function (x) { return x.ch === c.n; }); if (!ts.length) return '';
-        return '<section class="tl"><h2>' + c.n + '. ' + esc(c.title) + '</h2><div class="stack">' + ts.map(function (x) { return '<a class="row row--sm tl__i" data-k="' + esc((x.name + ' ' + x.what).toLowerCase()) + '" href="#/tool/' + encodeURIComponent(x.id) + '"><span class="row__ico">' + icon('tool') + '</span><span><h3>' + esc(x.name) + '</h3><p>' + esc(x.what) + '</p></span><span></span></a>'; }).join('') + '</div></section>';
+        return '<section class="tl"><h2>' + chNum(c) + esc(c.title) + '</h2><div class="stack">' + ts.map(function (x) { return '<a class="row row--sm tl__i" data-k="' + esc((x.name + ' ' + x.what).toLowerCase()) + '" href="#/tool/' + encodeURIComponent(x.id) + '"><span class="row__ico">' + icon('tool') + '</span><span><h3>' + esc(x.name) + '</h3><p>' + esc(x.what) + '</p></span><span></span></a>'; }).join('') + '</div></section>';
       }).join(''));
   };
   AFTER.tools = function () {
@@ -1312,10 +1318,10 @@
   };
   VIEWS.tool = function (id) {
     var x = toolById(id); if (!x) return missingView();
-    return page(head(x.name, 'Chapter ' + x.ch + (x.p ? ' · book page ' + x.p : ''), ['#/tools', 'Tool library']) +
+    return page(head(x.name, chName(x.ch) + (x.p ? ' · book page ' + x.p : ''), ['#/tools', 'Tool library']) +
       '<div class="card"><p class="card__k">What it is</p><p>' + defined(x.what) + '</p>' + (x.when ? '<p class="card__k">When to use it</p><p>' + defined(x.when) + '</p>' : '') + '</div>' +
       (x.how && x.how.length ? '<h2>How to run it</h2><ol class="steps prose">' + x.how.map(function (s) { return '<li>' + defined(s) + '</li>'; }).join('') + '</ol>' : '') +
-      '<p class="actions"><a class="btn" href="#/chapter/' + x.ch + '">Chapter ' + x.ch + ' notes</a> <a class="btn" href="#/drill/tool">Practise: Which tool?</a></p>');
+      '<p class="actions"><a class="btn" href="#/chapter/' + x.ch + '">' + chName(x.ch) + ' notes</a> <a class="btn" href="#/drill/tool">Practise: Which tool?</a></p>');
   };
 
   /* ===================================================================================
@@ -1509,7 +1515,7 @@
     return page(head('Coping cards', 'The book’s ready-made coping cards, paraphrased, by chapter. A coping card is a short reminder the client reads when the old thought shows up.', ['#/practice', 'Practice']) +
       CH.map(function (c) {
         var cs = list.filter(function (x) { return x.ch === c.n; }); if (!cs.length) return '';
-        return '<h2>' + c.n + '. ' + esc(c.title) + '</h2><div class="cc">' + cs.map(function (x) { return '<div class="cc__c"><p class="cc__t">' + esc(x.title) + pg(x.p) + '</p><ul class="tight">' + x.lines.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul></div>'; }).join('') + '</div>';
+        return '<h2>' + chNum(c) + esc(c.title) + '</h2><div class="cc">' + cs.map(function (x) { return '<div class="cc__c"><p class="cc__t">' + esc(x.title) + pg(x.p) + '</p><ul class="tight">' + x.lines.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul></div>'; }).join('') + '</div>';
       }).join(''));
   };
 
@@ -1518,7 +1524,7 @@
   var CMP_PAIRS = [['panic', 'illness-anxiety'], ['gad', 'ocd'], ['social-anxiety', 'specific-phobia'], ['general-anxiety', 'anger'], ['relapse', 'self-harm'], ['general-anxiety', 'psychosis']];
   VIEWS.compare = function (a, b) {
     var A = byId(MODELS, a), B = byId(MODELS, b);
-    function sel(id, cur) { return '<label class="sr-only" for="' + id + '">' + (id === 'cmp-a' ? 'First model' : 'Second model') + '</label><select class="field" id="' + id + '"><option value="">Choose a model</option>' + CH.map(function (c) { var ms = MODELS.filter(function (m) { return m.ch === c.n; }); return ms.length ? '<optgroup label="' + c.n + '. ' + esc(c.title) + '">' + ms.map(function (m) { return '<option value="' + esc(m.id) + '"' + (m.id === cur ? ' selected' : '') + '>' + esc(m.title) + '</option>'; }).join('') + '</optgroup>' : ''; }).join('') + '</select>'; }
+    function sel(id, cur) { return '<label class="sr-only" for="' + id + '">' + (id === 'cmp-a' ? 'First model' : 'Second model') + '</label><select class="field" id="' + id + '"><option value="">Choose a model</option>' + CH.map(function (c) { var ms = MODELS.filter(function (m) { return m.ch === c.n; }); return ms.length ? '<optgroup label="' + chNum(c) + esc(c.title) + '">' + ms.map(function (m) { return '<option value="' + esc(m.id) + '"' + (m.id === cur ? ' selected' : '') + '>' + esc(m.title) + '</option>'; }).join('') + '</optgroup>' : ''; }).join('') + '</select>'; }
     function col(m) { return '<div class="cmp__c"><h2><a href="#/model/' + esc(m.id) + '">' + esc(m.title) + '</a>' + pg(m.p) + '</h2><ol class="cmp__s">' + m.steps.map(function (s) { return '<li><strong>' + esc(s.label) + '</strong><span>' + esc(s.detail) + '</span></li>'; }).join('') + '</ol></div>'; }
     return page(head('Compare models', 'Put two cognitive models side by side to see where the chains differ.', ['#/models', 'Model maps']) +
       '<div class="cmp__pick">' + sel('cmp-a', a) + sel('cmp-b', b) + '</div>' +
@@ -1600,7 +1606,7 @@
   ICONS.steps = '<path d="M4 19h5v-5h5V9h6"/><path d="M4 19V5"/>';
   CH.forEach(function (c) {
     subsOf(c.n).forEach(function (s) {
-      SEARCH_INDEX.push({ title: s.title, text: s.summary + ' ' + s.sections.map(function (x) { return x.h + ' ' + x.points.join(' '); }).join(' ') + ' ' + (s.interventions || []).map(function (x) { return x.name + ' ' + x.steps.join(' '); }).join(' '), href: '#/chapter/' + c.n + '/' + s.id, kind: 'Chapter ' + c.n });
+      SEARCH_INDEX.push({ title: s.title, text: s.summary + ' ' + s.sections.map(function (x) { return x.h + ' ' + x.points.join(' '); }).join(' ') + ' ' + (s.interventions || []).map(function (x) { return x.name + ' ' + x.steps.join(' '); }).join(' '), href: '#/chapter/' + c.n + '/' + s.id, kind: chName(c.n) });
     });
   });
   (DEEP.walks || []).forEach(function (w) { SEARCH_INDEX.push({ title: w.title, text: w.kase + ' ' + w.steps.map(function (s) { return s.what; }).join(' ') + ' ' + w.lesson, href: '#/walk/' + w.id, kind: 'Case walkthrough' }); });
@@ -1636,13 +1642,13 @@
     var subs = subsOf(c.n), at = -1; subs.forEach(function (s, i) { if (s.id === id) at = i; });
     if (at < 0) return missingView();
     var s = subs[at], rd = store.get('subread', null) || {}, m = s.model ? byId(MODELS, s.model) : null, k = c.n + ':' + s.id;
-    return page(head(s.title, 'Chapter ' + c.n + ', part ' + (at + 1) + ' of ' + subs.length + ' · book pages ' + s.pages, ['#/chapter/' + c.n, 'Chapter ' + c.n + ': ' + c.title]) +
+    return page(head(s.title, chName(c.n) + ', part ' + (at + 1) + ' of ' + subs.length + ' · book pages ' + s.pages, ['#/chapter/' + c.n, chName(c.n) + ': ' + c.title]) +
       '<p class="lead">' + defined(s.summary) + '</p>' +
       '<p class="actions">' + (m ? '<a class="btn" href="#/model/' + esc(m.id) + '">Model map</a> ' : '') + '<button type="button" class="btn" data-subread="' + esc(k) + '" aria-pressed="' + (!!rd[k]) + '">' + (rd[k] ? 'Marked as read' : 'Mark as read') + '</button></p>' +
       secBlock(s.sections.map(function (x, i) { return { id: 's-' + (i + 1), h: x.h }; }), notesHTML(s.sections, 's-')) +
       ((s.interventions || []).length ? '<h2>Interventions, step by step</h2>' + s.interventions.map(function (x) { return '<details class="iv"><summary>' + esc(x.name) + pg(x.p) + '</summary><ol class="steps">' + x.steps.map(function (st) { return '<li>' + defined(st) + '</li>'; }).join('') + '</ol></details>'; }).join('') : '') +
       ((s.pitfalls || []).length ? '<div class="callout callout--caution"><p class="callout__title">Watch for</p><ul class="tight">' + s.pitfalls.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>' : '') +
-      '<p class="actions">' + (at > 0 ? '<a class="btn" href="#/chapter/' + c.n + '/' + esc(subs[at - 1].id) + '">‹ ' + esc(subs[at - 1].title) + '</a> ' : '') + (at < subs.length - 1 ? '<a class="btn btn--solid" href="#/chapter/' + c.n + '/' + esc(subs[at + 1].id) + '">' + esc(subs[at + 1].title) + ' ›</a>' : '<a class="btn btn--solid" href="#/chapter/' + c.n + '">Back to Chapter ' + c.n + '</a>') + '</p>');
+      '<p class="actions">' + (at > 0 ? '<a class="btn" href="#/chapter/' + c.n + '/' + esc(subs[at - 1].id) + '">‹ ' + esc(subs[at - 1].title) + '</a> ' : '') + (at < subs.length - 1 ? '<a class="btn btn--solid" href="#/chapter/' + c.n + '/' + esc(subs[at + 1].id) + '">' + esc(subs[at + 1].title) + ' ›</a>' : '<a class="btn btn--solid" href="#/chapter/' + c.n + '">Back to ' + chName(c.n) + '</a>') + '</p>');
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('[data-subread]') : null; if (!b) return;
@@ -1657,14 +1663,14 @@
   VIEWS.walk = function (id) {
     var w = byId(DEEP.walks || [], id); if (!w) return missingView();
     wk = { w: w, n: 1 };
-    return page(head(w.title, 'How the book does it · Chapter ' + w.ch + (w.p ? ' · book page ' + w.p : ''), ['#/chapter/' + w.ch, 'Chapter ' + w.ch]) +
+    return page(head(w.title, 'How the book does it · ' + chName(w.ch) + (w.p ? ' · book page ' + w.p : ''), ['#/chapter/' + w.ch, chName(w.ch)]) +
       '<div class="card vign"><p class="card__k">The case</p><p>' + esc(w.kase) + '</p></div><div id="wk-root"></div>');
   };
   function wkRender(focus) {
     var root = $('#wk-root'); if (!root || !wk) return;
     var w = wk.w, all = wk.n >= w.steps.length;
     root.innerHTML = '<ol class="chain">' + w.steps.slice(0, wk.n).map(function (s, i) { return '<li class="chain__n' + (/question|intervention|clinician|homework/i.test(s.stage) ? ' chain__n--do' : '') + '"><span class="chain__k">' + (i + 1) + '. ' + esc(s.stage) + '</span>' + defined(s.what) + '</li>'; }).join('') + '</ol>' +
-      (all ? '<div class="callout callout--good"><p class="callout__title">The lesson</p>' + esc(w.lesson) + '</div><p class="actions"><a class="btn btn--solid" href="#/chapter/' + w.ch + '">Back to Chapter ' + w.ch + '</a> <button type="button" class="btn" id="wk-again">Go through it again</button></p>'
+      (all ? '<div class="callout callout--good"><p class="callout__title">The lesson</p>' + esc(w.lesson) + '</div><p class="actions"><a class="btn btn--solid" href="#/chapter/' + w.ch + '">Back to ' + chName(w.ch) + '</a> <button type="button" class="btn" id="wk-again">Go through it again</button></p>'
         : '<p class="muted">Step ' + wk.n + ' of ' + w.steps.length + '. Before you go on: what would you expect next, or what would you do?</p><p class="actions"><button type="button" class="btn btn--solid" id="wk-next">Show the next step</button> <button type="button" class="link-btn" id="wk-all">Show all</button></p>');
     var nx = $('#wk-next'); if (nx) { nx.addEventListener('click', function () { wk.n++; wkRender(true); }); if (focus) nx.focus({ preventScroll: true }); }
     var al = $('#wk-all'); if (al) al.addEventListener('click', function () { wk.n = w.steps.length; wkRender(); });
