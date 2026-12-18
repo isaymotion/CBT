@@ -1,0 +1,658 @@
+{
+ "n": 12,
+ "bonus": true,
+ "title": "Cognitive behavior therapy overview",
+ "pages": "",
+ "source": {
+  "short": "StatPearls: Chand, Kuckel & Huecker, 2023",
+  "cite": "Chand SP, Kuckel DP, Huecker MR. Cognitive Behavior Therapy. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; last update May 23, 2023. Bookshelf ID NBK470241.",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK470241/",
+  "license": "The original article is distributed under CC BY-NC-ND 4.0. These are short paraphrased study notes, not the article itself. Read the original for the full text and references. Its terms differ in places from the book's, for example core beliefs and intermediate beliefs."
+ },
+ "notes": [
+  {
+   "h": "What CBT is and where it works",
+   "points": [
+    "Aaron Beck developed cognitive behavior therapy, first called cognitive therapy, in the 1960s.",
+    "Outcome studies support it for depression, anxiety disorders, eating disorders, substance abuse and personality disorders.",
+    "It also works as an add-on to medication in serious mental disorders such as bipolar disorder and schizophrenia.",
+    "Versions exist, and have been studied, for children, adolescents and adults, and for couples and families.",
+    "Its efficacy extends to non-psychiatric conditions: irritable bowel syndrome, chronic fatigue syndrome, fibromyalgia, insomnia, migraine and other chronic pain conditions."
+   ]
+  },
+  {
+   "h": "Origins",
+   "points": [
+    "Beck noticed that his depressed patients often voiced thoughts that lacked validity, and that their thinking showed characteristic cognitive distortions.",
+    "These observations led him to see depression less as a disorder of mood and more as a disorder of cognition, and he set out a new cognitive theory of depression.",
+    "He published a study showing that cognitive therapy worked, and then the treatment manual Cognitive Therapy for Depression (Beck, Rush, Shaw and Emery, 1979).",
+    "Pairing a detailed treatment manual with outcome research was new in psychotherapy. Before this only behavior therapists had done it, and only for discrete behavioral problems.",
+    "Doing the same for a more complex treatment with cognitive, emotional and behavioral parts made Beck's work the model for what was later called an empirically validated psychological treatment.",
+    "Other clinicians then built and tested protocols for specific disorders. As behavioral strategies were added, the name changed from cognitive therapy to cognitive behavior therapy.",
+    "CBT is now the most extensively researched psychotherapy, with several evidence-based treatment protocols."
+   ]
+  },
+  {
+   "h": "The cognitive model and automatic thoughts",
+   "points": [
+    "CBT rests on a simple model of how cognition, emotion and behavior relate to one another.",
+    "The model stresses three aspects of cognition: automatic thoughts, cognitive distortions, and underlying beliefs or schemas.",
+    "Automatic thoughts are a person's immediate, unplanned interpretations of events. They shape both the emotion and the action that follow.",
+    "Example: a friend passes you in the hallway without a greeting. Thinking \"he hates me\" is likely to leave you upset and avoiding him next time.",
+    "The same event with the thought \"he is in a hurry\" brings little concern and no avoidance.",
+    "The therapy is built on the observation that dysfunctional automatic thoughts, which are exaggerated, distorted, mistaken or otherwise unrealistic, play a major part in psychopathology."
+   ]
+  },
+  {
+   "h": "Cognitive distortions",
+   "points": [
+    "Cognitive distortions are errors in logic. They are common in people with psychological disorders and lead to wrong conclusions.",
+    "Dichotomous thinking sorts things into two exclusive categories with nothing in between. Overgeneralization turns isolated cases into sweeping rules.",
+    "Selective abstraction attends only to certain aspects, usually the negative or upsetting ones, and ignores the rest.",
+    "Disqualifying the positive throws out good experiences that clash with a negative view. Minimization accepts positives as real but treats them as unimportant.",
+    "Mind reading assumes what others think or intend. Fortune telling predicts how things will turn out before they happen.",
+    "Catastrophizing fixes on the worst outcome however unlikely, or treats a merely uncomfortable situation as unbearable or impossible.",
+    "Emotional reasoning bases decisions and arguments on feelings in place of objective reality.",
+    "\"Should\" statements dwell on how things ought to be over how they are, or apply rigid rules whatever the circumstances.",
+    "Personalization, blame or attribution assumes complete or direct responsibility for a bad outcome. When the same is applied consistently to other people, the distortion is blame."
+   ]
+  },
+  {
+   "h": "Underlying beliefs",
+   "points": [
+    "Underlying beliefs shape how events are perceived and interpreted. These belief systems, or schemas, form through life experience.",
+    "Schemas are described as templates or rules for processing information. They lie beneath automatic thoughts, which are the most superficial layer.",
+    "CBT works with beliefs at two levels: core beliefs and intermediate beliefs.",
+    "Core beliefs are the central ideas about the self and the world, and the most fundamental level. They are global, rigid and overgeneralized.",
+    "Examples of dysfunctional core beliefs are seeing oneself as unlovable or inadequate, or seeing the world as hostile and dangerous.",
+    "Intermediate beliefs are assumptions, attitudes and rules, and core beliefs influence how they develop.",
+    "Examples: needing to always please others in order to be accepted, having to excel at everything to count as adequate, or keeping contact with people to a minimum."
+   ]
+  },
+  {
+   "h": "How treatment is run",
+   "points": [
+    "CBT is structured, didactic and goal-oriented. It is hands-on and practical.",
+    "Therapist and patient collaborate to change patterns of thinking and behavior so that mood and daily living improve.",
+    "Treatment protocols are chosen to fit the diagnosis and the patient's problems, and most CBT therapists tailor the therapy to the individual.",
+    "It starts with assessment and the beginning of an individualized conceptualization. This is built up from session to session and shared with the patient at a suitable point later in therapy.",
+    "The approach is explained to the patient very early.",
+    "The problem list and the goals are agreed together in the first or second session, and the problems given priority are worked on first.",
+    "A typical course is weekly sessions of about 60 minutes for 8 to 12 weeks."
+   ]
+  },
+  {
+   "h": "Structure of each session",
+   "points": [
+    "Every session opens with a brief update and a mood check.",
+    "Next comes a bridge from the previous session, to keep continuity.",
+    "The agenda is set collaboratively.",
+    "Homework from between sessions is reviewed before any problem is discussed.",
+    "The agenda items are then worked through, punctuated by feedback and summaries.",
+    "The session closes with new homework and a final summary."
+   ]
+  },
+  {
+   "h": "CBT in practice: anxiety, depression and ADHD",
+   "points": [
+    "Generalized anxiety disorder: CBT often works on replacing negative automatic thoughts. It can be used alone or with medication.",
+    "SSRIs are the usual first-line medication for anxiety, because benzodiazepines carry a greater risk of adverse outcomes.",
+    "Panic disorder: CBT may include desensitization to the triggers that provoke anxiety. A possible adverse effect is a temporary, mild rise in anxiety.",
+    "Chronic depression: CBT combined with an antidepressant is more effective than either one alone.",
+    "When a depressed patient has stopped doing things that used to bring pleasure, CBT may begin by restarting positive activities to overcome inertia.",
+    "ADHD: behavioral therapy is the recommended first treatment for children under 6. From age 6, stimulant medication is the recommended first intervention.",
+    "Behavioral treatment is still recommended for older children with ADHD, especially when medication works poorly or causes adverse effects.",
+    "Behavioral interventions for ADHD include parent training and classroom behavior management: clear rules and expectations, appropriate rewards and punishments, and daily feedback."
+   ]
+  },
+  {
+   "h": "Use across the care team",
+   "points": [
+    "CBT is often used together with pharmacological treatment to get the best outcomes.",
+    "It has been shown to add benefit to medication, or to give outcomes similar to medication alone.",
+    "Refer patients with psychiatric disorders to a mental health nurse, who can explain the treatment options.",
+    "Primary care physicians are encouraged to build working relationships with behavior therapists, and to introduce CBT and monitor its progress.",
+    "An interprofessional team approach gives the best outcomes."
+   ]
+  }
+ ],
+ "highYield": [
+  "Aaron Beck developed CBT in the 1960s after observing invalid thoughts and cognitive distortions in depressed patients.",
+  "Beck came to view depression as a cognitive disorder more than a mood disorder.",
+  "The cognitive model stresses three aspects of cognition: automatic thoughts, cognitive distortions, and underlying beliefs or schemas.",
+  "Automatic thoughts are immediate, unplanned interpretations of events that shape emotion and behavior.",
+  "Core beliefs are global, rigid and overgeneralized ideas about the self and the world, and are the most fundamental level of belief.",
+  "Intermediate beliefs are assumptions, attitudes and rules shaped by the core beliefs.",
+  "CBT is structured, didactic, goal-oriented and collaborative.",
+  "Session order: update and mood check, bridge, agenda, homework review, agenda items with feedback and summaries, new homework, final summary.",
+  "Problems and goals are agreed in the first or second session, and the conceptualization is shared later in therapy.",
+  "A typical course is weekly 60-minute sessions for 8 to 12 weeks.",
+  "In chronic depression, CBT plus an antidepressant beats either alone.",
+  "For ADHD, behavioral therapy comes first under age 6, and stimulants come first from age 6."
+ ],
+ "glossary": [
+  {
+   "term": "cognitive behavior therapy",
+   "def": "A structured, goal-oriented and collaborative psychotherapy developed by Aaron Beck that changes patterns of thinking and behavior to improve mood and functioning."
+  },
+  {
+   "term": "cognitive distortions",
+   "def": "Errors in logic, common in psychological disorders, that lead a person to wrong conclusions."
+  },
+  {
+   "term": "schema",
+   "def": "A belief system formed through life experience that acts as a template or rule for processing information and lies beneath automatic thoughts."
+  },
+  {
+   "term": "dichotomous thinking",
+   "def": "Seeing things in two mutually exclusive categories with no shades of gray."
+  },
+  {
+   "term": "overgeneralization",
+   "def": "Using isolated cases to make wide generalizations."
+  },
+  {
+   "term": "selective abstraction",
+   "def": "Focusing only on certain aspects of something, usually negative or upsetting ones, while ignoring the rest."
+  },
+  {
+   "term": "disqualifying the positive",
+   "def": "Discounting positive experiences because they conflict with one's negative views."
+  },
+  {
+   "term": "mind reading",
+   "def": "Assuming what other people think or intend."
+  },
+  {
+   "term": "fortune telling",
+   "def": "Predicting how things will turn out before they happen."
+  },
+  {
+   "term": "minimization",
+   "def": "Treating positive characteristics or experiences as real but insignificant."
+  },
+  {
+   "term": "catastrophizing",
+   "def": "Focusing on the worst possible outcome however unlikely, or treating an uncomfortable situation as unbearable or impossible."
+  },
+  {
+   "term": "emotional reasoning",
+   "def": "Basing decisions and arguments on how one feels in place of objective reality."
+  },
+  {
+   "term": "should statements",
+   "def": "Concentrating on how things should or ought to be over the actual situation, or applying rigid rules whatever the circumstances."
+  },
+  {
+   "term": "personalization",
+   "def": "Assuming complete or direct responsibility for a negative outcome. Applied consistently to others, the distortion is blame."
+  },
+  {
+   "term": "empirically validated psychological treatment",
+   "def": "A treatment with a detailed protocol manual whose efficacy has been shown in outcome research. Beck's cognitive therapy was the pioneering model."
+  },
+  {
+   "term": "bridging",
+   "def": "The part of a CBT session that links back to the previous session to keep continuity."
+  }
+ ],
+ "cards": [
+  {
+   "q": "Who developed CBT, and in which decade?",
+   "a": "Aaron Beck, in the 1960s. It was first called cognitive therapy."
+  },
+  {
+   "q": "What did Beck notice in his depressed patients that led to cognitive therapy?",
+   "a": "They often voiced thoughts that lacked validity, and their thinking showed characteristic cognitive distortions."
+  },
+  {
+   "q": "How did Beck come to view depression?",
+   "a": "Less as a mood disorder and more as a cognitive disorder."
+  },
+  {
+   "q": "Which manual did Beck and colleagues publish in 1979?",
+   "a": "Cognitive Therapy for Depression (Beck, Rush, Shaw and Emery)."
+  },
+  {
+   "q": "What was innovative about how Beck introduced cognitive therapy?",
+   "a": "He paired a detailed treatment manual with outcome research, for a complex treatment with cognitive, emotional and behavioral parts."
+  },
+  {
+   "q": "Why did the name change from cognitive therapy to cognitive behavior therapy?",
+   "a": "Behavioral strategies were incorporated into the treatment."
+  },
+  {
+   "q": "Name three non-psychiatric conditions in which CBT has established efficacy.",
+   "a": "Any three of: irritable bowel syndrome, chronic fatigue syndrome, fibromyalgia, insomnia, migraine and other chronic pain conditions."
+  },
+  {
+   "q": "In which serious mental disorders is CBT effective as an adjunct to medication?",
+   "a": "Bipolar disorder and schizophrenia."
+  },
+  {
+   "q": "What three aspects of cognition does the cognitive model emphasize?",
+   "a": "Automatic thoughts, cognitive distortions, and underlying beliefs or schemas."
+  },
+  {
+   "q": "What are automatic thoughts?",
+   "a": "A person's immediate, unpremeditated interpretations of events. They shape emotions and actions."
+  },
+  {
+   "q": "In the hallway example, how do the two automatic thoughts lead to different outcomes?",
+   "a": "\"He hates me\" leads to feeling upset and avoiding the friend. \"He is in a hurry\" leads to little concern and no avoidance."
+  },
+  {
+   "q": "What makes an automatic thought dysfunctional?",
+   "a": "It is exaggerated, distorted, mistaken or otherwise unrealistic."
+  },
+  {
+   "q": "What are cognitive distortions?",
+   "a": "Errors in logic that lead to erroneous conclusions. They are prevalent in psychological disorders."
+  },
+  {
+   "q": "Define dichotomous thinking.",
+   "a": "Seeing things as two mutually exclusive categories with no shades of gray between them."
+  },
+  {
+   "q": "Define selective abstraction.",
+   "a": "Attending only to certain aspects of something, usually negative or upsetting, and ignoring the rest."
+  },
+  {
+   "q": "How does disqualifying the positive differ from minimization?",
+   "a": "Disqualifying the positive discounts good experiences altogether. Minimization accepts them as real but treats them as insignificant."
+  },
+  {
+   "q": "How does mind reading differ from fortune telling?",
+   "a": "Mind reading assumes others' thoughts and intentions. Fortune telling predicts outcomes before they happen."
+  },
+  {
+   "q": "What are the two forms of catastrophizing?",
+   "a": "Focusing on the worst possible outcome however unlikely, and thinking a situation is unbearable or impossible when it is only uncomfortable."
+  },
+  {
+   "q": "Define emotional reasoning.",
+   "a": "Making decisions and arguments from how you feel, not from objective reality."
+  },
+  {
+   "q": "What are \"should\" statements?",
+   "a": "Focusing on what should or ought to be over the actual situation, or holding rigid rules that are applied in all circumstances."
+  },
+  {
+   "q": "In personalization, blame or attribution, when is blame the distortion?",
+   "a": "When responsibility for negative outcomes is consistently placed on other people."
+  },
+  {
+   "q": "What are schemas, and how do they form?",
+   "a": "Belief systems that act as templates or rules for information processing. They take shape through life experiences."
+  },
+  {
+   "q": "At what two levels does CBT understand beliefs?",
+   "a": "Core beliefs and intermediate beliefs."
+  },
+  {
+   "q": "Describe core beliefs.",
+   "a": "Central ideas about the self and the world. They are the most fundamental level and are global, rigid and overgeneralized."
+  },
+  {
+   "q": "Give two examples of dysfunctional core beliefs.",
+   "a": "Any two of: seeing oneself as unlovable, seeing oneself as inadequate, or seeing the world as hostile and dangerous."
+  },
+  {
+   "q": "What do intermediate beliefs consist of?",
+   "a": "Assumptions, attitudes and rules. Core beliefs influence how they develop."
+  },
+  {
+   "q": "Which four words describe CBT as a form of therapy?",
+   "a": "Structured, didactic, goal-oriented and collaborative."
+  },
+  {
+   "q": "When is the case conceptualization shared with the patient?",
+   "a": "It is built from session to session and shared at an appropriate time later in therapy."
+  },
+  {
+   "q": "When are the problems and goals for therapy decided?",
+   "a": "Collaboratively in the first or second session. Prioritized problems are worked on first."
+  },
+  {
+   "q": "List the order of a CBT session.",
+   "a": "Brief update and mood check, bridge from the last session, agenda, homework review, agenda items with feedback and summaries, new homework, final summary."
+  },
+  {
+   "q": "What must be reviewed before discussing any problem in a session?",
+   "a": "The homework the patient did between sessions."
+  },
+  {
+   "q": "How long is a typical course of CBT?",
+   "a": "About 60-minute sessions once a week for 8 to 12 weeks."
+  },
+  {
+   "q": "What is a possible adverse effect of desensitization in panic disorder?",
+   "a": "A temporary, mild increase in anxiety."
+  },
+  {
+   "q": "Why are SSRIs typically first-line medication over benzodiazepines in anxiety?",
+   "a": "Benzodiazepines carry a greater risk of adverse outcomes."
+  },
+  {
+   "q": "What is the most effective approach to chronic depression?",
+   "a": "CBT combined with antidepressant medication, which is more effective than either alone."
+  },
+  {
+   "q": "Where may CBT start for a depressed patient who has stopped pleasurable activities?",
+   "a": "With restarting positive activities, to overcome inertia."
+  },
+  {
+   "q": "What is the recommended initial treatment for ADHD by age?",
+   "a": "Behavioral therapy under 6 years. Stimulant medication from 6 years."
+  },
+  {
+   "q": "What do behavioral interventions for ADHD include?",
+   "a": "Parent training and classroom behavior management, with clear rules and expectations, appropriate rewards and punishments, and daily feedback."
+  },
+  {
+   "q": "How does CBT compare with medication alone?",
+   "a": "It has been shown to add benefit or to give similar outcomes, and is often combined with medication for the best results."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The cognitive model emphasizes which three aspects of cognition?",
+   "opts": [
+    "Automatic thoughts, cognitive distortions, underlying beliefs",
+    "Id, ego, superego",
+    "Empathy, congruence, unconditional positive regard",
+    "Attention, memory, executive function"
+   ],
+   "a": 0,
+   "why": "The article names automatic thoughts, cognitive distortions and underlying beliefs or schemas."
+  },
+  {
+   "q": "Beck's observations led him to view depression primarily as:",
+   "opts": [
+    "A disorder of mood",
+    "A disorder of personality",
+    "A disorder of cognition",
+    "A disorder of behavior"
+   ],
+   "a": 2,
+   "why": "He began to see depression less as a mood disorder and more as a cognitive disorder."
+  },
+  {
+   "q": "What made Beck's work a model for empirically validated psychological treatment?",
+   "opts": [
+    "He rejected the use of manuals",
+    "He combined a detailed treatment manual with outcome research",
+    "He limited treatment to discrete behavioral problems",
+    "He relied only on case reports"
+   ],
+   "a": 1,
+   "why": "Pairing a protocol manual with outcome research, for a complex treatment, was the innovation."
+  },
+  {
+   "q": "Automatic thoughts are best described as:",
+   "opts": [
+    "Deliberate conclusions reached after reflection",
+    "Global and rigid ideas about the self",
+    "Rules and attitudes shaped by core beliefs",
+    "Immediate, unpremeditated interpretations of events"
+   ],
+   "a": 3,
+   "why": "They are a person's immediate, unplanned interpretations, and they shape emotion and action."
+  },
+  {
+   "q": "Attending only to some aspects of a situation, usually the negative or upsetting ones, and ignoring everything else is:",
+   "opts": [
+    "Fortune telling",
+    "Selective abstraction",
+    "Dichotomous thinking",
+    "Emotional reasoning"
+   ],
+   "a": 1,
+   "why": "This is selective abstraction as the article defines it."
+  },
+  {
+   "q": "Seeing things in two mutually exclusive categories with no shades of gray is:",
+   "opts": [
+    "Dichotomous thinking",
+    "Overgeneralization",
+    "Minimization",
+    "Personalization"
+   ],
+   "a": 0,
+   "why": "That is the article's definition of dichotomous thinking."
+  },
+  {
+   "q": "Which distortion treats positive experiences as real but insignificant?",
+   "opts": [
+    "Disqualifying the positive",
+    "Mind reading",
+    "Minimization",
+    "Catastrophizing"
+   ],
+   "a": 2,
+   "why": "Minimization accepts the positive as real but unimportant. Disqualifying the positive discounts it."
+  },
+  {
+   "q": "Making decisions and arguments based on how you feel, not on objective reality, is:",
+   "opts": [
+    "Should statements",
+    "Fortune telling",
+    "Selective abstraction",
+    "Emotional reasoning"
+   ],
+   "a": 3,
+   "why": "That is the article's definition of emotional reasoning."
+  },
+  {
+   "q": "Which statement about core beliefs is correct?",
+   "opts": [
+    "They are the most superficial layer of cognition",
+    "They are global, rigid and overgeneralized",
+    "They consist of assumptions, attitudes and rules",
+    "They are immediate interpretations of events"
+   ],
+   "a": 1,
+   "why": "Core beliefs are the most fundamental level and are global, rigid and overgeneralized. Assumptions, attitudes and rules are intermediate beliefs."
+  },
+  {
+   "q": "\"To be accepted, I should always please others\" is an example of:",
+   "opts": [
+    "An intermediate belief",
+    "A core belief",
+    "An automatic thought",
+    "A schema-free observation"
+   ],
+   "a": 0,
+   "why": "The article lists it among dysfunctional intermediate beliefs, which are assumptions, attitudes and rules."
+  },
+  {
+   "q": "What comes first in every CBT session?",
+   "opts": [
+    "Setting the agenda",
+    "Reviewing homework",
+    "A brief update and mood check",
+    "A final summary"
+   ],
+   "a": 2,
+   "why": "The session always starts with a brief update and a check on mood."
+  },
+  {
+   "q": "In the session structure, what follows the mood check?",
+   "opts": [
+    "New homework",
+    "Work on agenda items",
+    "Final summary",
+    "Bridging from the previous session"
+   ],
+   "a": 3,
+   "why": "The bridge from the previous session comes next, to establish continuity, before the agenda is set."
+  },
+  {
+   "q": "When are the problems and goals for therapy decided?",
+   "opts": [
+    "Collaboratively in the first or second session",
+    "By the therapist before the first session",
+    "Only after the conceptualization is shared",
+    "At the end of treatment"
+   ],
+   "a": 0,
+   "why": "They are decided collaboratively in the first or second session, and prioritized problems are worked on first."
+  },
+  {
+   "q": "A typical course of CBT is:",
+   "opts": [
+    "Daily 30-minute sessions for 2 weeks",
+    "Weekly sessions of about 60 minutes for 8 to 12 weeks",
+    "Monthly sessions for 2 years",
+    "A single extended session"
+   ],
+   "a": 1,
+   "why": "The article gives approximately 60-minute weekly sessions for 8 to 12 weeks."
+  },
+  {
+   "q": "For chronic depression, which approach is most effective?",
+   "opts": [
+    "CBT alone",
+    "Antidepressant alone",
+    "CBT combined with an antidepressant",
+    "Neither has any effect"
+   ],
+   "a": 2,
+   "why": "The combination is more effective than either intervention alone."
+  },
+  {
+   "q": "What is the recommended initial treatment for ADHD in a 4-year-old?",
+   "opts": [
+    "Stimulant medication",
+    "An SSRI",
+    "Desensitization",
+    "Behavioral therapy"
+   ],
+   "a": 3,
+   "why": "Behavioral therapy is first for children under 6. Stimulants are the initial intervention from age 6."
+  },
+  {
+   "q": "A potential adverse effect of desensitization in panic disorder is:",
+   "opts": [
+    "A temporary mild increase in anxiety",
+    "Permanent worsening of panic",
+    "Dependence",
+    "Loss of insight"
+   ],
+   "a": 0,
+   "why": "The article notes a temporary, mild increase in anxiety."
+  },
+  {
+   "q": "Why did \"cognitive therapy\" become \"cognitive behavior therapy\"?",
+   "opts": [
+    "Beck abandoned the cognitive model",
+    "Behavioral strategies were incorporated",
+    "It was merged with psychoanalysis",
+    "It became limited to children"
+   ],
+   "a": 1,
+   "why": "The term changed as behavioral strategies were added to the treatment."
+  }
+ ],
+ "models": [
+  {
+   "id": "cbt-hallway",
+   "title": "From event to reaction: the hallway example",
+   "intro": "The article's illustration of the cognitive model. The same event leads to different feelings and actions depending on the automatic thought.",
+   "steps": [
+    {
+     "label": "Event",
+     "detail": "A friend passes you in the hallway and does not say hello."
+    },
+    {
+     "label": "Automatic thought",
+     "detail": "An immediate, unplanned interpretation, such as \"he hates me\" or \"I have done something to anger him\"."
+    },
+    {
+     "label": "Emotion",
+     "detail": "Mood is affected and you feel upset."
+    },
+    {
+     "label": "Behavior",
+     "detail": "You act in an avoidant way the next time you see him."
+    }
+   ],
+   "notes": [
+    "With the alternative thought \"he is in a hurry\" there is little concern and no avoidance.",
+    "Dysfunctional automatic thoughts are exaggerated, distorted, mistaken or otherwise unrealistic."
+   ]
+  },
+  {
+   "id": "cbt-belief-levels",
+   "title": "Levels of belief, from schema to automatic thought",
+   "intro": "How the article layers cognition: deeper beliefs formed by experience shape the rules a person lives by, which shape the thoughts that surface in the moment.",
+   "steps": [
+    {
+     "label": "Life experiences",
+     "detail": "Belief systems or schemas take shape as a person goes through life."
+    },
+    {
+     "label": "Core beliefs",
+     "detail": "Central ideas about the self and the world. Global, rigid and overgeneralized, such as \"I am inadequate\"."
+    },
+    {
+     "label": "Intermediate beliefs",
+     "detail": "Assumptions, attitudes and rules shaped by the core beliefs, such as having to excel at everything to be adequate."
+    },
+    {
+     "label": "Automatic thoughts",
+     "detail": "The most superficial layer: immediate interpretations of events, often carrying cognitive distortions."
+    },
+    {
+     "label": "Emotion and behavior",
+     "detail": "Automatic thoughts shape the feelings and actions that follow."
+    }
+   ],
+   "notes": [
+    "Schemas act as templates or rules for information processing."
+   ]
+  },
+  {
+   "id": "cbt-session-order",
+   "title": "Order of a CBT session (StatPearls)",
+   "intro": "The session structure as this article lists it, from opening to close.",
+   "steps": [
+    {
+     "label": "Update and mood check",
+     "detail": "A brief update and a check on mood open every session."
+    },
+    {
+     "label": "Bridge",
+     "detail": "A link back to the previous session keeps continuity."
+    },
+    {
+     "label": "Agenda",
+     "detail": "What will be covered is set collaboratively."
+    },
+    {
+     "label": "Homework review",
+     "detail": "Between-session homework is reviewed before any problem is discussed."
+    },
+    {
+     "label": "Agenda items",
+     "detail": "Issues are discussed, punctuated by feedback and summaries."
+    },
+    {
+     "label": "New homework",
+     "detail": "Further homework is set."
+    },
+    {
+     "label": "Final summary",
+     "detail": "The session ends with a final summary."
+    }
+   ],
+   "notes": [
+    "Compare with the book's session structure in Chapter 3 and the Session structure sequencer."
+   ]
+  }
+ ],
+ "tools": [],
+ "whichTool": [],
+ "socratic": [],
+ "copingCards": []
+}

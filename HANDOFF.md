@@ -1,4 +1,4 @@
-# CBT Trainer: handoff (18 Dec 2026, after v1.5.0)
+# CBT Trainer: handoff (18 Dec 2026, after v1.6.0)
 
 ## 1. Project and audience
 Study app for Dr. Isabella Navarro (incoming first-year psychiatry resident, MMWGH) and fellow residents, built from ONE book: *The Comprehensive Clinician's Guide to Cognitive Behavioral Therapy* (Sokol & Fox, 2019, 10 chapters, 240 pages).
@@ -12,7 +12,7 @@ Study app for Dr. Isabella Navarro (incoming first-year psychiatry resident, MMW
 - Items not taken from the book's own examples are tagged `src: "practice"` and shown as "Practice item".
 - Attribution, exact: `App created by Isabella Navarro, MD. Latest version <Month YYYY>. isaymotion@gmail.com`.
 - Storage prefix `ct:v1:`; cache prefix `cbt-`; hue teal (185). Icon is her pixel-art image on dark slate `#33434F` (source `icon-src.png`).
-- Bonus chapters are the one exception to "only the book": she may attach another source and ask for a bonus chapter. It is numbered from 11, labelled "Bonus chapter" everywhere (never "Chapter 11"), carries no page numbers, and credits its source on the chapter page, in the footer disclaimer and in the README. Same paraphrase rule, checked against the source text.
+- Bonus chapters are the one exception to "only the book": she may attach another source and ask for a bonus chapter. It is numbered from 11, labelled "Bonus 1", "Bonus 2", ... everywhere (never "Chapter 11"; the number is `n - 10`), carries no page numbers, and credits its source on the chapter page, in the footer disclaimer and in the README. Same paraphrase rule, checked against the source text.
 - No patient data anywhere; worksheets and write-up carry de-identify notices.
 - Tagalog wording is original, NOT from the book, marked draft until she reviews it.
 - Her preference: use subagents (Sonnet) for extraction and other simple work; keep design, clinical decisions and final review yourself.
@@ -73,14 +73,15 @@ Passing: `PASS` from both check scripts; smoke prints `phone errors []` and `des
 | 1.3.0 | Problem list and goals + rewrite drill, PD belief table + drill, CT-R notes | pushed |
 | 1.4.0 | Section list beside the text, Jump to a section bar, Aa > Section list (released from another chat; not in `src/`) | pushed |
 | 1.5.0 | Bonus chapter 11: Person-centered therapy (Rogerian therapy), from Yao & Kabir, StatPearls 2023 (NBK589708): 11 note sections, 29 cards, 14 quiz, 13 glossary terms, 2 model maps, 2 tools | pushed |
-Counts: 496 cards, 258 quiz, 187 glossary terms, 35 models, 145 tools, 112 Socratic questions, 25 coping cards, 20 Tagalog drafts.
+| 1.6.0 | Bonus 2 (chapter 12): Cognitive behavior therapy overview, from Chand, Kuckel & Huecker, StatPearls 2023 (NBK470241): 9 note sections, 39 cards, 18 quiz, 16 glossary terms, 3 model maps, no tools. Bonus chapters renumbered Bonus 1 / Bonus 2 | pushed |
+Counts: 535 cards, 276 quiz, 203 glossary terms, 38 models, 145 tools, 112 Socratic questions, 25 coping cards, 20 Tagalog drafts.
 
 ## 7. Next steps (awaiting her choice of 2 to 4)
 1. Her review of the 20 Tagalog drafts (edit the `tagalog` list in `build_extras.py`, rebuild). IN PROGRESS: she chose this step and was shown all 20 on 18 Dec; waiting for her edits (unmentioned numbers count as approved) and her answer on whether the "draft" label comes off. Claude flagged 1 (loses the "trigger" sense), 9 (adds "kung totoo po iyon" and "bilang tao"), 10 and 20 ("nababagabag", "takdang gawain" may be stiff) and 11 (long).
 2. Usap Tayo (repo isaymotion/Tagalog): add a link or deep link to CBT Trainer's `#/tagalog`.
 3. Write-up coach: load a PsychInterview case export (repo case-psychinterview; read its export format first).
 4. Add CBT Trainer (`https://isaymotion.github.io/CBT/`) to `APP_LINKS` in the other apps, and to the cross-book Topic Review (skill `topic-review-cross-book`).
-Next version: 1.5.1 for fixes (the Tagalog review) or 1.6.0 for a feature; cache name follows the version.
+Next version: 1.6.1 for fixes (the Tagalog review) or 1.7.0 for a feature; cache name follows the version.
 Known loose ends: about 25 wordy points in the Chapter 6 sub-chapters; not every quiz item was verified against the book (samples held).
 
 ## 8. Pitfalls learned
@@ -91,7 +92,8 @@ Known loose ends: about 25 wordy points in the Chapter 6 sub-chapters; not every
 - The scaffold put a literal `\'` in the footer disclaimer; fixed by hand in `index.html`.
 - `mtRender` (model rebuild) is shared with the safety plan test via `mt.links`; keep that branch when editing.
 - `main` can move under you: 1.4.0 was pushed from another chat while this one was working, so a push was rejected and the release had to be rebased and renumbered. Fetch before choosing a version number. After a rebase, check `data/changelog.js` by loading it in node; git merged the two top entries into one broken object.
+- Glossary keeps the first definition of a term, so a bonus term that the book already defines is silently dropped ("intermediate beliefs"); also remove near-duplicates by hand ("core beliefs" vs the book's "core belief").
 - Dropped on purpose: an assembled "suicidality" model (book gives none) and two "I feel that" sorter items (not in the book).
 
 ## 9. Files to re-attach
-`The_Comprehensive_Clinicians_Guide_to_CBT.pdf`, and for the bonus chapter the StatPearls PDF (Person-Centered Therapy, NBK589708). Needed only to extract new content or run the copied-text check; not needed for features, fixes, Tagalog edits or cross-app links.
+`The_Comprehensive_Clinicians_Guide_to_CBT.pdf`, and for the bonus chapter the StatPearls PDFs (Person-Centered Therapy, NBK589708; Cognitive Behavior Therapy, NBK470241). Needed only to extract new content or run the copied-text check; not needed for features, fixes, Tagalog edits or cross-app links.
