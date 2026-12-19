@@ -1,4 +1,4 @@
-# CBT Trainer: handoff (18 Dec 2026, after v1.6.0)
+# CBT Trainer: handoff (19 Dec 2026, after v1.6.0)
 
 ## 1. Project and audience
 Study app for Dr. Isabella Navarro (incoming first-year psychiatry resident, MMWGH) and fellow residents, built from ONE book: *The Comprehensive Clinician's Guide to Cognitive Behavioral Therapy* (Sokol & Fox, 2019, 10 chapters, 240 pages).
@@ -54,6 +54,8 @@ git clone https://github.com/isaymotion/CBT CBT            # main; add the repo 
 git clone -b dev-tools https://github.com/isaymotion/CBT tools && cp -r tools/* . 
 # optional book text (only when extracting new content or running the overlap check)
 mkdir book && pdftotext -layout <book.pdf> book/full.txt && python3 -I split_book.py
+# optional bonus source text (only for the copied-text check on bonus chapters; she re-attaches the StatPearls PDFs)
+pdftotext -layout <person-centered.pdf> book/bonus01.txt ; pdftotext -layout <cbt.pdf> book/bonus02.txt
 # rebuild data
 python3 -I build_deep.py && python3 -I build_data.py && python3 -I build_extras.py
 # checks (S = the isaymotion-app-design skill folder)
@@ -62,6 +64,7 @@ python3 $S/scripts/make_offline_list.py . && python3 $S/scripts/check_sw.py . &&
 # flow tests: serve CBT on port 8765 first
 (cd CBT && python3 -m http.server 8765 &) ; python3 tests/smoke.py ; python3 tests/inter.py ; python3 tests/inter2.py ; python3 tests/bk.py
 ```
+`tests/shots.py` takes phone screenshots of the routes listed in it into `/tmp/s<N>.png` (edit the list; look at them before a release).
 Passing: `PASS` from both check scripts; smoke prints `phone errors []` and `desk errors []` with no route lines; inter scripts end with `errors []`; bk prints `roundtrip missing []` and an offline h1.
 
 ## 6. Status
@@ -76,7 +79,7 @@ Passing: `PASS` from both check scripts; smoke prints `phone errors []` and `des
 | 1.6.0 | Bonus 2 (chapter 12): Cognitive behavior therapy overview, from Chand, Kuckel & Huecker, StatPearls 2023 (NBK470241): 9 note sections, 39 cards, 18 quiz, 16 glossary terms, 3 model maps, no tools. Bonus chapters renumbered Bonus 1 / Bonus 2 | pushed |
 Counts: 535 cards, 276 quiz, 203 glossary terms, 38 models, 145 tools, 112 Socratic questions, 25 coping cards, 20 Tagalog drafts.
 
-## 7. Next steps (awaiting her choice of 2 to 4)
+## 7. Next steps (do step 1 as soon as she sends her Tagalog edits; otherwise ask which of 2 to 4)
 1. Her review of the 20 Tagalog drafts (edit the `tagalog` list in `build_extras.py`, rebuild). IN PROGRESS: she chose this step and was shown all 20 on 18 Dec; waiting for her edits (unmentioned numbers count as approved) and her answer on whether the "draft" label comes off. Claude flagged 1 (loses the "trigger" sense), 9 (adds "kung totoo po iyon" and "bilang tao"), 10 and 20 ("nababagabag", "takdang gawain" may be stiff) and 11 (long).
 2. Usap Tayo (repo isaymotion/Tagalog): add a link or deep link to CBT Trainer's `#/tagalog`.
 3. Write-up coach: load a PsychInterview case export (repo case-psychinterview; read its export format first).
