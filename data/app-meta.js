@@ -3,7 +3,7 @@ window.APP_META = {
   name: 'CBT Trainer',
   short: 'CBT',
   tagline: 'Cognitive behavioral therapy study guide',
-  version: '1.6.1',
+  version: '1.6.2',
   repo: 'cbt',
   attribution: 'App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com'
 };
