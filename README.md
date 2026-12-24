@@ -18,6 +18,7 @@ Study content is drawn from *The Comprehensive Clinician's Guide to Cognitive Be
 - **Session structure sequencer** and a "What is missing?" round.
 - **CTRS self-rater**: rate your own sessions on the 11 areas and track totals (item names and short reminders only; use the book for the full scale).
 - **Model maps** for every cognitive model, with a rebuild-from-memory mode, and a **tool library** of every technique.
+- **How to Use** (menu > How to Use): short guides to each part of the app, with a guided tour on the real screens. The words and steps are in `data/howto.js`; `js/tour.js` is the shared engine and is the same file in every app.
 - High-yield page, glossary, search (press `/`), back and forward buttons, light/dark theme, text size, What's new, backup (export, import, undo) and an offline copy.
 - No build step, no accounts, no tracking. Progress is saved in the browser on each device.
 
