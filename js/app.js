@@ -472,6 +472,7 @@
     html += '<div class="nav-group nav-group--more"><ul>' +
       '<li><button type="button" class="nav-item" data-more="display"><span class="nav-item__aa" aria-hidden="true">A<small>A</small></span><span>' + esc(t('more.display')) + '</span></button></li>' +
       '<li><button type="button" class="nav-item" data-more="backup"><svg class="nav-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>' + esc(t('more.backup')) + '</span></button></li>' +
+      (window.IsabellaVoice ? '<li><button type="button" class="nav-item" data-more="voice">' + icon('sound') + '<span>' + esc(t('more.voice')) + '</span></button></li>' : '') +
       '</ul></div>';
     document.getElementById('sidenav-body').innerHTML = html;
     var tabs = document.querySelectorAll('.tabbar [data-tab]');
@@ -597,7 +598,7 @@
   window.addEventListener('hashchange', function () { if (document.body.classList.contains('search-open')) closeSearch(); });
   qInput.addEventListener('blur', function () { setTimeout(closeSuggest, 120); });
   document.addEventListener('keydown', function (e) {
-    if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !(e.target.matches && e.target.matches('input, textarea, select'))) { e.preventDefault(); window.openSearch(); qInput.select(); }
+    if (e.key === '/' && !document.body.classList.contains('is-teaching') && !e.ctrlKey && !e.metaKey && !e.altKey && !(e.target.matches && e.target.matches('input, textarea, select'))) { e.preventDefault(); window.openSearch(); qInput.select(); }
   });
 
   /* ===== Views ===== */
@@ -786,14 +787,14 @@
   })();
   function defined(text) {   // returns escaped HTML with the first use of each glossary term made tappable
     var h = esc(text);
-    if (!GL_RE) return h;
+    if (!GL_RE) return h.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
     var used = {};
     return h.replace(GL_RE, function (m, pre, term) {
       var k = term.toLowerCase().replace(/&#39;/g, "'").replace(/&amp;/g, '&');
       if (!GL_MAP[k] || used[k]) return m;
       used[k] = 1;
       return pre + '<button type="button" class="term" data-term="' + esc(k) + '">' + term + '</button>';
-    });
+    }).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');   // **bold** marks the key facts of the high-yield points
   }
   function showDef(k) {
     var g = GL_MAP[k]; if (!g) return;
@@ -830,7 +831,7 @@
   /* ---------- search index ---------- */
   CH.forEach(function (c) {
     c.notes.forEach(function (s) { SEARCH_INDEX.push({ title: s.h, text: s.points.join(' '), href: '#/chapter/' + c.n, kind: chName(c.n) }); });
-    SEARCH_INDEX.push({ title: chName(c.n) + ': ' + c.title, text: c.hy.join(' '), href: '#/chapter/' + c.n, kind: chName(c.n) });
+    SEARCH_INDEX.push({ title: chName(c.n) + ': ' + c.title, text: c.hy.join(' ').replace(/\*\*/g, ''), href: '#/chapter/' + c.n, kind: chName(c.n) });
   });
   GLOSS.forEach(function (g) { SEARCH_INDEX.push({ title: g.term, text: g.def, href: '#/glossary/' + encodeURIComponent(g.term.toLowerCase()), kind: 'Glossary' }); });
   MODELS.forEach(function (m) { SEARCH_INDEX.push({ title: m.title, text: m.intro + ' ' + m.steps.map(function (s) { return s.label + ' ' + s.detail; }).join(' '), href: '#/model/' + m.id, kind: 'Model map' }); });
@@ -860,6 +861,76 @@
     '</div>';
   };
 
+  /* ---------- High-yield tools, PDFs, Listen and Present mode ----------
+     js/study-tools.js (high-yield and PDFs), js/listen.js and js/present.js read this object. Slides, PDFs and the voice are all
+     built from data/*.js, so a correction there appears everywhere. */
+  ICONS.sound = '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15 9a4.2 4.2 0 0 1 0 6M17.6 6.5a7.8 7.8 0 0 1 0 11"/>';
+  function plain(s) { return String(s == null ? '' : s).replace(/\*\*/g, ''); }
+  function listenSlot(key) { var A = window.SP && window.SP._app; return '<span class="listen-slot no-print" data-listen-slot="' + esc(key) + '">' + (A && A.listenHTML ? A.listenHTML(key) : '') + '</span>'; }
+  function talkBtns(c) { return ' <a class="btn" href="#/c/' + c.n + '/present">Present</a> ' + listenSlot('ch' + c.n + '/guide') + ' <a class="btn" href="#/hy-pdf/' + c.n + '">High-yield PDF</a>'; }
+  /* Blocks of a talk, drawn with this app's own classes. Types are the ones js/present.js knows. */
+  function talkBlock(b) {
+    if (b.type === 'list') return (b.title ? '<h3>' + fmtB(b.title) + '</h3>' : '') + (b.ordered ? '<ol>' : '<ul>') + b.items.map(function (x) { return '<li>' + fmtB(x) + '</li>'; }).join('') + (b.ordered ? '</ol>' : '</ul>');
+    if (b.type === 'defs') return '<dl class="defs">' + b.items.map(function (d) { return '<dt>' + fmtB(d[0]) + '</dt><dd>' + fmtB(d[1]) + '</dd>'; }).join('') + '</dl>';
+    if (b.type === 'callout') return '<div class="callout callout--' + esc(b.style || b.kind) + '"><p class="callout__title">' + esc(b.title || '') + '</p><p>' + fmtB(b.text) + '</p></div>';
+    if (b.type === 'table') return '<div class="table-wrap"><table>' + (b.head ? '<thead><tr>' + b.head.map(function (h) { return '<th scope="col">' + esc(h) + '</th>'; }).join('') + '</tr></thead>' : '') + '<tbody>' + b.rows.map(function (r) { return '<tr>' + r.map(function (x) { return '<td>' + fmtB(x) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+    return '';
+  }
+  function fmtB(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); }
+  /* The section a book page belongs to: the last one that starts before it, and still covers it if possible. */
+  function secFor(sections, page, range) {
+    var hit = null, loose = sections[0];
+    sections.forEach(function (x) { var r = String(range(x) || '').split('-').map(Number); if (!r[0] || r[0] > page) return; loose = x; if ((r[1] || r[0]) >= page) hit = x; });
+    return hit || loose;
+  }
+  /* Flashcards as questions for the room, spread over the chapter by page. */
+  function talkChecks(sections, cards, range, pageOf) {
+    var out = {};
+    cards.forEach(function (k) { if (!pageOf(k)) return; var id = secFor(sections, pageOf(k), range).id; (out[id] = out[id] || []).push({ q: k.q, a: k.a, h: 'Recall question' }); });
+    return out;
+  }
+  var jumpTo = null;   // a section to scroll to after leaving a talk
+  function landing() { if (!jumpTo) return; var id = jumpTo; jumpTo = null; setTimeout(function () { var el = document.getElementById(id); if (el) el.scrollIntoView({ block: 'start' }); }, 60); }
+  function talk(n) {   // one chapter in the shape js/present.js reads
+    var c = chOf(n); if (!c) return null;
+    /* Points are full sentences: Short shows the first two of a section, Standard the first four, Full all of them. The presenter's notes always hold them all. */
+    function sec(id, title, p, points) {
+      return { id: id, title: title, pages: p ? String(p) : '', blocks: points.map(function (x) { return { type: 'p', text: x }; }).concat([
+        { type: 'list', items: points.slice(0, 2), only: ['short'] }, { type: 'list', items: points.slice(0, 4), only: ['key'] }, { type: 'list', items: points, only: ['full'] }]) };
+    }
+    function full(b) { b.only = ['full']; return b; }
+    var secs = c.notes.map(function (x, i) { return sec('n-' + (i + 1), x.h, x.p, x.points); }), parts = [{ title: 'Chapter notes', sections: secs }];
+    subsOf(c.n).forEach(function (s) {   // in-depth parts: Full only
+      var out = s.sections.map(function (x, i) { return { id: 'd-' + s.id + '-' + (i + 1), title: x.h, pages: x.p ? String(x.p) : '', blocks: [full({ type: 'list', items: x.points })] }; });
+      if ((s.interventions || []).length) out.push({ id: 'd-' + s.id + '-iv', title: 'Interventions, step by step', blocks: s.interventions.map(function (x) { return full({ type: 'list', ordered: true, title: x.name, items: x.steps }); }) });
+      if ((s.pitfalls || []).length) out.push({ id: 'd-' + s.id + '-watch', title: 'Watch for', blocks: [full({ type: 'list', items: s.pitfalls })] });
+      parts.push({ title: 'In depth: ' + s.title, sections: out });
+    });
+    var ws = walksOf(c.n);
+    if (ws.length) parts.push({ title: 'How the book does it', sections: ws.map(function (w) { return { id: 'w-' + w.id, title: w.title, pages: w.p ? String(w.p) : '', blocks: [{ type: 'case', title: w.title, text: w.kase, point: w.lesson, only: ['key', 'full'] }, full({ type: 'table', head: ['Step', 'What happens'], rows: w.steps.map(function (x) { return [x.stage, x.what]; }) })] }; }) });
+    var hy = [], i; for (i = 0; i < c.hy.length; i += 4) hy.push({ topic: 'High-yield points', items: c.hy.slice(i, i + 4) });
+    return {
+      id: String(c.n), number: c.n, label: chName(c.n), book: c.bonus ? c.source.short : '', title: c.title, short: c.title, pages: c.pages,
+      guide: { intro: '', parts: parts }, highYield: hy,
+      cases: QUIZ.filter(function (q) { return q.ch === c.n; }).map(function (q) { return { q: q.q, choices: q.opts, answer: q.a, why: q.why }; }),
+      learning: { checks: talkChecks(secs, CARDS.filter(function (k) { return k.ch === c.n; }), function (x) { return x.pages; }, function (k) { return k.p; }) }
+    };
+  }
+  window.SP = { _app: {
+    APP: APP_NAME, APP_NAME: APP_NAME, BOOK: BOOK, ATTRIBUTION: ATTRIBUTION, store: store, esc: esc, plain: plain, plural: plural, main: main, head: head, fmt: fmtB, blockHTML: talkBlock, LETTERS: 'ABCDEF', buildNav: buildNav,
+    present: { short: [], standard: [], foot: 'Paraphrased study aid. Check the book for the authors’ own words.', end: 'An independent study aid. Not affiliated with or endorsed by the author or publisher.' },
+    guideHash: function (ch, sec) {
+      var m = /^d-(.+)-(\d+|iv|watch)$/.exec(sec || '');
+      jumpTo = m ? (/\d/.test(m[2]) ? 's-' + m[2] : null) : /^n-/.test(sec || '') ? sec : null;
+      return '#/chapter/' + ch.id + (m ? '/' + m[1] : '');
+    },
+    CH: CH, chOf: chOf, talk: talk, subsOf: subsOf, chTitle: function (c) { return chName(c.n) + ': ' + c.title; }, hy: function (c) { return c.hy.map(function (x) { return { text: x }; }); },
+    hyTopics: function (c) { var h = c.hy.map(function (x) { return { text: x }; }), k = Math.ceil(h.length / 2); return [{ topic: 'High-yield points', items: h.slice(0, k) }, { topic: 'High-yield points, continued', newCol: true, items: h.slice(k) }]; }, hyHref: '#/high-yield', listenSlot: listenSlot, voiceApp: 'cbt',
+    srcLine: function (c) { return c && c.bonus ? c.source.short : 'Sokol & Fox, 2019' + (c ? ', pp. ' + c.pages : ''); }, chFile: function (c) { return c.bonus ? 'bonus-' + (c.n - 10) : 'ch' + c.n; }, file: 'CBT-Trainer', color: '#1C676E',
+    note: 'An independent study aid for psychiatry residents built from The Comprehensive Clinician’s Guide to Cognitive Behavioral Therapy (Sokol & Fox, 2019). The bonus chapters are paraphrased from two StatPearls articles (2023), by Yao & Kabir and by Chand, Kuckel & Huecker. Not affiliated with or endorsed by the author or publisher. Not a substitute for the source book or for clinical judgment.'
+  } };
+  var ST = window.StudyTools(window.SP._app);
+
   /* ---------- Chapters ---------- */
   TITLES.chapters = 'Chapters'; TITLES.chapter = 'Chapter';
   VIEWS.chapters = function () {
@@ -880,7 +951,7 @@
     noteVisit('#/chapter/' + c.n, chName(c.n) + ': ' + c.title, chSrc(c));
     return page(head(chName(c.n) + ': ' + c.title, c.bonus ? 'Not from the book. ' + chSrc(c) : 'Book pages ' + c.pages, ['#/chapters', 'Chapters']) +
       (c.bonus ? '<div class="callout"><p class="callout__title">Bonus chapter: a different source</p>These notes are paraphrased from ' + esc(c.source.cite) + ' <a href="' + esc(c.source.url) + '" target="_blank" rel="noopener">Open the original article</a>. ' + esc(c.source.license) + '</div>' : '') +
-      '<p class="actions"><a class="btn btn--solid" href="#/review/' + c.n + '">Flashcards (' + k.total + ')</a> <a class="btn" href="#/quiz/' + c.n + '">Quiz (' + qn + ')</a> <button type="button" class="btn" data-read="' + c.n + '" aria-pressed="' + (!!read[c.n]) + '">' + (read[c.n] ? 'Marked as read' : 'Mark as read') + '</button></p>' +
+      '<p class="actions"><a class="btn btn--solid" href="#/review/' + c.n + '">Flashcards (' + k.total + ')</a> <a class="btn" href="#/quiz/' + c.n + '">Quiz (' + qn + ')</a> <button type="button" class="btn" data-read="' + c.n + '" aria-pressed="' + (!!read[c.n]) + '">' + (read[c.n] ? 'Marked as read' : 'Mark as read') + '</button>' + talkBtns(c) + '</p>' +
       '<div class="callout"><p class="callout__title">High-yield</p><ul class="tight">' + c.hy.map(function (h) { return '<li>' + defined(h) + '</li>'; }).join('') + '</ul></div>' +
       secBlock(c.notes.map(function (s, i) { return { id: 'n-' + (i + 1), h: s.h }; }).reduce(function (a, x) { a.push(x); return a; }, subsOf(c.n).length ? [{ id: 'n-depth', h: 'In depth: ' + plural(subsOf(c.n).length, 'part') }] : []),
         deepSubsHTML(c) + notesHTML(c.notes, 'n-')) +
@@ -946,7 +1017,7 @@
   });
   window.addEventListener('hashchange', stopSpy);
   AFTER.chapter = function (n, sub) {
-    startSpy();
+    startSpy(); landing();
     var b = $('[data-read]'); if (!b) return;
     b.addEventListener('click', function () {
       var r = store.get('read', null) || {}; if (r[n]) delete r[n]; else r[n] = today();
@@ -957,10 +1028,14 @@
   /* ---------- High-yield + glossary ---------- */
   TITLES['high-yield'] = 'High-yield'; TITLES.glossary = 'Glossary';
   VIEWS['high-yield'] = function () {
-    return page(head('High-yield', 'The must-know points of each chapter.') + CH.map(function (c) {
-      return '<section class="note"><h2><a href="#/chapter/' + c.n + '">' + chNum(c) + esc(c.title) + '</a></h2><ul class="prose">' + c.hy.map(function (h) { return '<li>' + defined(h) + '</li>'; }).join('') + '</ul></section>';
-    }).join(''));
+    return page(head('High-yield', 'The must-know points of each chapter.') + '<div class="hy-page">' + ST.hyTools() + CH.map(function (c) {
+      return '<section class="note"><h2><a href="#/chapter/' + c.n + '">' + chNum(c) + esc(c.title) + '</a><a class="hy-pdf no-print" href="#/hy-pdf/' + c.n + '" aria-label="PDF of ' + chName(c.n) + '">PDF</a></h2><ul class="prose hy-list">' + c.hy.map(function (h) { return '<li>' + defined(h) + '</li>'; }).join('') + '</ul></section>';
+    }).join('') + '</div>');
   };
+  AFTER['high-yield'] = function () { ST.hyWire(); };
+  TITLES['hy-pdf'] = 'High-yield PDF';
+  VIEWS['hy-pdf'] = function (n) { return ST.pdfView(n) || missingView(); };
+  AFTER['hy-pdf'] = function () { ST.pdfWire(); };
   VIEWS.glossary = function (focus) {
     return page(head('Glossary', plural(GLOSS.length, 'term') + ' from the book and the bonus chapters. Type to filter.') +
       '<p><label class="sr-only" for="gq">Filter terms</label><input class="field" id="gq" type="search" placeholder="Filter terms" autocomplete="off" value="' + esc(focus || '') + '"></p>' +
@@ -1746,7 +1821,7 @@
     var s = subs[at], rd = store.get('subread', null) || {}, m = s.model ? byId(MODELS, s.model) : null, k = c.n + ':' + s.id;
     return page(head(s.title, chName(c.n) + ', part ' + (at + 1) + ' of ' + subs.length + ' · book pages ' + s.pages, ['#/chapter/' + c.n, chName(c.n) + ': ' + c.title]) +
       '<p class="lead">' + defined(s.summary) + '</p>' +
-      '<p class="actions">' + (m ? '<a class="btn" href="#/model/' + esc(m.id) + '">Model map</a> ' : '') + '<button type="button" class="btn" data-subread="' + esc(k) + '" aria-pressed="' + (!!rd[k]) + '">' + (rd[k] ? 'Marked as read' : 'Mark as read') + '</button></p>' +
+      '<p class="actions">' + (m ? '<a class="btn" href="#/model/' + esc(m.id) + '">Model map</a> ' : '') + '<button type="button" class="btn" data-subread="' + esc(k) + '" aria-pressed="' + (!!rd[k]) + '">' + (rd[k] ? 'Marked as read' : 'Mark as read') + '</button> ' + listenSlot('ch' + c.n + '/' + s.id) + '</p>' +
       secBlock(s.sections.map(function (x, i) { return { id: 's-' + (i + 1), h: x.h }; }), notesHTML(s.sections, 's-')) +
       ((s.interventions || []).length ? '<h2>Interventions, step by step</h2>' + s.interventions.map(function (x) { return '<details class="iv"><summary>' + esc(x.name) + pg(x.p) + '</summary><ol class="steps">' + x.steps.map(function (st) { return '<li>' + defined(st) + '</li>'; }).join('') + '</ol></details>'; }).join('') : '') +
       ((s.pitfalls || []).length ? '<div class="callout callout--caution"><p class="callout__title">Watch for</p><ul class="tight">' + s.pitfalls.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>' : '') +
@@ -1852,7 +1927,10 @@
     for (var i = 0; i < NAV.length; i++) if (NAV[i].href === '#/' + key) return navLabel(NAV[i]);
     return key;
   }
+  var view = { key: null, cleanup: null };   // the present engine (js/present.js) sets a cleanup for its keys and clock
   function setView(key, html, title) {
+    if (view.cleanup) { var bye = view.cleanup; view.cleanup = null; bye(); }
+    view.key = key;
     main.innerHTML = html;
     document.title = title ? title + ' — ' + APP_NAME : APP_NAME;
     buildNav();
@@ -1869,6 +1947,10 @@
       fromHistory = false;
     }
     var html, title, args = p.slice(1);
+    if (key === 'c' && args[1] === 'present' && window.SP.chapterRoutes) {   // Present mode: #/c/<chapter>/present[/slide]
+      var talkCh = talk(args[0]);
+      if (talkCh) { if (view.key && view.key.indexOf('present:') === 0) view.key = null; window.SP.chapterRoutes.present(talkCh, args[2]); return; }
+    }
     if (key !== 'missing' && Object.prototype.hasOwnProperty.call(VIEWS, key) && typeof VIEWS[key] === 'function') {
       html = VIEWS[key].apply(null, args); title = titleFor(key);
     } else {
@@ -2051,6 +2133,8 @@
     if (panel && !panel.hidden) { panel.hidden = true; var tb = document.getElementById('textSizeBtn'); if (tb) tb.setAttribute('aria-expanded', 'false'); }
     route({ keepScroll: true });   // re-render the current view and the menu in the new language
   }
+
+  window.SP._app.setView = setView; window.SP._app.view = view; window.SP._app.route = route;
 
   /* ===== Start ===== */
   applyStatic();

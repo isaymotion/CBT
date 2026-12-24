@@ -32,6 +32,39 @@ window.HOWTO = {
       ]
     },
     {
+      id: 'highyield', title: 'Test yourself on key facts', summary: 'Hide them, or save a PDF',
+      body: [
+        { steps: ['Open **High-yield** from the menu.', 'Turn on **Hide key facts**. Each bold fact becomes a blank.', 'Say the answer, then tap the blank to check.'] },
+        'Tap **Create PDF** to save one chapter or all chapters. Choose **Answer key** or **Fill-in worksheet**, then **A4** or **Letter**. PDFs work offline.'
+      ],
+      tour: [
+        { at: '#/high-yield', target: 'main .hy-tools .switch', title: 'Hide key facts', text: 'Turn this on to make each bold fact a blank. Tap a blank to check your answer.' },
+        { at: '#/high-yield', target: 'main .hy-tools a[href="#/hy-pdf"]', title: 'Save a PDF', text: 'One chapter or all of them, as an answer key or a worksheet to fill in.' }
+      ]
+    },
+    {
+      id: 'present', title: 'Present a chapter', summary: 'Slides for a report or teaching session',
+      body: [
+        { steps: ['Open a chapter and tap **Present**.', 'Choose **Short**, **Standard** or **Full**.', 'Tap **›** or swipe to move. On practice slides, the first tap shows the answer.', 'Tap **Exit** to go back to the chapter.'] },
+        '**Notes** shows more to say about the slide. On a computer, **Presenter window** keeps the notes, the next slide and the clock on your own screen.',
+        '**Save as PowerPoint** makes a file you can edit. It needs the internet the first time.'
+      ],
+      tour: [
+        { at: '#/chapter/1', target: 'main a[href="#/c/1/present"]', title: 'Show it as slides', text: 'Present turns this chapter into slides, from a short talk to the full chapter.' }
+      ]
+    },
+    {
+      id: 'listen', title: 'Listen to a chapter', summary: 'Read aloud by your device',
+      body: [
+        { steps: ['Open a chapter, or **High-yield**, and tap **Listen**.', 'Use the player at the bottom to pause, go back a little or skip to the next section.', 'Tap the section name to choose another section.'] },
+        'To change the speed, tap **Voice** in the player. The app uses the voice built into your device. **Isabella** is not recorded for this app yet, so the device voice reads instead.',
+        { note: 'If there is no Listen button, go online once and open the app again.' }
+      ],
+      tour: [
+        { at: '#/chapter/1', target: 'main [data-listen]', title: 'Listen instead of reading', text: 'Your device reads the chapter aloud, one section at a time.', optional: true }
+      ]
+    },
+    {
       id: 'practice', title: 'Practice the skills', summary: 'Drills for thoughts, beliefs and sessions',
       body: [
         'Tap **Practice** for drills that make you use the ideas:',

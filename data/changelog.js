@@ -4,6 +4,17 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.9.0',
+    date: '2026-12-25',
+    title: 'PDFs, Listen and Present mode',
+    items: [
+      { type: 'feature', text: 'High-yield PDF: save one chapter or all chapters as a two-column PDF, as an answer key or a fill-in worksheet, on A4 or Letter.', href: '#/hy-pdf' },
+      { type: 'feature', text: 'Hide key facts: on the High-yield page, turn each bold fact into a blank, say the answer, then tap to check.', href: '#/high-yield' },
+      { type: 'feature', text: 'Present: every chapter can be shown as slides (Short, Standard or Full), with notes, a time limit, a presenter window on a computer, and Save as PowerPoint. Full includes the in-depth parts of Chapters 5, 6 and 9.', href: '#/chapters' },
+      { type: 'feature', text: 'Listen: the app reads a chapter, an in-depth part or the high-yield points aloud with the voice built into your device.', href: '#/chapters' }
+    ]
+  },
+  {
     version: '1.8.0',
     date: '2026-12-24',
     title: 'How to Use, with a guided tour',

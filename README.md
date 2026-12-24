@@ -19,6 +19,9 @@ Study content is drawn from *The Comprehensive Clinician's Guide to Cognitive Be
 - **CTRS self-rater**: rate your own sessions on the 11 areas and track totals (item names and short reminders only; use the book for the full scale).
 - **Model maps** for every cognitive model, with a rebuild-from-memory mode, and a **tool library** of every technique.
 - **How to Use** (menu > How to Use): short guides to each part of the app, with a guided tour on the real screens. The words and steps are in `data/howto.js`; `js/tour.js` is the shared engine and is the same file in every app.
+- **High-yield tools** (1.9.0): **Hide key facts** turns each bold fact into a blank to tap; **Create PDF** (`#/hy-pdf`) saves one chapter or all chapters as an answer key or fill-in worksheet, A4 or Letter. The key facts are the `**bold**` words in the high-yield points of `data/chapters.js`. `js/study-tools.js` holds both; `js/pdf.js` and `js/pdf-fonts.js` (from the Stahl app, no dependencies) write the file.
+- **Present mode** (1.9.0): `#/c/<chapter>/present`, a chapter as slides in three lengths, with notes, a time limit, a presenter window and PowerPoint export. The engine (`js/present.js`, `css/present.css`, `js/present-pptx.js`, `js/pptxgen.js`) is shared with Stahl, Kaplan and DSM-5-TR; `talk()` in `js/app.js` turns the chapter data into what it reads, so slides always match the notes.
+- **Listen** (1.9.0): reads a chapter or the high-yield points aloud with the device voice. The player is the shared [isabella-voice](https://github.com/isaymotion/isabella-voice) one; `js/listen.js` only turns this app's content into text. Without the player the app works as before, with no Listen buttons.
 - High-yield page, glossary, search (press `/`), back and forward buttons, light/dark theme, text size, What's new, backup (export, import, undo) and an offline copy.
 - No build step, no accounts, no tracking. Progress is saved in the browser on each device.
 
@@ -53,6 +56,11 @@ data/models.js          Model maps and tool library
 data/drills.js          Practice drills, cases, session structure, CTRS item names
 data/deep.js            Sub-chapters (Chapters 5, 6, 9), case walkthroughs, skill checklists
 data/extras.js          Worksheet examples, Socratic questions, coping cards, safety plan, write-up format, Tagalog drafts
+js/study-tools.js        High-yield tools and PDF pages
+js/pdf.js, pdf-fonts.js  PDF writer and its fonts
+js/listen.js             Text for the shared read-aloud player
+js/present.js            Present mode engine (with present-pptx.js and pptxgen.js for PowerPoint)
+css/present.css          Present mode styles
 js/skins.js, js/offline.js   Shared colour themes and Offline copy panel
 offline-files.json      File list for the Offline copy panel (regenerate on every publish)
 icons/                  icon-192.png, icon-512.png, icon-maskable-512.png (required),
