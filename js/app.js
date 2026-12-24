@@ -984,7 +984,7 @@
         '<a class="row" href="#/review/all"><span class="row__ico">' + icon('cards') + '</span><span><h3>All chapters</h3><p>' + all.due + ' due · ' + all.fresh + ' new · ' + all.total + ' cards</p></span><span class="badge"' + (all.due ? '' : ' hidden') + '>' + all.due + '</span></a>' +
         '<h2>By chapter</h2><div class="stack">' + CH.map(function (c) {
           var k = deckCounts(c.n);
-          return '<a class="row row--sm" href="#/review/' + c.n + '"><span class="row__n">' + c.n + '</span><span><h3>' + esc(c.title) + '</h3><p>' + k.due + ' due · ' + k.fresh + ' new</p>' + bar(pct(k.seen, k.total)) + '</span><span class="badge"' + (k.due ? '' : ' hidden') + '>' + k.due + '</span></a>';
+          return '<a class="row row--sm" href="#/review/' + c.n + '"><span class="row__n">' + chBadge(c) + '</span><span><h3>' + esc(c.title) + '</h3><p>' + k.due + ' due · ' + k.fresh + ' new</p>' + bar(pct(k.seen, k.total)) + '</span><span class="badge"' + (k.due ? '' : ' hidden') + '>' + k.due + '</span></a>';
         }).join('') + '</div>');
     }
     if (scope !== 'all' && !chOf(scope)) return missingView();
@@ -1097,7 +1097,7 @@
         '<a class="row" href="#/quiz/mix"><span class="row__ico">' + icon('quiz') + '</span><span><h3>Mixed round</h3><p>10 questions from all chapters, weakest first</p></span><span></span></a>' +
         '<h2>By chapter</h2><div class="stack">' + CH.map(function (c) {
           var n = QUIZ.filter(function (q) { return q.ch === c.n; }).length;
-          return '<a class="row row--sm" href="#/quiz/' + c.n + '"><span class="row__n">' + c.n + '</span><span><h3>' + esc(c.title) + '</h3><p>' + plural(n, 'question') + (best[c.n] !== undefined ? ' · best ' + best[c.n] + '%' : '') + '</p></span><span></span></a>';
+          return '<a class="row row--sm" href="#/quiz/' + c.n + '"><span class="row__n">' + chBadge(c) + '</span><span><h3>' + esc(c.title) + '</h3><p>' + plural(n, 'question') + (best[c.n] !== undefined ? ' · best ' + best[c.n] + '%' : '') + '</p></span><span></span></a>';
         }).join('') + '</div>');
     }
     if (scope === 'mix') return mcqPage('Quiz: mixed round', '', ['#/quiz', 'Quiz'], { key: 'quiz', items: quizItems(pickSession('quiz', QUIZ, 10)), back: ['#/quiz', 'All quizzes'] });
@@ -1189,7 +1189,7 @@
     if (ar.phase === 'q') o = [{ label: a.chain[ar.step].question, ok: true }].concat(shuffle(ARROW_WRONG).slice(0, 3).map(function (x) { return { label: x, ok: false }; }));
     else if (ar.phase === 'label') {
       var other = (DR.doubtLabels || {})[a.theme === 'undesirable' ? 'incompetent' : 'undesirable'] || [];
-      o = [{ label: a.label, ok: true }].concat(shuffle(other).slice(0, 3).map(function (x) { return { label: 'I’m ' + x.toLowerCase() + '.', ok: false }; }));
+      o = [{ label: a.label, ok: true }].concat(shuffle(other).slice(0, 3).map(function (x) { return { label: 'I’m ' + (/^(outcast)$/i.test(x) ? 'an ' : /^(loner|failure|loser)$/i.test(x) ? 'a ' : '') + x.toLowerCase() + '.', ok: false }; }));
     } else o = [{ label: 'Undesirable (social, sociotropic theme)', ok: a.theme === 'undesirable' }, { label: 'Incapable (achievement, autonomous theme)', ok: a.theme === 'incompetent' }];
     return ar.phase === 'theme' ? o : shuffle(o);
   }
@@ -1469,7 +1469,7 @@
         { k: 'label', label: 'Doubt label', hint: 'Use the downward arrow to reach it.', type: 'text' },
         { k: 'facts', label: 'Facts', hint: 'What do guided questions turn up? Only the data.', type: 'area' },
         { k: 'rethink', label: 'Go time. Rethink: the new, objective conclusion', type: 'area' },
-        { k: 'relax', label: 'Relax: re-rate the emotion (0 to 10)', type: 'num', max: 10 },
+        { k: 'relax', label: 'Relax: re-rate the emotion (0 to 10, or in words)', type: 'text' },
         { k: 'respond', label: 'Respond: the effective action you will take', type: 'area' }
       ], example: 'amy', exName: 'Amy’s thought register from the book (p. 95)' },
     pie: { name: 'Responsibility pie chart', p: 98, tool: '5:pie-chart', what: 'List every factor behind an outcome and give each a share, so one person is not holding 100 percent.',
@@ -1549,7 +1549,7 @@
       h = '<div class="card"><p class="card__k">Your ladder, least to most distressing</p><ol class="steps">' + it.map(function (x) { return '<li>' + esc(x.s) + ' <strong>(' + x.u + ')</strong></li>'; }).join('') + '</ol><p class="muted">Start low and move up as confidence grows. If a step is too high, shorten it or step back down.' + pg(120) + '</p></div>';
     } else if (id === 'thought') {
       var b = Number(d.intensity), a = Number(d.relax);
-      if (d.intensity !== undefined && d.intensity !== '' && d.relax !== undefined && d.relax !== '') h = '<p class="' + (a < b ? 'verdict is-right' : 'muted') + '">Distress ' + b + ' → ' + a + (a < b ? '. The reframe lowered it.' : '.') + '</p>';
+      if (d.intensity !== undefined && d.intensity !== '' && d.relax !== undefined && String(d.relax).trim() !== '' && !isNaN(a) && !isNaN(b)) h = '<p class="' + (a < b ? 'verdict is-right' : 'muted') + '">Distress ' + b + ' → ' + a + (a < b ? '. The reframe lowered it.' : '.') + '</p>';
     }
     return h;
   }

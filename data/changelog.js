@@ -4,6 +4,16 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.7.1',
+    date: '2026-12-24',
+    title: 'Small fixes in the worksheets and drills',
+    items: [
+      { type: 'correction', text: 'Thought register: the book\u2019s example showed \u201cDistress 7 \u2192 NaN\u201d and left the Relax box empty. The box now accepts a number or words, and the comparison appears only when both are numbers.', href: '#/worksheet/thought' },
+      { type: 'correction', text: 'Downward arrow trainer: some choices were missing a word, such as \u201cI\u2019m loser.\u201d', href: '#/arrow' },
+      { type: 'correction', text: 'Flashcards and Quiz: the two bonus chapters are now marked B1 and B2, as they are in Chapters.' }
+    ]
+  },
+  {
     version: '1.7.0',
     date: '2026-12-23',
     title: 'Full screen from the sidebar button',
